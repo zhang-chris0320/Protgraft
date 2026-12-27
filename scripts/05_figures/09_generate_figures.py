@@ -60,7 +60,7 @@ def silhouette_samples(X: np.ndarray, labels: np.ndarray) -> np.ndarray:
         out[m] = (b - a) / np.maximum(np.maximum(a, b), 1e-8)
     return out
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 FONTS = ROOT / "fonts"

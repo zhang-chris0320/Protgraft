@@ -45,7 +45,7 @@ from mpl_toolkits.mplot3d import Axes3D  # noqa: F401
 from scipy.stats import gaussian_kde
 from sklearn.neighbors import NearestNeighbors
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 FONTS = ROOT / "fonts"
@@ -88,7 +88,7 @@ C_TEAL = "#3E9398"
 C_GRAY = "#8C98A4"
 C_DARK = "#1E293B"
 
-_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 assert _spec is not None and _spec.loader is not None
 mvp04 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(mvp04)
@@ -148,8 +148,9 @@ def main() -> None:
     t0 = time.time()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     proc = ROOT / "data/processed"
-    snaps = ROOT / "data/kg_snapshots"
-
+    if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+    from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+    snaps = _resolve_kg_snaps(ROOT)
     meta = pd.read_csv(proc / "proteins_meta.tsv", sep="\t")
     accs = meta["uniprot_acc"].tolist()
     genes = meta["gene_symbol"].fillna(meta["uniprot_acc"]).tolist()

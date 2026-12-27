@@ -52,10 +52,11 @@ conda activate protgraft
 pip install -e ".[plm,dev]"
 ```
 
-Run unit tests verifying identity initialization (`alpha = 0`), `U_32` orthogonality (`CKA_top32 = 1.000`), Euclidean displacement bound (`<= gamma_max`), cold-start gating, and closed-form SVD fold-in consistency:
+Run the unit tests and single-command repository smoke test verifying identity initialization (`alpha = 0`), `U_32` orthogonality (`CKA_top32 = 1.000`), Euclidean displacement bound (`<= gamma_max`), cold-start gating, SVD fold-in consistency, and all cross-script imports/paths:
 
 ```bash
 pytest -v
+python scripts/smoke_test.py
 ```
 
 ---
@@ -109,21 +110,7 @@ from protgraft.spectral import linear_cka
 emb_obj = torch.load("data/embeddings_cache/esm2_150m_L1024.pt", map_location="cpu", weights_only=False)
 h_seq = (emb_obj["embeddings"] if isinstance(emb_obj, dict) else emb_obj).float()
 snap = torch.load("data/kg_snapshots_v83/base_2022_v83/channels.pt", map_location="cpu", weights_only=False)
-ckpt = torch.load("checkpoints/protgraft_esm2_150m_base_v83_g050.pt", map_location="cpu", weights_only=False)
-
-cfg = ckpt["config"]
-model = GraphResidualV2(
-    seq_dim=cfg["seq_dim"],
-    num_relations=cfg["num_relations"],
-    rel_in_dim=cfg["rel_in_dim"],
-    graph_dim=cfg["graph_dim"],
-    conf_dim=cfg["conf_dim"],
-    gamma_max=cfg["gamma_max"],
-    dropout=cfg["dropout"],
-)
-model.register_buffer("top_pcs", torch.empty(cfg["seq_dim"], cfg["num_orth_pcs"]))
-model.load_state_dict(ckpt["state_dict"])
-model.eval()
+model, ckpt = GraphResidualV2.from_checkpoint("checkpoints/protgraft_esm2_150m_base_v83_g050.pt", map_location="cpu")
 
 # Construct 4-dim evidence-confidence vector and run inference
 rel_mask = snap["rel_mask"].float()
@@ -188,6 +175,7 @@ Protgraft/
 ├── tests/
 │   └── test_protgraft_guarantees.py        # Automated unit tests for core mathematical guarantees
 ├── scripts/
+│   ├── smoke_test.py                       # Single-command end-to-end verification (guarantees, imports, real inference)
 │   ├── 00_data/                            # Public database fetchers, KG builder, 3Di extraction, leakage audit (14 scripts)
 │   ├── 01_train/                           # 10-backbone embeddings, PPMI-SVD channels, ProtGraft & 20 baselines (9 scripts)
 │   ├── 02_geometry_and_ablations/          # Anisotropy, subspace-identity (640d-2560d), 3D landscape, KG stress (7 scripts)
@@ -195,11 +183,13 @@ Protgraft/
 │   ├── 04_clinical_and_3d_structure/       # ClinVar '26, AlphaMissense, Reactome v83/LORO, 613-PDB & 602-pair 3D (9 scripts)
 │   └── 05_figures/                         # Main Figs. 1-8 & Appendix Figs. A1-A12 scripts + shared style module (16 scripts)
 ├── results/
+│   ├── README.md                           # Exact canonical JSON -> Manuscript Figure / Appendix Table mapping
 │   ├── 00_provenance_and_audits/           # Leakage audits, timestamps, snapshot contract, masked pathways (6 JSONs)
-│   ├── 01_backbones_and_baselines/         # 10-backbone scaling, 20 baselines, LoRA/RGAT-res, OntoProtein (22 JSONs)
+│   ├── 01_backbones_and_baselines/         # Canonical 10-backbone scaling, 20 baselines, LoRA/RGAT-res, OntoProtein (14 JSONs)
 │   ├── 02_geometry_and_ablations/          # Subspace-identity, cross-dim, gamma_max Pareto, KG stress, landscape (5 JSONs)
 │   ├── 03_biology_and_evolution/           # 14 human assays, 23-organ GTEx, ProteinGym DMS, 7-species transfer (9 JSONs)
-│   └── 04_clinical_and_3d_structure/       # ClinVar '26, Reactome v83, AlphaMissense 613-PDB, 602-pair Foldseek/3D (6 JSONs)
+│   ├── 04_clinical_and_3d_structure/       # Canonical ClinVar '26, Reactome v83, AlphaMissense 613-PDB, 3D analyses (5 JSONs)
+│   └── 99_dev_archive/                     # Historical pre-final iteration artifacts retained for provenance (9 JSONs)
 └── docs/
     ├── DATA_SOURCES.md                     # Complete figure-to-dataset & public database provenance tables
     └── REPRODUCIBILITY.md                  # End-to-end categorized stage commands

@@ -92,7 +92,7 @@ def build_bipartite(src_idx: np.ndarray, dst_ids: List[str], n_rows: int, weight
 
 
 def main() -> None:
-    root = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+    root = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
     proc = root / "data/processed"
     snaps = root / "data/kg_snapshots"
     snaps.mkdir(parents=True, exist_ok=True)

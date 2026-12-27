@@ -30,4 +30,4 @@ for sub in association_overall_direct association_by_datasource_direct target di
 done
 
 echo "=== [4] Re-run 01_build_kg.py to incorporate BioGRID 2022 & Open Targets ==="
-echo "Done! Now run: ${PYTHON:-python} $V2/scripts/01_build_kg.py --root $V2"
+echo "Done! Now run: ${PYTHON:-python} $V2/scripts/00_data/01_build_kg.py --root $V2"

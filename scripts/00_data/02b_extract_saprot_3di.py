@@ -29,7 +29,7 @@ SAPROT_REGISTRY: Dict[str, Dict] = {
         "dim": 480,
     },
     "saprot_650m": {
-        "repo": os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "pretrained/SaProt_650M_AF2"),
+        "repo": os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "pretrained/SaProt_650M_AF2"),
         "dim": 1280,
     },
 }
@@ -38,7 +38,7 @@ SAPROT_REGISTRY: Dict[str, Dict] = {
 @torch.no_grad()
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", ".")))
+    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2]))))
     ap.add_argument("--model", type=str, required=True, choices=list(SAPROT_REGISTRY.keys()))
     ap.add_argument("--max_len", type=int, default=1024)
     ap.add_argument("--batch_tokens", type=int, default=12288)

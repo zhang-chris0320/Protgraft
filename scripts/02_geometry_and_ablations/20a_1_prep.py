@@ -10,7 +10,7 @@ from typing import Dict, List
 import numpy as np
 import pandas as pd
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
 BIO = ROOT / "data/bio_external"
 RAW_EXT = ROOT / "data/raw/external_ppi"

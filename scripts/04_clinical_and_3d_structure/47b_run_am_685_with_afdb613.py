@@ -42,9 +42,10 @@ BIO = ROOT / "data/bio_external"
 RES = ROOT / "results"
 PDB_DIR = ROOT / "cache/af_pdbs_v6"
 PDB_DIR.mkdir(parents=True, exist_ok=True)
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-spec6 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/06_eval_clinvar_bioplex_stats.py"))
+spec6 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/04_clinical_and_3d_structure/06_eval_clinvar_bioplex_stats.py"))
 ev06 = importlib.util.module_from_spec(spec6)
 spec6.loader.exec_module(ev06)
 

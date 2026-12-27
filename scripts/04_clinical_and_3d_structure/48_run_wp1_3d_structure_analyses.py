@@ -43,23 +43,26 @@ from sklearn.preprocessing import StandardScaler
 
 ROOT = Path(os.environ.get("PROTGRAFT_ROOT", Path(__file__).resolve().parents[2]))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RES = ROOT / "results"
 PDB_DIR = ROOT / "cache/af_pdbs_v6"
 PDB_DIR.mkdir(parents=True, exist_ok=True)
 FOLDSEEK = ROOT / "tools/foldseek/bin/foldseek"
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-_spec4 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec4 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 mvp04 = importlib.util.module_from_spec(_spec4)
 _spec4.loader.exec_module(mvp04)
 
-_spec6 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/06_eval_clinvar_bioplex_stats.py"))
+_spec6 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/04_clinical_and_3d_structure/06_eval_clinvar_bioplex_stats.py"))
 ev06 = importlib.util.module_from_spec(_spec6)
 _spec6.loader.exec_module(ev06)
 
-from models.graph_residual_v2 import GraphResidualV2, centered_pairwise_preservation_loss
+from protgraft.model import GraphResidualV2, centered_pairwise_preservation_loss
 
 
 # ------------------------------------------------------------------------------

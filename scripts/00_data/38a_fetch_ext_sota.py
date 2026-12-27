@@ -21,7 +21,7 @@ import torch
 os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
 os.environ["HF_HOME"] = os.environ.get("HF_HOME", os.path.expanduser("~/.cache/huggingface"))
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
 BIO = ROOT / "data/bio_external"
 EMB_DIR = ROOT / "data/embeddings_cache"

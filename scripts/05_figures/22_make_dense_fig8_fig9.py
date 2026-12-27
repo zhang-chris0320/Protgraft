@@ -45,7 +45,7 @@ import numpy as np
 from matplotlib.patches import PathPatch, Rectangle
 from matplotlib.path import Path as MplPath
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 FIG.mkdir(parents=True, exist_ok=True)

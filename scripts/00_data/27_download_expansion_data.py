@@ -25,7 +25,7 @@ import zipfile
 from collections import Counter
 from pathlib import Path
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 EXP = ROOT / "data/expansion"
 for sub in ("species", "bio_new", "proteingym"):
     (EXP / sub).mkdir(parents=True, exist_ok=True)

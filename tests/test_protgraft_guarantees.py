@@ -38,7 +38,7 @@ def test_identity_at_initialization() -> None:
     out = model(h, rel_embs, rel_mask, conf)
 
     assert torch.allclose(out["h_final"], h, atol=1e-7)
-    assert float(out["delta"].abs().max()) == 0.0
+    assert float(out["delta"].detach().abs().max()) == 0.0
 
 
 def test_exact_top32_orthogonality_and_displacement_bound() -> None:
@@ -120,3 +120,47 @@ def test_svd_fold_in_exact_identity_consistency() -> None:
     nz = np.linalg.norm(emb_2022, axis=1) > 0.5
     cos = np.sum(emb_2022[nz] * emb_folded[nz], axis=1)
     assert float(np.median(cos)) > 0.999999
+
+
+def test_checkpoint_roundtrip_and_snapshot_v83_resolution(tmp_path) -> None:
+    """Verify GraphResidualV2.from_checkpoint round-trip and transparent v83 snapshot aliasing."""
+    from protgraft.paths import resolve_kg_snapshots_dir
+
+    torch.manual_seed(11)
+    h = _synthetic_anisotropic_proteome(n=64, d=128)
+    model = GraphResidualV2(seq_dim=128, num_relations=4, rel_in_dim=64, gamma_max=0.2)
+    model.set_sequence_stats(h, num_orth_pcs=32)
+    with torch.no_grad():
+        model.alpha.fill_(1.0)
+    ckpt_path = tmp_path / "test_ckpt.pt"
+    torch.save(
+        {
+            "state_dict": model.state_dict(),
+            "config": {
+                "seq_dim": 128,
+                "num_relations": 4,
+                "rel_in_dim": 64,
+                "graph_dim": 256,
+                "conf_dim": 4,
+                "num_orth_pcs": 32,
+                "gamma_max": 0.2,
+                "dropout": 0.1,
+            },
+        },
+        ckpt_path,
+    )
+    loaded, _ = GraphResidualV2.from_checkpoint(ckpt_path)
+    rel_embs, rel_mask, conf = torch.randn(64, 4, 64), torch.ones(64, 4), torch.rand(64, 4)
+    model.eval()
+    with torch.no_grad():
+        assert torch.allclose(model(h, rel_embs, rel_mask, conf)["h_final"], loaded(h, rel_embs, rel_mask, conf)["h_final"], atol=1e-6)
+
+    # Test transparent kg_snapshots -> kg_snapshots_v83 aliasing
+    for snap in ("base_2022_v83", "disease_cross_scale_v83", "pathway_subtree_masked_v83"):
+        d = tmp_path / "data" / "kg_snapshots_v83" / snap
+        d.mkdir(parents=True)
+        (d / "channels.pt").write_bytes(b"stub")
+    resolved = resolve_kg_snapshots_dir(tmp_path)
+    assert (resolved / "base_2022" / "channels.pt").exists()
+    assert (resolved / "disease_cross_scale" / "channels.pt").exists()
+    assert (resolved / "pathway_subtree_masked" / "channels.pt").exists()

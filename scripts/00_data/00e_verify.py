@@ -12,9 +12,10 @@ import torch
 
 torch.set_num_threads(2)
 
-V2 = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+V2 = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 sys.path.insert(0, str(V2))
-from models.graph_residual_v2 import GraphResidualV2, centered_pairwise_preservation_loss
+import sys as _sys; _sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "src"))
+from protgraft.model import GraphResidualV2, centered_pairwise_preservation_loss
 
 print("=== GraphResidualV2 Sanity Check ===")
 for d in [640, 768, 1024, 1280]:

@@ -27,9 +27,11 @@ from sklearn.metrics import roc_auc_score
 
 torch.set_num_threads(2)
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RAW_BG = ROOT / "data/raw/biogrid"
 RAW_EXT = ROOT / "data/raw/external_ppi"
@@ -166,7 +168,7 @@ def main() -> None:
         print(f"[20a] Cache already exists: {out_npz}", flush=True)
         return
 
-    _spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+    _spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
     assert _spec is not None and _spec.loader is not None
     mvp04 = importlib.util.module_from_spec(_spec)
     _spec.loader.exec_module(mvp04)

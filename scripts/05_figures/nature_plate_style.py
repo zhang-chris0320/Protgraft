@@ -207,7 +207,7 @@ def overlay_protein_badge(ax, name: str, x: float, y: float, zoom: float = 0.040
     from PIL import Image
     from matplotlib.offsetbox import OffsetImage, AnnotationBbox, VPacker, TextArea
 
-    p = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "cache/protein_renders")) / f"{name}.png"
+    p = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "cache/protein_renders")) / f"{name}.png"
     if not p.exists():
         return
     im = Image.open(p).convert("RGBA")

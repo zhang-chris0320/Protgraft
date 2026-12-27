@@ -23,23 +23,25 @@ import pandas as pd
 import torch
 from sklearn.metrics import average_precision_score, roc_auc_score, roc_curve
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RES = ROOT / "results"
 sys.path.insert(0, str(ROOT))
 
-_spec04 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec04 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 mvp04 = importlib.util.module_from_spec(_spec04); _spec04.loader.exec_module(mvp04)
 
-_spec06 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/06_eval_clinvar_bioplex_stats.py"))
+_spec06 = importlib.util.spec_from_file_location("ev06", str(ROOT / "scripts/04_clinical_and_3d_structure/06_eval_clinvar_bioplex_stats.py"))
 ev06 = importlib.util.module_from_spec(_spec06); _spec06.loader.exec_module(ev06)
 
-_spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "24_run_orth_necessity_ablation.py"))
+_spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "scripts/02_geometry_and_ablations/24_run_orth_necessity_ablation.py"))
 orth24 = importlib.util.module_from_spec(_spec24); _spec24.loader.exec_module(orth24)
 
-_spec38b = importlib.util.spec_from_file_location("ab38b", str(ROOT / "38b_run_cross_bb_orth_ablation.py"))
+_spec38b = importlib.util.spec_from_file_location("ab38b", str(ROOT / "scripts/02_geometry_and_ablations/38b_run_cross_bb_orth_ablation.py"))
 ab38b = importlib.util.module_from_spec(_spec38b); _spec38b.loader.exec_module(ab38b)
 
 

@@ -8,8 +8,8 @@ from pathlib import Path
 
 os.environ["HF_ENDPOINT"] = "https://hf-mirror.com"
 
-BIO = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "data/expansion/bio_new"))
-PG = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "data/expansion/proteingym"))
+BIO = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "data/expansion/bio_new"))
+PG = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "data/expansion/proteingym"))
 PG.mkdir(parents=True, exist_ok=True)
 
 # 1. Grab kg4sl_dbid2name.csv cleanly

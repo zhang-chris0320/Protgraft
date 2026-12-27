@@ -33,15 +33,16 @@ import torch
 import torch.nn as nn
 import torch.nn.functional as F
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 assert _spec is not None and _spec.loader is not None
 mvp04 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(mvp04)
 
-from models.graph_residual_v2 import centered_pairwise_preservation_loss
+from protgraft.model import centered_pairwise_preservation_loss
 
 
 def build_normalized_adj(edge_u: np.ndarray, edge_v: np.ndarray, n: int, device: torch.device) -> torch.Tensor:
@@ -281,8 +282,9 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     proc = ROOT / "data/processed"
-    snaps = ROOT / "data/kg_snapshots"
-
+    if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+    from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+    snaps = _resolve_kg_snaps(ROOT)
     emb_data = torch.load(ROOT / f"data/embeddings_cache/{args.backbone}_L1024.pt", map_location="cpu", weights_only=False)
     h_seq = emb_data["embeddings"].float().to(device)
     accs = emb_data["uniprot_acc"]

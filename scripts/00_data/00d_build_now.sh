@@ -20,7 +20,7 @@ fi
 
 echo "=== [3] Run 01_build_kg.py ==="
 rm -rf "$V2/data/processed/mmseqs_tmp" "$V2/data/processed/mmseqs_raw_30"*
-"$PY" "$V2/scripts/01_build_kg.py" --root "$V2"
+"$PY" "$V2/scripts/00_data/01_build_kg.py" --root "$V2"
 
 echo "=== [4] Sanity-check GraphResidualV2 model forward pass in bio_embed ==="
 "$PY" -c "

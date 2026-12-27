@@ -6,7 +6,7 @@ import re
 import subprocess
 from pathlib import Path
 
-BIO = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "data/expansion/bio_new"))
+BIO = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "data/expansion/bio_new"))
 BIO.mkdir(parents=True, exist_ok=True)
 
 

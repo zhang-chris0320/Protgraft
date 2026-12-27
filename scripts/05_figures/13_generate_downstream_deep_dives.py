@@ -40,7 +40,7 @@ import scipy.sparse as sp
 from scipy.sparse.linalg import svds
 from sklearn.metrics import average_precision_score, roc_auc_score, roc_curve
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RES = ROOT / "results"
 FIG = ROOT / "figures"
 FONTS = ROOT / "fonts"
@@ -94,8 +94,8 @@ def load_mod(name: str, path: Path):
     return mod
 
 
-mvp04 = load_mod("mvp04", ROOT / "scripts/04_run_mvp.py")
-ev06 = load_mod("ev06", ROOT / "scripts/06_eval_clinvar_bioplex_stats.py")
+mvp04 = load_mod("mvp04", ROOT / "scripts/01_train/04_run_mvp.py")
+ev06 = load_mod("ev06", ROOT / "scripts/04_clinical_and_3d_structure/06_eval_clinvar_bioplex_stats.py")
 
 OT_META = {
     "EFO_0004309": ("Platelet count", "Hematologic / Immune"),
@@ -348,8 +348,9 @@ def compute_all_data() -> Tuple[Dict, Dict]:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     proc = ROOT / "data/processed"
-    snaps = ROOT / "data/kg_snapshots"
-
+    if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+    from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+    snaps = _resolve_kg_snaps(ROOT)
     meta = pd.read_csv(proc / "proteins_meta.tsv", sep="\t")
     accs = meta["uniprot_acc"].tolist()
     genes = meta["gene_symbol"].fillna(meta["uniprot_acc"]).tolist()

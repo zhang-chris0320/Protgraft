@@ -174,6 +174,30 @@ class GraphResidualV2(nn.Module):
         # Exact orthogonal projection is already enforced in forward(); returns exact 0.0
         return gated_dir.new_zeros(())
 
+    @classmethod
+    def from_checkpoint(
+        cls,
+        path: str | "os.PathLike[str]",
+        map_location: str | torch.device = "cpu",
+    ) -> Tuple["GraphResidualV2", Dict]:
+        """Load a released ProtGraft checkpoint (.pt) with its embedded U_32 orthogonal basis."""
+        ckpt = torch.load(path, map_location=map_location, weights_only=False)
+        cfg = ckpt["config"]
+        model = cls(
+            seq_dim=cfg["seq_dim"],
+            num_relations=cfg["num_relations"],
+            rel_in_dim=cfg["rel_in_dim"],
+            graph_dim=cfg.get("graph_dim", 256),
+            conf_dim=cfg.get("conf_dim", 4),
+            gamma_max=cfg.get("gamma_max", 0.5),
+            dropout=cfg.get("dropout", 0.1),
+        )
+        num_pcs = int(cfg.get("num_orth_pcs", ckpt["state_dict"]["top_pcs"].shape[1]))
+        model.register_buffer("top_pcs", torch.empty(cfg["seq_dim"], num_pcs))
+        model.load_state_dict(ckpt["state_dict"])
+        model.eval()
+        return model, ckpt
+
 
 @torch.no_grad()
 def inductive_knn_fallback(

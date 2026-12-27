@@ -600,7 +600,7 @@ def parse_opentargets_direct(
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", ".")))
+    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2]))))
     args = ap.parse_args()
 
     raw = args.root / "data/raw"

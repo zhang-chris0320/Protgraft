@@ -43,16 +43,17 @@ import torch.nn.functional as F
 from sklearn.decomposition import TruncatedSVD
 from transformers import AutoModel, AutoTokenizer
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-from models.graph_residual_v2 import (
+from protgraft.model import (
     RelationDisentangledEncoder,
     centered_pairwise_preservation_loss,
 )
 
 # Import exact evaluation utilities from scripts/04_run_mvp.py for 100% parity
-_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 assert _spec is not None and _spec.loader is not None
 mvp04 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(mvp04)
@@ -561,7 +562,9 @@ def main() -> None:
 
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     proc = ROOT / "data/processed"
-    snaps = ROOT / "data/kg_snapshots"
+    if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+    from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+    snaps = _resolve_kg_snaps(ROOT)
     repo = "facebook/esm2_t30_150M_UR50D"
 
     emb_data = torch.load(ROOT / f"data/embeddings_cache/esm2_150m_L{args.max_len}.pt", map_location="cpu", weights_only=False)

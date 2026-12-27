@@ -56,7 +56,7 @@ MODEL_REGISTRY: Dict[str, Dict] = {
         "space_sep": True,
     },
     "keap": {
-        "repo": os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "pretrained/KeAP/KeAP"),
+        "repo": os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "pretrained/KeAP/KeAP"),
         "kind": "encoder",
         "dim": 1024,
         "space_sep": True,
@@ -67,7 +67,7 @@ MODEL_REGISTRY: Dict[str, Dict] = {
 @torch.no_grad()
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", ".")))
+    ap.add_argument("--root", type=Path, default=Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2]))))
     ap.add_argument("--model", type=str, required=True, choices=list(MODEL_REGISTRY.keys()))
     ap.add_argument("--max_len", type=int, default=1024)
     ap.add_argument("--batch_tokens", type=int, default=16384)

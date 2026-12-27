@@ -32,24 +32,26 @@ import torch.nn as nn
 import torch.nn.functional as F
 from sklearn.metrics import average_precision_score
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 RES = ROOT / "results"
 sys.path.insert(0, str(ROOT))
 
-_spec03 = importlib.util.spec_from_file_location("ch03", str(ROOT / "scripts/03_build_kg_channels.py"))
+_spec03 = importlib.util.spec_from_file_location("ch03", str(ROOT / "scripts/01_train/03_build_kg_channels.py"))
 assert _spec03 is not None and _spec03.loader is not None
 ch03 = importlib.util.module_from_spec(_spec03)
 _spec03.loader.exec_module(ch03)
 
-_spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "24_run_orth_necessity_ablation.py"))
+_spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "scripts/02_geometry_and_ablations/24_run_orth_necessity_ablation.py"))
 assert _spec24 is not None and _spec24.loader is not None
 orth24 = importlib.util.module_from_spec(_spec24)
 _spec24.loader.exec_module(orth24)
 mvp04 = orth24.mvp04
 
-_spec30 = importlib.util.spec_from_file_location("kg30", str(ROOT / "30_run_kg_baselines_16m.py"))
+_spec30 = importlib.util.spec_from_file_location("kg30", str(ROOT / "scripts/01_train/30_run_kg_baselines_16m.py"))
 assert _spec30 is not None and _spec30.loader is not None
 kg30 = importlib.util.module_from_spec(_spec30)
 _spec30.loader.exec_module(kg30)
@@ -212,7 +214,7 @@ def main():
     }
 
     # Shared eval labels (from 38b)
-    _sp38b = importlib.util.spec_from_file_location("ab38b", str(ROOT / "38b_run_cross_bb_orth_ablation.py"))
+    _sp38b = importlib.util.spec_from_file_location("ab38b", str(ROOT / "scripts/02_geometry_and_ablations/38b_run_cross_bb_orth_ablation.py"))
     ab38b = importlib.util.module_from_spec(_sp38b)
     _sp38b.loader.exec_module(ab38b)
     ds = ab38b.load_shared_datasets()

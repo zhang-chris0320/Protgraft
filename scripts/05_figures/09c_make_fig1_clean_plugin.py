@@ -29,7 +29,7 @@ from matplotlib.patches import (
 )
 
 _LOCAL_SCRATCH = Path("./")
-_REMOTE_ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+_REMOTE_ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 if _LOCAL_SCRATCH.exists():
     FIG = _LOCAL_SCRATCH / "figures"
     FONTS = _LOCAL_SCRATCH / "fonts"

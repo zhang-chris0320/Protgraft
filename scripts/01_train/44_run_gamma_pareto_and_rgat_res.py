@@ -25,10 +25,13 @@ import torch.nn as nn
 import torch.nn.functional as F
 from sklearn.metrics import average_precision_score, roc_auc_score
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 RES = ROOT / "results"
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
 def _load_mod(name: str, path: Path):
@@ -38,12 +41,12 @@ def _load_mod(name: str, path: Path):
     spec.loader.exec_module(mod)
     return mod
 
-orth24 = _load_mod("orth24", ROOT / "24_run_orth_necessity_ablation.py")
-cross38 = _load_mod("cross38", ROOT / "38b_run_cross_bb_orth_ablation.py")
-gnn08 = _load_mod("gnn08", ROOT / "scripts/08_gnn_baselines.py")
+orth24 = _load_mod("orth24", ROOT / "scripts/02_geometry_and_ablations/24_run_orth_necessity_ablation.py")
+cross38 = _load_mod("cross38", ROOT / "scripts/02_geometry_and_ablations/38b_run_cross_bb_orth_ablation.py")
+gnn08 = _load_mod("gnn08", ROOT / "scripts/01_train/08_gnn_baselines.py")
 mvp04 = orth24.mvp04
 
-from models.graph_residual_v2 import GraphResidualV2, centered_pairwise_preservation_loss
+from protgraft.model import GraphResidualV2, centered_pairwise_preservation_loss
 
 
 def train_protgraft_gamma(

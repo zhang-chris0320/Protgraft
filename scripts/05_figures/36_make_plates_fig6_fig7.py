@@ -50,7 +50,7 @@ from nature_plate_style import (
 )
 
 init_nature_rc()
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RES = ROOT / "results"
 OUT = RES / "nature_plates"
 OUT.mkdir(parents=True, exist_ok=True)

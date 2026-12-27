@@ -27,7 +27,9 @@ from scipy.stats import mannwhitneyu, spearmanr
 
 ROOT = Path(os.environ.get("PROTGRAFT_ROOT", Path(__file__).resolve().parents[2]))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RES = ROOT / "results"
 PDB_DIR = ROOT / "cache/af_pdbs_v6"
@@ -36,7 +38,7 @@ FOLDSEEK = ROOT / "tools/foldseek/bin/foldseek"
 sys.path.insert(0, str(ROOT))
 
 # Reuse exact helper functions from 48_run_wp1_3d_structure_analyses.py
-_spec48 = importlib.util.spec_from_file_location("wp1_48", str(ROOT / "48_run_wp1_3d_structure_analyses.py"))
+_spec48 = importlib.util.spec_from_file_location("wp1_48", str(ROOT / "scripts/04_clinical_and_3d_structure/48_run_wp1_3d_structure_analyses.py"))
 wp1 = importlib.util.module_from_spec(_spec48)
 _spec48.loader.exec_module(wp1)
 

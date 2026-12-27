@@ -13,7 +13,7 @@ pa.set_cpu_count(1)
 pa.set_io_thread_count(1)
 pa.set_memory_pool(pa.system_memory_pool())
 
-V2 = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+V2 = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 RAW = V2 / "data/raw/opentargets"
 PROC = V2 / "data/processed"
 OUT = PROC / "channel_disease_ot_26.12.parquet"

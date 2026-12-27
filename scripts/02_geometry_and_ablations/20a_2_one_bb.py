@@ -24,15 +24,17 @@ import torch.nn.functional as F
 torch.set_num_threads(8)
 DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
-SNAPS = ROOT / "data/kg_snapshots"
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RAW_BG = ROOT / "data/raw/biogrid"
 CACHE = ROOT / "cache"
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / "src"))
 
-from models.graph_residual_v2 import GraphResidualV2, centered_pairwise_preservation_loss  # pure torch ONLY!
+from protgraft.model import GraphResidualV2, centered_pairwise_preservation_loss  # pure torch ONLY!
 
 # Low-memory exact SVD patch (chunked covariance eigh: ~6 MB instead of 3 GB!)
 _orig_svd = torch.linalg.svd

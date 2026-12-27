@@ -26,10 +26,10 @@ import torch
 import torch.nn.functional as F
 from sklearn.metrics import average_precision_score, silhouette_score
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 sys.path.insert(0, str(ROOT))
 
-_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 assert _spec is not None and _spec.loader is not None
 mvp04 = importlib.util.module_from_spec(_spec)
 _spec.loader.exec_module(mvp04)
@@ -48,8 +48,9 @@ def main() -> None:
     t0 = time.time()
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
     proc = ROOT / "data/processed"
-    snaps = ROOT / "data/kg_snapshots"
-
+    if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+    from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+    snaps = _resolve_kg_snaps(ROOT)
     meta = pd.read_csv(proc / "proteins_meta.tsv", sep="\t")
     accs = meta["uniprot_acc"].tolist()
     gene_map = dict(zip(meta["uniprot_acc"], meta["gene_symbol"].fillna(meta["uniprot_acc"])))

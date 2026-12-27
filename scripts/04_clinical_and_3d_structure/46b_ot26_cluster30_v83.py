@@ -16,14 +16,16 @@ import numpy as np
 import pandas as pd
 import torch
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 SNAPS_V83 = ROOT / "data/kg_snapshots_v83"
 RES = ROOT / "results"
 sys.path.insert(0, str(ROOT))
 
-spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "24_run_orth_necessity_ablation.py"))
+spec24 = importlib.util.spec_from_file_location("orth24", str(ROOT / "scripts/02_geometry_and_ablations/24_run_orth_necessity_ablation.py"))
 orth24 = importlib.util.module_from_spec(spec24); spec24.loader.exec_module(orth24)
 mvp04 = orth24.mvp04
 

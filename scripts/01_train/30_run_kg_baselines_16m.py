@@ -33,19 +33,22 @@ from sklearn.linear_model import Ridge
 from sklearn.metrics import average_precision_score, r2_score, roc_auc_score
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 RES = ROOT / "results"
+sys.path.insert(0, str(ROOT / "src"))
 sys.path.insert(0, str(ROOT))
 
-_spec4 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/04_run_mvp.py"))
+_spec4 = importlib.util.spec_from_file_location("mvp04", str(ROOT / "scripts/01_train/04_run_mvp.py"))
 assert _spec4 is not None and _spec4.loader is not None
 mvp04 = importlib.util.module_from_spec(_spec4)
 _spec4.loader.exec_module(mvp04)
 
-from models.graph_residual_v2 import RelationDisentangledEncoder
+from protgraft.model import RelationDisentangledEncoder
 
 SEEDS = [42, 3407, 2026]
 KD = {

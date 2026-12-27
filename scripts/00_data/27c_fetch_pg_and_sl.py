@@ -5,7 +5,7 @@ import os
 import subprocess
 from pathlib import Path
 
-ROOT = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", "."), "data/expansion"))
+ROOT = Path(os.path.join(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])), "data/expansion"))
 BIO = ROOT / "bio_new"
 PG = ROOT / "proteingym"
 BIO.mkdir(parents=True, exist_ok=True)

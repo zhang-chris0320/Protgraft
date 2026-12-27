@@ -36,9 +36,11 @@ from sklearn.linear_model import Ridge
 from sklearn.metrics import average_precision_score, roc_auc_score
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path(os.environ.get("PROTGRAFT_ROOT", "."))
+ROOT = Path(os.environ.get("PROTGRAFT_ROOT", str(Path(__file__).resolve().parents[2])))
 PROC = ROOT / "data/processed"
-SNAPS = ROOT / "data/kg_snapshots"
+if str(ROOT / "src") not in sys.path: sys.path.insert(0, str(ROOT / "src"))
+from protgraft.paths import resolve_kg_snapshots_dir as _resolve_kg_snaps
+SNAPS = _resolve_kg_snaps(ROOT)
 BIO = ROOT / "data/bio_external"
 CACHE = ROOT / "data/embeddings_cache"
 RES = ROOT / "results"
@@ -53,8 +55,8 @@ def load_mod(name: str, rel: str):
     return mod
 
 
-mvp04 = load_mod("mvp04", "scripts/04_run_mvp.py")
-ev06 = load_mod("ev06", "scripts/06_eval_clinvar_bioplex_stats.py")
+mvp04 = load_mod("mvp04", "scripts/01_train/04_run_mvp.py")
+ev06 = load_mod("ev06", "scripts/04_clinical_and_3d_structure/06_eval_clinvar_bioplex_stats.py")
 
 
 @torch.no_grad()
