@@ -1,0 +1,419 @@
+{
+  "cross_platform_hpa_to_opencell": {
+    "n_hpa_train_strict": 11831,
+    "n_opencell_test": 1307,
+    "shared_organelles": [
+      "Nucleoplasm",
+      "Cytosol",
+      "Vesicles",
+      "Plasma membrane",
+      "Endoplasmic reticulum",
+      "Golgi apparatus"
+    ],
+    "backbones": {
+      "esm2_150m": {
+        "Frozen": {
+          "macro_auroc": 0.7211,
+          "macro_auprc": 0.4089,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7003,
+              "auprc": 0.579
+            },
+            "Cytosol": {
+              "auroc": 0.7323,
+              "auprc": 0.6432
+            },
+            "Vesicles": {
+              "auroc": 0.6906,
+              "auprc": 0.4035
+            },
+            "Plasma membrane": {
+              "auroc": 0.7682,
+              "auprc": 0.3498
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.77,
+              "auprc": 0.3218
+            },
+            "Golgi apparatus": {
+              "auroc": 0.6653,
+              "auprc": 0.1559
+            }
+          }
+        },
+        "Delta_Orth": {
+          "macro_auroc": 0.8122,
+          "macro_auprc": 0.4963,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7679,
+              "auprc": 0.6217
+            },
+            "Cytosol": {
+              "auroc": 0.7719,
+              "auprc": 0.7006
+            },
+            "Vesicles": {
+              "auroc": 0.8273,
+              "auprc": 0.5664
+            },
+            "Plasma membrane": {
+              "auroc": 0.845,
+              "auprc": 0.4191
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8398,
+              "auprc": 0.4182
+            },
+            "Golgi apparatus": {
+              "auroc": 0.8212,
+              "auprc": 0.2519
+            }
+          }
+        },
+        "ProtGraft": {
+          "macro_auroc": 0.7897,
+          "macro_auprc": 0.4784,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7513,
+              "auprc": 0.6233
+            },
+            "Cytosol": {
+              "auroc": 0.7822,
+              "auprc": 0.7005
+            },
+            "Vesicles": {
+              "auroc": 0.7826,
+              "auprc": 0.5354
+            },
+            "Plasma membrane": {
+              "auroc": 0.8045,
+              "auprc": 0.3706
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8395,
+              "auprc": 0.4137
+            },
+            "Golgi apparatus": {
+              "auroc": 0.7779,
+              "auprc": 0.227
+            }
+          }
+        }
+      },
+      "progen2_small": {
+        "Frozen": {
+          "macro_auroc": 0.6665,
+          "macro_auprc": 0.3521,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.5888,
+              "auprc": 0.4874
+            },
+            "Cytosol": {
+              "auroc": 0.6162,
+              "auprc": 0.5755
+            },
+            "Vesicles": {
+              "auroc": 0.6139,
+              "auprc": 0.3231
+            },
+            "Plasma membrane": {
+              "auroc": 0.755,
+              "auprc": 0.2815
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.7732,
+              "auprc": 0.3121
+            },
+            "Golgi apparatus": {
+              "auroc": 0.6519,
+              "auprc": 0.1332
+            }
+          }
+        },
+        "Delta_Orth": {
+          "macro_auroc": 0.8036,
+          "macro_auprc": 0.4963,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7679,
+              "auprc": 0.6202
+            },
+            "Cytosol": {
+              "auroc": 0.7946,
+              "auprc": 0.7141
+            },
+            "Vesicles": {
+              "auroc": 0.7948,
+              "auprc": 0.531
+            },
+            "Plasma membrane": {
+              "auroc": 0.8566,
+              "auprc": 0.4639
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8259,
+              "auprc": 0.4012
+            },
+            "Golgi apparatus": {
+              "auroc": 0.782,
+              "auprc": 0.2475
+            }
+          }
+        },
+        "ProtGraft": {
+          "macro_auroc": 0.7899,
+          "macro_auprc": 0.4842,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.743,
+              "auprc": 0.6008
+            },
+            "Cytosol": {
+              "auroc": 0.7883,
+              "auprc": 0.7285
+            },
+            "Vesicles": {
+              "auroc": 0.7601,
+              "auprc": 0.4907
+            },
+            "Plasma membrane": {
+              "auroc": 0.8241,
+              "auprc": 0.3637
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8386,
+              "auprc": 0.4683
+            },
+            "Golgi apparatus": {
+              "auroc": 0.7855,
+              "auprc": 0.2534
+            }
+          }
+        }
+      },
+      "saprot_650m": {
+        "Frozen": {
+          "macro_auroc": 0.7442,
+          "macro_auprc": 0.415,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7658,
+              "auprc": 0.6426
+            },
+            "Cytosol": {
+              "auroc": 0.7572,
+              "auprc": 0.6915
+            },
+            "Vesicles": {
+              "auroc": 0.674,
+              "auprc": 0.354
+            },
+            "Plasma membrane": {
+              "auroc": 0.7449,
+              "auprc": 0.319
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.7815,
+              "auprc": 0.314
+            },
+            "Golgi apparatus": {
+              "auroc": 0.7418,
+              "auprc": 0.1692
+            }
+          }
+        },
+        "Delta_Orth": {
+          "macro_auroc": 0.8037,
+          "macro_auprc": 0.5052,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7723,
+              "auprc": 0.6393
+            },
+            "Cytosol": {
+              "auroc": 0.7778,
+              "auprc": 0.702
+            },
+            "Vesicles": {
+              "auroc": 0.8115,
+              "auprc": 0.5593
+            },
+            "Plasma membrane": {
+              "auroc": 0.8296,
+              "auprc": 0.4244
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8171,
+              "auprc": 0.4332
+            },
+            "Golgi apparatus": {
+              "auroc": 0.8139,
+              "auprc": 0.2728
+            }
+          }
+        },
+        "ProtGraft": {
+          "macro_auroc": 0.7822,
+          "macro_auprc": 0.4642,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7402,
+              "auprc": 0.6224
+            },
+            "Cytosol": {
+              "auroc": 0.7872,
+              "auprc": 0.7365
+            },
+            "Vesicles": {
+              "auroc": 0.7534,
+              "auprc": 0.4424
+            },
+            "Plasma membrane": {
+              "auroc": 0.7949,
+              "auprc": 0.3835
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8057,
+              "auprc": 0.3531
+            },
+            "Golgi apparatus": {
+              "auroc": 0.8119,
+              "auprc": 0.2473
+            }
+          }
+        }
+      },
+      "keap": {
+        "Frozen": {
+          "macro_auroc": 0.6869,
+          "macro_auprc": 0.3693,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.6634,
+              "auprc": 0.5435
+            },
+            "Cytosol": {
+              "auroc": 0.699,
+              "auprc": 0.636
+            },
+            "Vesicles": {
+              "auroc": 0.6276,
+              "auprc": 0.3529
+            },
+            "Plasma membrane": {
+              "auroc": 0.7039,
+              "auprc": 0.2785
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.7078,
+              "auprc": 0.238
+            },
+            "Golgi apparatus": {
+              "auroc": 0.7194,
+              "auprc": 0.167
+            }
+          }
+        },
+        "Delta_Orth": {
+          "macro_auroc": 0.798,
+          "macro_auprc": 0.4925,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7563,
+              "auprc": 0.6218
+            },
+            "Cytosol": {
+              "auroc": 0.7846,
+              "auprc": 0.7088
+            },
+            "Vesicles": {
+              "auroc": 0.7996,
+              "auprc": 0.5255
+            },
+            "Plasma membrane": {
+              "auroc": 0.8369,
+              "auprc": 0.4458
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.834,
+              "auprc": 0.4153
+            },
+            "Golgi apparatus": {
+              "auroc": 0.7765,
+              "auprc": 0.2381
+            }
+          }
+        },
+        "ProtGraft": {
+          "macro_auroc": 0.767,
+          "macro_auprc": 0.4515,
+          "per_organelle": {
+            "Nucleoplasm": {
+              "auroc": 0.7155,
+              "auprc": 0.5783
+            },
+            "Cytosol": {
+              "auroc": 0.7707,
+              "auprc": 0.7064
+            },
+            "Vesicles": {
+              "auroc": 0.7267,
+              "auprc": 0.4499
+            },
+            "Plasma membrane": {
+              "auroc": 0.7903,
+              "auprc": 0.3663
+            },
+            "Endoplasmic reticulum": {
+              "auroc": 0.8018,
+              "auprc": 0.3792
+            },
+            "Golgi apparatus": {
+              "auroc": 0.797,
+              "auprc": 0.229
+            }
+          }
+        }
+      }
+    }
+  },
+  "cross_species_human_to_yeast": {
+    "target_species": "Saccharomyces cerevisiae (UP000002311)",
+    "n_proteins": 6066,
+    "ppi_2022_edges": 18793,
+    "ppi_2026_novel_delta_edges": 10061,
+    "zero_retrain_gradient_steps": 0,
+    "top32_cka": 1.0,
+    "max_u32_leak": 4.108e-05,
+    "intrinsic_gravy_spearman": {
+      "frozen": 0.9888,
+      "human_protgraft_zeroshot": 0.9875
+    },
+    "temporal_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.0685,
+        "hits10": 0.136,
+        "hits25": 0.2148,
+        "n_edges": 2500
+      },
+      "human_protgraft_zeroshot": {
+        "mrr500": 0.0964,
+        "hits10": 0.192,
+        "hits25": 0.2984,
+        "n_edges": 2500
+      }
+    },
+    "go_mf_top30_auprc": {
+      "frozen": 0.5737,
+      "human_protgraft_zeroshot": 0.5967
+    },
+    "go_cc_subcellular_top15_auprc": {
+      "frozen": 0.508,
+      "human_protgraft_zeroshot": 0.5609
+    }
+  }
+}

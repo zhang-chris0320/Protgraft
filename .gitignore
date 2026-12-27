@@ -1,0 +1,43 @@
+# Python & build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+
+# OS & editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# Large raw databases, model weights, and binary embedding caches
+# (Download via scripts/00_data/ or the companion Zenodo data bundle)
+data/raw/
+data/processed/
+data/embeddings_cache/
+data/kg_channels/
+pretrained/
+tools/
+checkpoints/
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.safetensors
+*.npz
+*.parquet
+*.h5
+*.pdb
+*.cif
+*.tar.gz
+*.zip
+*.log
+
+# Local secrets / environment variables
+.env
+.env.*
+*.pem
+*.key

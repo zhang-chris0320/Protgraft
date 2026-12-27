@@ -1,0 +1,453 @@
+{
+  "Frozen": {
+    "geometry": {
+      "cka_top32": 1.0,
+      "cka_full": 1.0,
+      "centered_self_cos": 1.0,
+      "pc1_32_energy_pct": 0.0,
+      "max_abs_delta_u32": 0.0
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.694,
+      "meltome_tm_r2": 0.4763,
+      "gravy_rho": 0.9878,
+      "gravy_r2": 0.9832,
+      "hpa_membrane_auroc": 0.9706,
+      "gnomad_loeuf_rho": 0.6926,
+      "gomf_top50_auprc": 0.21
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.694,
+      "gravy": 0.9878,
+      "hpa_membrane": 0.9706,
+      "gnomad_synz": 0.3629,
+      "hpa_subcellular": 0.2643,
+      "opencell_loc": 0.5009,
+      "gnomad_loeuf": 0.6926,
+      "gtex_tau": 0.6123,
+      "corum_auroc": 0.6684,
+      "opencell_ppi_mrr": 0.0385,
+      "clingen_hi_ar": 0.7374,
+      "hpa_fda": 0.8742,
+      "gomf_obs": 0.21,
+      "gomf_cold": 0.21,
+      "biogrid26_mrr": 0.0538
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.0,
+      "delta_gravy": 0.0,
+      "delta_membrane": 0.0,
+      "delta_clingen": 0.0
+    }
+  },
+  "Direct_Concat": {
+    "geometry": {
+      "cka_top32": 0.2165,
+      "cka_full": 0.4523,
+      "centered_self_cos": -0.0077,
+      "pc1_32_energy_pct": 10.851129,
+      "max_abs_delta_u32": 7.89
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": -0.3131,
+      "meltome_tm_r2": -175.1403,
+      "gravy_rho": -0.2387,
+      "gravy_r2": -17.7977,
+      "hpa_membrane_auroc": 0.3962,
+      "gnomad_loeuf_rho": 0.2701,
+      "gomf_top50_auprc": 0.0354
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6587,
+      "gravy": 0.9297,
+      "hpa_membrane": 0.9596,
+      "gnomad_synz": 0.3459,
+      "hpa_subcellular": 0.2941,
+      "opencell_loc": 0.6427,
+      "gnomad_loeuf": 0.7081,
+      "gtex_tau": 0.7061,
+      "corum_auroc": 0.9264,
+      "opencell_ppi_mrr": 0.1451,
+      "clingen_hi_ar": 0.8414,
+      "hpa_fda": 0.9246,
+      "gomf_obs": 0.2362,
+      "gomf_cold": 0.1979,
+      "biogrid26_mrr": 0.1391
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.6716,
+      "delta_gravy": 0.9646,
+      "delta_membrane": 0.9626,
+      "delta_clingen": 0.8397
+    }
+  },
+  "No_Orth": {
+    "geometry": {
+      "cka_top32": 0.9136,
+      "cka_full": 0.9057,
+      "centered_self_cos": 0.8929,
+      "pc1_32_energy_pct": 53.067536,
+      "max_abs_delta_u32": 1.06
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5802,
+      "meltome_tm_r2": -0.1758,
+      "gravy_rho": 0.9102,
+      "gravy_r2": 0.7104,
+      "hpa_membrane_auroc": 0.9502,
+      "gnomad_loeuf_rho": 0.6525,
+      "gomf_top50_auprc": 0.2106
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6892,
+      "gravy": 0.981,
+      "hpa_membrane": 0.9681,
+      "gnomad_synz": 0.3655,
+      "hpa_subcellular": 0.2808,
+      "opencell_loc": 0.6052,
+      "gnomad_loeuf": 0.7196,
+      "gtex_tau": 0.7059,
+      "corum_auroc": 0.8659,
+      "opencell_ppi_mrr": 0.0757,
+      "clingen_hi_ar": 0.8498,
+      "hpa_fda": 0.9034,
+      "gomf_obs": 0.2414,
+      "gomf_cold": 0.2223,
+      "biogrid26_mrr": 0.0909
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4826,
+      "delta_gravy": 0.6909,
+      "delta_membrane": 0.8781,
+      "delta_clingen": 0.8344
+    }
+  },
+  "Random_32": {
+    "geometry": {
+      "cka_top32": 0.917,
+      "cka_full": 0.9063,
+      "centered_self_cos": 0.8902,
+      "pc1_32_energy_pct": 49.714744,
+      "max_abs_delta_u32": 1.03
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5462,
+      "meltome_tm_r2": -0.5007,
+      "gravy_rho": 0.9197,
+      "gravy_r2": 0.778,
+      "hpa_membrane_auroc": 0.9485,
+      "gnomad_loeuf_rho": 0.6527,
+      "gomf_top50_auprc": 0.2146
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6895,
+      "gravy": 0.9827,
+      "hpa_membrane": 0.968,
+      "gnomad_synz": 0.3659,
+      "hpa_subcellular": 0.2848,
+      "opencell_loc": 0.6024,
+      "gnomad_loeuf": 0.7196,
+      "gtex_tau": 0.7089,
+      "corum_auroc": 0.8682,
+      "opencell_ppi_mrr": 0.0748,
+      "clingen_hi_ar": 0.8677,
+      "hpa_fda": 0.9079,
+      "gomf_obs": 0.2427,
+      "gomf_cold": 0.222,
+      "biogrid26_mrr": 0.0918
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4746,
+      "delta_gravy": 0.682,
+      "delta_membrane": 0.8713,
+      "delta_clingen": 0.8327
+    }
+  },
+  "Bottom_32": {
+    "geometry": {
+      "cka_top32": 0.9137,
+      "cka_full": 0.9059,
+      "centered_self_cos": 0.8921,
+      "pc1_32_energy_pct": 53.012248,
+      "max_abs_delta_u32": 1.06
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5757,
+      "meltome_tm_r2": -0.2095,
+      "gravy_rho": 0.9073,
+      "gravy_r2": 0.6947,
+      "hpa_membrane_auroc": 0.9481,
+      "gnomad_loeuf_rho": 0.6495,
+      "gomf_top50_auprc": 0.2094
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6906,
+      "gravy": 0.9806,
+      "hpa_membrane": 0.9684,
+      "gnomad_synz": 0.3645,
+      "hpa_subcellular": 0.2822,
+      "opencell_loc": 0.6041,
+      "gnomad_loeuf": 0.7186,
+      "gtex_tau": 0.7054,
+      "corum_auroc": 0.8647,
+      "opencell_ppi_mrr": 0.0752,
+      "clingen_hi_ar": 0.8521,
+      "hpa_fda": 0.9021,
+      "gomf_obs": 0.2419,
+      "gomf_cold": 0.2219,
+      "biogrid26_mrr": 0.0922
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4852,
+      "delta_gravy": 0.6903,
+      "delta_membrane": 0.8802,
+      "delta_clingen": 0.8425
+    }
+  },
+  "ProtGraft_k8": {
+    "geometry": {
+      "cka_top32": 0.991,
+      "cka_full": 0.9495,
+      "centered_self_cos": 0.8793,
+      "pc1_32_energy_pct": 20.20726,
+      "max_abs_delta_u32": 0.555
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.587,
+      "meltome_tm_r2": 0.0679,
+      "gravy_rho": 0.9271,
+      "gravy_r2": 0.8309,
+      "hpa_membrane_auroc": 0.945,
+      "gnomad_loeuf_rho": 0.6519,
+      "gomf_top50_auprc": 0.2031
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6888,
+      "gravy": 0.9848,
+      "hpa_membrane": 0.9686,
+      "gnomad_synz": 0.3677,
+      "hpa_subcellular": 0.2857,
+      "opencell_loc": 0.6125,
+      "gnomad_loeuf": 0.7201,
+      "gtex_tau": 0.7076,
+      "corum_auroc": 0.844,
+      "opencell_ppi_mrr": 0.0658,
+      "clingen_hi_ar": 0.8573,
+      "hpa_fda": 0.9022,
+      "gomf_obs": 0.2445,
+      "gomf_cold": 0.2239,
+      "biogrid26_mrr": 0.0856
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4757,
+      "delta_gravy": 0.6456,
+      "delta_membrane": 0.864,
+      "delta_clingen": 0.8446
+    }
+  },
+  "ProtGraft_k16": {
+    "geometry": {
+      "cka_top32": 0.9963,
+      "cka_full": 0.9493,
+      "centered_self_cos": 0.8768,
+      "pc1_32_energy_pct": 12.016448,
+      "max_abs_delta_u32": 0.454
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5841,
+      "meltome_tm_r2": 0.1143,
+      "gravy_rho": 0.9471,
+      "gravy_r2": 0.9003,
+      "hpa_membrane_auroc": 0.9036,
+      "gnomad_loeuf_rho": 0.6511,
+      "gomf_top50_auprc": 0.2029
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6903,
+      "gravy": 0.9853,
+      "hpa_membrane": 0.968,
+      "gnomad_synz": 0.3668,
+      "hpa_subcellular": 0.2831,
+      "opencell_loc": 0.6142,
+      "gnomad_loeuf": 0.72,
+      "gtex_tau": 0.7079,
+      "corum_auroc": 0.8402,
+      "opencell_ppi_mrr": 0.0647,
+      "clingen_hi_ar": 0.8625,
+      "hpa_fda": 0.8994,
+      "gomf_obs": 0.2424,
+      "gomf_cold": 0.2243,
+      "biogrid26_mrr": 0.0838
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4707,
+      "delta_gravy": 0.638,
+      "delta_membrane": 0.8553,
+      "delta_clingen": 0.8548
+    }
+  },
+  "ProtGraft_k32": {
+    "geometry": {
+      "cka_top32": 1.0,
+      "cka_full": 0.9504,
+      "centered_self_cos": 0.8745,
+      "pc1_32_energy_pct": 0.0,
+      "max_abs_delta_u32": 3.16e-05
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5952,
+      "meltome_tm_r2": 0.1848,
+      "gravy_rho": 0.9481,
+      "gravy_r2": 0.9109,
+      "hpa_membrane_auroc": 0.9298,
+      "gnomad_loeuf_rho": 0.6199,
+      "gomf_top50_auprc": 0.1964
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6915,
+      "gravy": 0.9852,
+      "hpa_membrane": 0.9683,
+      "gnomad_synz": 0.3647,
+      "hpa_subcellular": 0.2854,
+      "opencell_loc": 0.616,
+      "gnomad_loeuf": 0.7197,
+      "gtex_tau": 0.7062,
+      "corum_auroc": 0.834,
+      "opencell_ppi_mrr": 0.0634,
+      "clingen_hi_ar": 0.8551,
+      "hpa_fda": 0.8995,
+      "gomf_obs": 0.2436,
+      "gomf_cold": 0.2237,
+      "biogrid26_mrr": 0.0817
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4714,
+      "delta_gravy": 0.6335,
+      "delta_membrane": 0.8559,
+      "delta_clingen": 0.8583
+    }
+  },
+  "ProtGraft_k64": {
+    "geometry": {
+      "cka_top32": 1.0,
+      "cka_full": 0.9482,
+      "centered_self_cos": 0.8727,
+      "pc1_32_energy_pct": 0.0,
+      "max_abs_delta_u32": 2.82e-05
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5856,
+      "meltome_tm_r2": 0.1163,
+      "gravy_rho": 0.9504,
+      "gravy_r2": 0.9185,
+      "hpa_membrane_auroc": 0.9341,
+      "gnomad_loeuf_rho": 0.4897,
+      "gomf_top50_auprc": 0.194
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6917,
+      "gravy": 0.9855,
+      "hpa_membrane": 0.9678,
+      "gnomad_synz": 0.3677,
+      "hpa_subcellular": 0.2884,
+      "opencell_loc": 0.6169,
+      "gnomad_loeuf": 0.72,
+      "gtex_tau": 0.704,
+      "corum_auroc": 0.8309,
+      "opencell_ppi_mrr": 0.0614,
+      "clingen_hi_ar": 0.8679,
+      "hpa_fda": 0.899,
+      "gomf_obs": 0.2448,
+      "gomf_cold": 0.2225,
+      "biogrid26_mrr": 0.0806
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4713,
+      "delta_gravy": 0.6223,
+      "delta_membrane": 0.8526,
+      "delta_clingen": 0.8532
+    }
+  },
+  "ProtGraft_k128": {
+    "geometry": {
+      "cka_top32": 1.0,
+      "cka_full": 0.945,
+      "centered_self_cos": 0.8715,
+      "pc1_32_energy_pct": 0.0,
+      "max_abs_delta_u32": 2.3e-05
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.5336,
+      "meltome_tm_r2": -0.389,
+      "gravy_rho": 0.9568,
+      "gravy_r2": 0.9441,
+      "hpa_membrane_auroc": 0.9337,
+      "gnomad_loeuf_rho": 0.3809,
+      "gomf_top50_auprc": 0.1838
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6926,
+      "gravy": 0.9855,
+      "hpa_membrane": 0.9679,
+      "gnomad_synz": 0.3671,
+      "hpa_subcellular": 0.2889,
+      "opencell_loc": 0.6061,
+      "gnomad_loeuf": 0.718,
+      "gtex_tau": 0.7059,
+      "corum_auroc": 0.8301,
+      "opencell_ppi_mrr": 0.0603,
+      "clingen_hi_ar": 0.8535,
+      "hpa_fda": 0.9019,
+      "gomf_obs": 0.2467,
+      "gomf_cold": 0.2232,
+      "biogrid26_mrr": 0.0799
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": 0.4582,
+      "delta_gravy": 0.6151,
+      "delta_membrane": 0.8434,
+      "delta_clingen": 0.8294
+    }
+  },
+  "EqualNorm_RandDir": {
+    "geometry": {
+      "cka_top32": 1.0,
+      "cka_full": 0.9989,
+      "centered_self_cos": 0.8717,
+      "pc1_32_energy_pct": 0.0,
+      "max_abs_delta_u32": 6.17e-05
+    },
+    "frozen_probe_zero_retrain": {
+      "meltome_tm_rho": 0.4907,
+      "meltome_tm_r2": -0.0279,
+      "gravy_rho": 0.9317,
+      "gravy_r2": 0.9013,
+      "hpa_membrane_auroc": 0.9203,
+      "gnomad_loeuf_rho": 0.5011,
+      "gomf_top50_auprc": 0.1662
+    },
+    "retrained_bio_15": {
+      "meltome_tm": 0.6396,
+      "gravy": 0.9762,
+      "hpa_membrane": 0.9596,
+      "gnomad_synz": 0.3411,
+      "hpa_subcellular": 0.2284,
+      "opencell_loc": 0.419,
+      "gnomad_loeuf": 0.6541,
+      "gtex_tau": 0.549,
+      "corum_auroc": 0.6636,
+      "opencell_ppi_mrr": 0.0374,
+      "clingen_hi_ar": 0.701,
+      "hpa_fda": 0.8389,
+      "gomf_obs": 0.1639,
+      "gomf_cold": 0.1639,
+      "biogrid26_mrr": 0.0531
+    },
+    "delta_isolated_leakage": {
+      "delta_meltome_tm": -0.0065,
+      "delta_gravy": 0.0116,
+      "delta_membrane": 0.5036,
+      "delta_clingen": 0.4339
+    }
+  }
+}

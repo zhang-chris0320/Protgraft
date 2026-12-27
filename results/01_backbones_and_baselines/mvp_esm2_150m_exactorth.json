@@ -1,0 +1,405 @@
+{
+  "backbone": "esm2_150m",
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "methods": {
+    "M5_GraphResidualV2": [
+      {
+        "seed": 42,
+        "geom_base": {
+          "raw_self_cos_med": 0.9841,
+          "centered_self_cos_med": 0.8731,
+          "cka_top32_pcs": 1.0,
+          "cka_all_centered": 0.9496
+        },
+        "adapter_info_base": {
+          "gamma": 0.17987513542175293,
+          "rel_weights_mean": [
+            0.20607152581214905,
+            0.18068677186965942,
+            0.31874018907546997,
+            0.29450151324272156
+          ],
+          "gate_mean_obs": 0.9886855483055115,
+          "gate_mean_ind": 0.16470006108283997,
+          "gate_mean_all_cold": 0.2447660118341446
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.2361,
+          "micro_auprc": 0.6605
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.2113,
+          "micro_auprc": 0.5383
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1286,
+            "hits10": 0.277,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1511,
+            "hits10": 0.235,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1667,
+            "hits10": 0.2643,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0668,
+            "hits10": 0.1195,
+            "n": 2000
+          }
+        },
+        "ppi_loro": {
+          "no_reactome": {
+            "biogrid_both_seen": {
+              "mrr": 0.1214,
+              "hits10": 0.2685,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1531,
+              "hits10": 0.2314,
+              "n": 1945
+            }
+          },
+          "no_disease": {
+            "biogrid_both_seen": {
+              "mrr": 0.1248,
+              "hits10": 0.255,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1547,
+              "hits10": 0.2427,
+              "n": 1945
+            }
+          },
+          "ppi_only": {
+            "biogrid_both_seen": {
+              "mrr": 0.1168,
+              "hits10": 0.2325,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1833,
+              "hits10": 0.2915,
+              "n": 1945
+            }
+          }
+        },
+        "adapter_info_disease": {
+          "gamma": 0.17262056469917297,
+          "rel_weights_mean": [
+            0.2708204686641693,
+            0.2426820695400238,
+            0.48649755120277405,
+            0.0
+          ],
+          "gate_mean_obs": 0.982551097869873,
+          "gate_mean_ind": 0.16795165836811066
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0854,
+          "micro_auprc": 0.0829
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0756,
+          "micro_auprc": 0.0708
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0264,
+          "micro_auprc": 0.0181
+        },
+        "adapter_info_pathway": {
+          "gamma": 0.1793132722377777,
+          "rel_weights_mean": [
+            0.20999161899089813,
+            0.17597226798534393,
+            0.31633973121643066,
+            0.29769641160964966
+          ],
+          "gate_mean_obs": 0.9884979724884033,
+          "gate_mean_ind": 0.15993542969226837
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.5372,
+          "micro_auprc": 0.653
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.4301,
+          "micro_auprc": 0.5544
+        }
+      },
+      {
+        "seed": 3407,
+        "geom_base": {
+          "raw_self_cos_med": 0.984,
+          "centered_self_cos_med": 0.8726,
+          "cka_top32_pcs": 1.0,
+          "cka_all_centered": 0.9518
+        },
+        "adapter_info_base": {
+          "gamma": 0.18018771708011627,
+          "rel_weights_mean": [
+            0.21726515889167786,
+            0.1839369386434555,
+            0.32888010144233704,
+            0.2699178159236908
+          ],
+          "gate_mean_obs": 0.9884286522865295,
+          "gate_mean_ind": 0.16155651211738586,
+          "gate_mean_all_cold": 0.2402288019657135
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.2402,
+          "micro_auprc": 0.6573
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.2143,
+          "micro_auprc": 0.52
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.127,
+            "hits10": 0.2585,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1673,
+            "hits10": 0.2504,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.178,
+            "hits10": 0.2817,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0619,
+            "hits10": 0.1135,
+            "n": 2000
+          }
+        },
+        "ppi_loro": {
+          "no_reactome": {
+            "biogrid_both_seen": {
+              "mrr": 0.1182,
+              "hits10": 0.268,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.156,
+              "hits10": 0.2478,
+              "n": 1945
+            }
+          },
+          "no_disease": {
+            "biogrid_both_seen": {
+              "mrr": 0.1299,
+              "hits10": 0.2645,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.169,
+              "hits10": 0.2488,
+              "n": 1945
+            }
+          },
+          "ppi_only": {
+            "biogrid_both_seen": {
+              "mrr": 0.1154,
+              "hits10": 0.2345,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1804,
+              "hits10": 0.2869,
+              "n": 1945
+            }
+          }
+        },
+        "adapter_info_disease": {
+          "gamma": -0.17094434797763824,
+          "rel_weights_mean": [
+            0.2756952941417694,
+            0.23989000916481018,
+            0.4844147562980652,
+            0.0
+          ],
+          "gate_mean_obs": 0.9822812080383301,
+          "gate_mean_ind": 0.16658495366573334
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0847,
+          "micro_auprc": 0.0827
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0735,
+          "micro_auprc": 0.0686
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0263,
+          "micro_auprc": 0.0193
+        },
+        "adapter_info_pathway": {
+          "gamma": 0.17970769107341766,
+          "rel_weights_mean": [
+            0.21925830841064453,
+            0.17202340066432953,
+            0.3304795026779175,
+            0.27823883295059204
+          ],
+          "gate_mean_obs": 0.9888426065444946,
+          "gate_mean_ind": 0.1590345948934555
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.5441,
+          "micro_auprc": 0.6565
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.4376,
+          "micro_auprc": 0.5609
+        }
+      },
+      {
+        "seed": 2026,
+        "geom_base": {
+          "raw_self_cos_med": 0.9818,
+          "centered_self_cos_med": 0.8583,
+          "cka_top32_pcs": 1.0,
+          "cka_all_centered": 0.9364
+        },
+        "adapter_info_base": {
+          "gamma": -0.1927468329668045,
+          "rel_weights_mean": [
+            0.21544092893600464,
+            0.18544884026050568,
+            0.32479551434516907,
+            0.2743147611618042
+          ],
+          "gate_mean_obs": 0.9872864484786987,
+          "gate_mean_ind": 0.16262678802013397,
+          "gate_mean_all_cold": 0.24576890468597412
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.2377,
+          "micro_auprc": 0.6606
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.2086,
+          "micro_auprc": 0.5199
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1259,
+            "hits10": 0.2685,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1625,
+            "hits10": 0.2458,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1784,
+            "hits10": 0.2776,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.064,
+            "hits10": 0.1095,
+            "n": 2000
+          }
+        },
+        "ppi_loro": {
+          "no_reactome": {
+            "biogrid_both_seen": {
+              "mrr": 0.12,
+              "hits10": 0.248,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1463,
+              "hits10": 0.2201,
+              "n": 1945
+            }
+          },
+          "no_disease": {
+            "biogrid_both_seen": {
+              "mrr": 0.118,
+              "hits10": 0.2395,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1529,
+              "hits10": 0.2283,
+              "n": 1945
+            }
+          },
+          "ppi_only": {
+            "biogrid_both_seen": {
+              "mrr": 0.1122,
+              "hits10": 0.2335,
+              "n": 2000
+            },
+            "biogrid_one_unseen": {
+              "mrr": 0.1857,
+              "hits10": 0.2807,
+              "n": 1945
+            }
+          }
+        },
+        "adapter_info_disease": {
+          "gamma": -0.1744408756494522,
+          "rel_weights_mean": [
+            0.27017951011657715,
+            0.24194768071174622,
+            0.487872838973999,
+            0.0
+          ],
+          "gate_mean_obs": 0.98179692029953,
+          "gate_mean_ind": 0.16825184226036072
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0877,
+          "micro_auprc": 0.0861
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0752,
+          "micro_auprc": 0.0716
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0237,
+          "micro_auprc": 0.0192
+        },
+        "adapter_info_pathway": {
+          "gamma": -0.18431700766086578,
+          "rel_weights_mean": [
+            0.21188078820705414,
+            0.17862509191036224,
+            0.32819855213165283,
+            0.2812955677509308
+          ],
+          "gate_mean_obs": 0.9875961542129517,
+          "gate_mean_ind": 0.16300338506698608
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.5391,
+          "micro_auprc": 0.6555
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.4297,
+          "micro_auprc": 0.5593
+        }
+      }
+    ]
+  }
+}

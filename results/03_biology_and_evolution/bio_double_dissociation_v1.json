@@ -1,0 +1,2691 @@
+{
+  "dataset_coverage": {
+    "meltome_tm": 9595,
+    "hpa_membrane": 19525,
+    "hpa_subcellular": 13430,
+    "opencell_localization": 1307,
+    "opencell_novel_ppi": 16467,
+    "gnomad_loeuf": 17222,
+    "gnomad_pli_pos": 3060,
+    "depmap_pan_essential_pos": 435,
+    "gtex_tau": 18592,
+    "hpa_single_cell_tau": 18663,
+    "corum_novel_pairs": 8688,
+    "clingen_hi_vs_ar": {
+      "hi": 427,
+      "ar": 595
+    },
+    "hpa_fda_targets": 851,
+    "paralog_gtex_pairs": 11963
+  },
+  "backbones": {
+    "esm2_150m": {
+      "Frozen": {
+        "meltome_tm": {
+          "spearman": 0.694,
+          "pearson": 0.6915,
+          "r2": 0.4763,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9878,
+          "pearson": 0.9916,
+          "r2": 0.9832,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9706,
+          "auprc": 0.9561,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6661,
+          "macro_auprc": 0.2643,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8151,
+          "macro_auprc": 0.5009,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6926,
+          "pearson": 0.6925,
+          "r2": 0.4777,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.839,
+          "auprc": 0.5302,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3629,
+          "pearson": 0.482,
+          "r2": 0.2234,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5653,
+          "auprc": 0.0294,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6123,
+          "pearson": 0.6091,
+          "r2": 0.3701,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6723,
+          "pearson": 0.6665,
+          "r2": 0.4428,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6684,
+          "pos_cos_med": 0.2041,
+          "neg_cos_med": -0.0116,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0375,
+          "hits10": 0.0725,
+          "hits25": 0.14,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7374,
+          "auprc": 0.6716,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8742,
+          "auprc": 0.2734,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "U32_Only": {
+        "meltome_tm": {
+          "spearman": 0.6306,
+          "pearson": 0.6364,
+          "r2": 0.4037,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9588,
+          "pearson": 0.9671,
+          "r2": 0.9352,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9551,
+          "auprc": 0.9307,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6756,
+          "macro_auprc": 0.2503,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7685,
+          "macro_auprc": 0.4228,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6378,
+          "pearson": 0.6433,
+          "r2": 0.4134,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8216,
+          "auprc": 0.479,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3663,
+          "pearson": 0.4619,
+          "r2": 0.2111,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5664,
+          "auprc": 0.0342,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.5243,
+          "pearson": 0.5247,
+          "r2": 0.2751,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.5933,
+          "pearson": 0.5866,
+          "r2": 0.3432,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6668,
+          "pos_cos_med": 0.2479,
+          "neg_cos_med": -0.0135,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0361,
+          "hits10": 0.069,
+          "hits25": 0.132,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8048,
+          "auprc": 0.7472,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8285,
+          "auprc": 0.1453,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "Delta_Orth": {
+        "meltome_tm": {
+          "spearman": 0.4714,
+          "pearson": 0.4601,
+          "r2": 0.2052,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.6335,
+          "pearson": 0.6137,
+          "r2": 0.3681,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.8559,
+          "auprc": 0.719,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.662,
+          "macro_auprc": 0.2695,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8328,
+          "macro_auprc": 0.5414,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.5862,
+          "pearson": 0.5814,
+          "r2": 0.3369,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8363,
+          "auprc": 0.5179,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.1472,
+          "pearson": 0.154,
+          "r2": 0.0167,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5982,
+          "auprc": 0.0311,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6568,
+          "pearson": 0.6515,
+          "r2": 0.424,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6631,
+          "pearson": 0.6575,
+          "r2": 0.4303,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.8952,
+          "pos_cos_med": 0.8591,
+          "neg_cos_med": 0.0513,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.1305,
+          "hits10": 0.2835,
+          "hits25": 0.4515,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8583,
+          "auprc": 0.8197,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8967,
+          "auprc": 0.3791,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "ProtGraft": {
+        "meltome_tm": {
+          "spearman": 0.6915,
+          "pearson": 0.6895,
+          "r2": 0.474,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9852,
+          "pearson": 0.9898,
+          "r2": 0.9798,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9683,
+          "auprc": 0.9531,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.675,
+          "macro_auprc": 0.2854,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8822,
+          "macro_auprc": 0.616,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7197,
+          "pearson": 0.7211,
+          "r2": 0.5191,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8666,
+          "auprc": 0.6045,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3647,
+          "pearson": 0.4806,
+          "r2": 0.2228,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5797,
+          "auprc": 0.0309,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.7062,
+          "pearson": 0.7053,
+          "r2": 0.4958,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.7385,
+          "pearson": 0.7316,
+          "r2": 0.5341,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.834,
+          "pos_cos_med": 0.397,
+          "neg_cos_med": -0.0123,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0612,
+          "hits10": 0.122,
+          "hits25": 0.248,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8551,
+          "auprc": 0.8214,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8995,
+          "auprc": 0.4556,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "paralog_gtex_divergence_audit": {
+        "spearman_delta_orth_vs_gtex_div": 0.2471,
+        "pvalue_delta_orth": 7.104e-166,
+        "spearman_frozen_vs_gtex_div": 0.1464,
+        "n_paralog_pairs": 11963
+      }
+    },
+    "progen2_small": {
+      "Frozen": {
+        "meltome_tm": {
+          "spearman": 0.6561,
+          "pearson": 0.6456,
+          "r2": 0.4087,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9596,
+          "pearson": 0.9679,
+          "r2": 0.9366,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9577,
+          "auprc": 0.939,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6338,
+          "macro_auprc": 0.2242,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7666,
+          "macro_auprc": 0.4036,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6646,
+          "pearson": 0.6713,
+          "r2": 0.4452,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.7974,
+          "auprc": 0.4906,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3468,
+          "pearson": 0.4429,
+          "r2": 0.1753,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5321,
+          "auprc": 0.0242,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.5098,
+          "pearson": 0.5088,
+          "r2": 0.2493,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.5895,
+          "pearson": 0.585,
+          "r2": 0.335,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.5592,
+          "pos_cos_med": 0.1909,
+          "neg_cos_med": 0.01,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0274,
+          "hits10": 0.048,
+          "hits25": 0.099,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7653,
+          "auprc": 0.7272,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8206,
+          "auprc": 0.3138,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "U32_Only": {
+        "meltome_tm": {
+          "spearman": 0.6003,
+          "pearson": 0.5898,
+          "r2": 0.3466,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.8998,
+          "pearson": 0.9084,
+          "r2": 0.8252,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9276,
+          "auprc": 0.8997,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6612,
+          "macro_auprc": 0.2244,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7411,
+          "macro_auprc": 0.3736,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6434,
+          "pearson": 0.6473,
+          "r2": 0.4186,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8232,
+          "auprc": 0.4924,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3549,
+          "pearson": 0.4367,
+          "r2": 0.1885,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5343,
+          "auprc": 0.0277,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.3949,
+          "pearson": 0.4063,
+          "r2": 0.1647,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.5131,
+          "pearson": 0.5184,
+          "r2": 0.268,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.5607,
+          "pos_cos_med": 0.2307,
+          "neg_cos_med": 0.013,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0261,
+          "hits10": 0.0445,
+          "hits25": 0.0995,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7996,
+          "auprc": 0.7686,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8054,
+          "auprc": 0.1431,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "Delta_Orth": {
+        "meltome_tm": {
+          "spearman": 0.4996,
+          "pearson": 0.4987,
+          "r2": 0.2447,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.7314,
+          "pearson": 0.7812,
+          "r2": 0.6097,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.8746,
+          "auprc": 0.7938,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6628,
+          "macro_auprc": 0.2659,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8216,
+          "macro_auprc": 0.5659,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.64,
+          "pearson": 0.6365,
+          "r2": 0.4049,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8505,
+          "auprc": 0.5492,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.1647,
+          "pearson": 0.1707,
+          "r2": 0.0164,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.6264,
+          "auprc": 0.0407,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6836,
+          "pearson": 0.6849,
+          "r2": 0.4687,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6977,
+          "pearson": 0.694,
+          "r2": 0.4807,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.9041,
+          "pos_cos_med": 0.8586,
+          "neg_cos_med": 0.03,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.1217,
+          "hits10": 0.281,
+          "hits25": 0.4515,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8198,
+          "auprc": 0.7743,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.9215,
+          "auprc": 0.464,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "ProtGraft": {
+        "meltome_tm": {
+          "spearman": 0.6552,
+          "pearson": 0.6518,
+          "r2": 0.418,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9524,
+          "pearson": 0.9622,
+          "r2": 0.9257,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9552,
+          "auprc": 0.9383,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6678,
+          "macro_auprc": 0.2718,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8457,
+          "macro_auprc": 0.5698,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7124,
+          "pearson": 0.7139,
+          "r2": 0.5083,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8634,
+          "auprc": 0.5969,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3545,
+          "pearson": 0.4551,
+          "r2": 0.1954,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5703,
+          "auprc": 0.0289,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6929,
+          "pearson": 0.6933,
+          "r2": 0.4786,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.7235,
+          "pearson": 0.7186,
+          "r2": 0.5145,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.8633,
+          "pos_cos_med": 0.6242,
+          "neg_cos_med": -0.0003,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0695,
+          "hits10": 0.149,
+          "hits25": 0.2805,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8392,
+          "auprc": 0.7866,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.902,
+          "auprc": 0.5188,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "paralog_gtex_divergence_audit": {
+        "spearman_delta_orth_vs_gtex_div": 0.2204,
+        "pvalue_delta_orth": 1.348e-131,
+        "spearman_frozen_vs_gtex_div": 0.1914,
+        "n_paralog_pairs": 11963
+      }
+    },
+    "saprot_650m": {
+      "Frozen": {
+        "meltome_tm": {
+          "spearman": 0.6963,
+          "pearson": 0.7009,
+          "r2": 0.4858,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9906,
+          "pearson": 0.9938,
+          "r2": 0.9876,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9721,
+          "auprc": 0.9591,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6531,
+          "macro_auprc": 0.251,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8087,
+          "macro_auprc": 0.4951,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7032,
+          "pearson": 0.7021,
+          "r2": 0.4886,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8526,
+          "auprc": 0.5402,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3626,
+          "pearson": 0.4778,
+          "r2": 0.2149,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5414,
+          "auprc": 0.0257,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6342,
+          "pearson": 0.622,
+          "r2": 0.3813,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.694,
+          "pearson": 0.6824,
+          "r2": 0.4619,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6839,
+          "pos_cos_med": 0.2234,
+          "neg_cos_med": -0.017,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0385,
+          "hits10": 0.0705,
+          "hits25": 0.1545,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7464,
+          "auprc": 0.6815,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8779,
+          "auprc": 0.4109,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "U32_Only": {
+        "meltome_tm": {
+          "spearman": 0.6536,
+          "pearson": 0.6448,
+          "r2": 0.4152,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9387,
+          "pearson": 0.9548,
+          "r2": 0.9112,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9491,
+          "auprc": 0.918,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6645,
+          "macro_auprc": 0.2391,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7744,
+          "macro_auprc": 0.4237,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6696,
+          "pearson": 0.6712,
+          "r2": 0.4501,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8362,
+          "auprc": 0.5101,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3774,
+          "pearson": 0.4608,
+          "r2": 0.2104,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.6125,
+          "auprc": 0.0311,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.5041,
+          "pearson": 0.5006,
+          "r2": 0.2499,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.5896,
+          "pearson": 0.5742,
+          "r2": 0.3287,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6832,
+          "pos_cos_med": 0.2728,
+          "neg_cos_med": -0.0173,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0351,
+          "hits10": 0.067,
+          "hits25": 0.154,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7907,
+          "auprc": 0.7262,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8309,
+          "auprc": 0.1552,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "Delta_Orth": {
+        "meltome_tm": {
+          "spearman": 0.4897,
+          "pearson": 0.4776,
+          "r2": 0.2228,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.6547,
+          "pearson": 0.6654,
+          "r2": 0.4354,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.8685,
+          "auprc": 0.7544,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6574,
+          "macro_auprc": 0.2697,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8184,
+          "macro_auprc": 0.5117,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6151,
+          "pearson": 0.6166,
+          "r2": 0.3797,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8455,
+          "auprc": 0.5354,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.1507,
+          "pearson": 0.1751,
+          "r2": 0.022,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5463,
+          "auprc": 0.0259,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6681,
+          "pearson": 0.666,
+          "r2": 0.4433,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6863,
+          "pearson": 0.6786,
+          "r2": 0.4596,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.869,
+          "pos_cos_med": 0.804,
+          "neg_cos_med": 0.0812,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.1118,
+          "hits10": 0.247,
+          "hits25": 0.4,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8205,
+          "auprc": 0.8,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8895,
+          "auprc": 0.4006,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "ProtGraft": {
+        "meltome_tm": {
+          "spearman": 0.696,
+          "pearson": 0.7008,
+          "r2": 0.4843,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9898,
+          "pearson": 0.9932,
+          "r2": 0.9864,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.971,
+          "auprc": 0.9576,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6643,
+          "macro_auprc": 0.2745,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8529,
+          "macro_auprc": 0.561,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7222,
+          "pearson": 0.7198,
+          "r2": 0.5141,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8545,
+          "auprc": 0.5858,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3638,
+          "pearson": 0.4765,
+          "r2": 0.2126,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5643,
+          "auprc": 0.0274,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.707,
+          "pearson": 0.7034,
+          "r2": 0.4892,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.7432,
+          "pearson": 0.7354,
+          "r2": 0.537,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.7568,
+          "pos_cos_med": 0.2995,
+          "neg_cos_med": -0.0133,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0493,
+          "hits10": 0.099,
+          "hits25": 0.203,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8293,
+          "auprc": 0.7702,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.9056,
+          "auprc": 0.5295,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "paralog_gtex_divergence_audit": {
+        "spearman_delta_orth_vs_gtex_div": 0.2073,
+        "pvalue_delta_orth": 2.609e-116,
+        "spearman_frozen_vs_gtex_div": 0.1356,
+        "n_paralog_pairs": 11963
+      }
+    },
+    "keap": {
+      "Frozen": {
+        "meltome_tm": {
+          "spearman": 0.6484,
+          "pearson": 0.6473,
+          "r2": 0.4088,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9801,
+          "pearson": 0.9831,
+          "r2": 0.9664,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.961,
+          "auprc": 0.9462,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6307,
+          "macro_auprc": 0.2306,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7657,
+          "macro_auprc": 0.4317,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7286,
+          "pearson": 0.7266,
+          "r2": 0.5255,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8586,
+          "auprc": 0.5789,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3595,
+          "pearson": 0.4678,
+          "r2": 0.2033,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5318,
+          "auprc": 0.0258,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6193,
+          "pearson": 0.6163,
+          "r2": 0.3727,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6954,
+          "pearson": 0.685,
+          "r2": 0.4669,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6643,
+          "pos_cos_med": 0.4311,
+          "neg_cos_med": 0.0365,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0316,
+          "hits10": 0.0655,
+          "hits25": 0.134,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7567,
+          "auprc": 0.6928,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8321,
+          "auprc": 0.2801,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "U32_Only": {
+        "meltome_tm": {
+          "spearman": 0.5781,
+          "pearson": 0.5797,
+          "r2": 0.3341,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9355,
+          "pearson": 0.9555,
+          "r2": 0.9127,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9313,
+          "auprc": 0.8975,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6582,
+          "macro_auprc": 0.232,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.7554,
+          "macro_auprc": 0.4147,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6674,
+          "pearson": 0.6669,
+          "r2": 0.4442,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8487,
+          "auprc": 0.5508,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3654,
+          "pearson": 0.4586,
+          "r2": 0.2079,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5932,
+          "auprc": 0.0302,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.5249,
+          "pearson": 0.5245,
+          "r2": 0.2747,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6125,
+          "pearson": 0.6068,
+          "r2": 0.368,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.6659,
+          "pos_cos_med": 0.5025,
+          "neg_cos_med": 0.0446,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0316,
+          "hits10": 0.0615,
+          "hits25": 0.121,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8246,
+          "auprc": 0.7585,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.8112,
+          "auprc": 0.1395,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "Delta_Orth": {
+        "meltome_tm": {
+          "spearman": 0.4822,
+          "pearson": 0.46,
+          "r2": 0.204,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.6576,
+          "pearson": 0.6585,
+          "r2": 0.4249,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.8556,
+          "auprc": 0.7203,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6507,
+          "macro_auprc": 0.262,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.8365,
+          "macro_auprc": 0.5663,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.6005,
+          "pearson": 0.6002,
+          "r2": 0.3592,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8445,
+          "auprc": 0.5339,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.1373,
+          "pearson": 0.167,
+          "r2": 0.0141,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5936,
+          "auprc": 0.0313,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.6776,
+          "pearson": 0.6722,
+          "r2": 0.4518,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.6916,
+          "pearson": 0.68,
+          "r2": 0.4602,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.8895,
+          "pos_cos_med": 0.865,
+          "neg_cos_med": 0.0756,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.1191,
+          "hits10": 0.263,
+          "hits25": 0.413,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.7896,
+          "auprc": 0.7606,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.9036,
+          "auprc": 0.4517,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "ProtGraft": {
+        "meltome_tm": {
+          "spearman": 0.6555,
+          "pearson": 0.6497,
+          "r2": 0.4108,
+          "n_train": 6734,
+          "n_test": 1874
+        },
+        "seq_gravy": {
+          "spearman": 0.9792,
+          "pearson": 0.9828,
+          "r2": 0.9659,
+          "n_train": 14206,
+          "n_test": 4345
+        },
+        "hpa_membrane": {
+          "auroc": 0.9611,
+          "auprc": 0.9469,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 1257
+        },
+        "hpa_subcellular": {
+          "macro_auroc": 0.6543,
+          "macro_auprc": 0.2609,
+          "n_classes": 12,
+          "n_train": 9305,
+          "n_test": 2770
+        },
+        "opencell_localization": {
+          "macro_auroc": 0.851,
+          "macro_auprc": 0.5665,
+          "n_classes": 8,
+          "n_train": 919,
+          "n_test": 251
+        },
+        "gnomad_loeuf": {
+          "spearman": 0.7456,
+          "pearson": 0.743,
+          "r2": 0.5507,
+          "n_train": 11897,
+          "n_test": 3565
+        },
+        "gnomad_pli": {
+          "auroc": 0.8756,
+          "auprc": 0.6167,
+          "n_train": 11897,
+          "n_test": 3565,
+          "n_test_pos": 621
+        },
+        "gnomad_synz_negctrl": {
+          "spearman": 0.3661,
+          "pearson": 0.4747,
+          "r2": 0.2104,
+          "n_train": 11978,
+          "n_test": 3616
+        },
+        "depmap_pan_essential": {
+          "auroc": 0.5511,
+          "auprc": 0.0287,
+          "n_train": 11918,
+          "n_test": 3573,
+          "n_test_pos": 82
+        },
+        "gtex_tissue_tau": {
+          "spearman": 0.7161,
+          "pearson": 0.7138,
+          "r2": 0.506,
+          "n_train": 12867,
+          "n_test": 3821
+        },
+        "hpa_sc_tau": {
+          "spearman": 0.7576,
+          "pearson": 0.7491,
+          "r2": 0.5598,
+          "n_train": 12905,
+          "n_test": 3859
+        },
+        "corum_complex_retrieval": {
+          "auroc": 0.7589,
+          "pos_cos_med": 0.5168,
+          "neg_cos_med": 0.0244,
+          "n_pos": 5000
+        },
+        "opencell_novel_ppi": {
+          "mrr500": 0.0531,
+          "hits10": 0.111,
+          "hits25": 0.2415,
+          "n_edges": 2000
+        },
+        "clingen_hi_vs_ar": {
+          "auroc": 0.8739,
+          "auprc": 0.8312,
+          "n_train": 682,
+          "n_test": 224,
+          "n_test_pos": 96
+        },
+        "hpa_fda_drug_target": {
+          "auroc": 0.894,
+          "auprc": 0.4976,
+          "n_train": 13423,
+          "n_test": 4099,
+          "n_test_pos": 169
+        }
+      },
+      "paralog_gtex_divergence_audit": {
+        "spearman_delta_orth_vs_gtex_div": 0.2122,
+        "pvalue_delta_orth": 7.17e-122,
+        "spearman_frozen_vs_gtex_div": 0.235,
+        "n_paralog_pairs": 11963
+      }
+    }
+  },
+  "cross_organ_hotswap": {
+    "Liver": {
+      "n_expressed_proteins": 9247,
+      "n_organ_ppi_edges": 48736,
+      "hotswap_time_sec": 0.0347,
+      "n_organ_enriched": 596,
+      "organ_co_enrichment_auroc_frozen": 0.5882,
+      "organ_co_enrichment_auroc_organ_graft": 0.5911
+    },
+    "Heart": {
+      "n_expressed_proteins": 9723,
+      "n_organ_ppi_edges": 51981,
+      "hotswap_time_sec": 0.0338,
+      "n_organ_enriched": 587,
+      "organ_co_enrichment_auroc_frozen": 0.5526,
+      "organ_co_enrichment_auroc_organ_graft": 0.562
+    }
+  },
+  "case_study_external_profiles": {
+    "ABCA1": {
+      "uniprot": "O95477",
+      "hpa_subcellular": [
+        "Golgi apparatus",
+        "Plasma membrane"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.427,
+      "gtex_top_tissues": [
+        [
+          "adrenal gland",
+          34.1
+        ],
+        [
+          "liver",
+          26.7
+        ],
+        [
+          "adipose tissue",
+          16.3
+        ],
+        [
+          "intestine",
+          15.1
+        ],
+        [
+          "breast",
+          12.8
+        ]
+      ],
+      "gnomad_loeuf": 0.563,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 48.93,
+      "clingen_hi_ar": null,
+      "fda_target": true
+    },
+    "ABCA4": {
+      "uniprot": "P78363",
+      "hpa_subcellular": [
+        "Endoplasmic reticulum"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.963,
+      "gtex_top_tissues": [
+        [
+          "retina",
+          328.7
+        ],
+        [
+          "kidney",
+          6.7
+        ],
+        [
+          "skin",
+          0.9
+        ],
+        [
+          "intestine",
+          0.6
+        ],
+        [
+          "liver",
+          0.5
+        ]
+      ],
+      "gnomad_loeuf": 0.786,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "MYH10": {
+      "uniprot": "P35580",
+      "hpa_subcellular": [
+        "Actin filaments",
+        "Cytosol",
+        "Mitochondria"
+      ],
+      "opencell_subcellular": [
+        "cytoskeleton"
+      ],
+      "gtex_tau": 0.668,
+      "gtex_top_tissues": [
+        [
+          "blood vessel",
+          253.8
+        ],
+        [
+          "lung",
+          30.4
+        ],
+        [
+          "heart muscle",
+          13.4
+        ],
+        [
+          "endometrium",
+          13.4
+        ],
+        [
+          "fallopian tube",
+          12.3
+        ]
+      ],
+      "gnomad_loeuf": 0.249,
+      "gnomad_pli": 1.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 47.52,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "MYH2": {
+      "uniprot": "Q9UKX2",
+      "hpa_subcellular": [
+        "Focal adhesion sites"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.945,
+      "gtex_top_tissues": [
+        [
+          "skeletal muscle",
+          2304.2
+        ],
+        [
+          "salivary gland",
+          110.3
+        ],
+        [
+          "intestine",
+          1.7
+        ],
+        [
+          "breast",
+          0.7
+        ],
+        [
+          "thyroid gland",
+          0.7
+        ]
+      ],
+      "gnomad_loeuf": 0.673,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "ACVR1C": {
+      "uniprot": "Q8NER5",
+      "hpa_subcellular": [],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.79,
+      "gtex_top_tissues": [
+        [
+          "adipose tissue",
+          8.4
+        ],
+        [
+          "breast",
+          6.1
+        ],
+        [
+          "brain",
+          3.9
+        ],
+        [
+          "pituitary gland",
+          2.1
+        ],
+        [
+          "ovary",
+          1.8
+        ]
+      ],
+      "gnomad_loeuf": 0.6,
+      "gnomad_pli": 0.175,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "TGFBR1": {
+      "uniprot": "P36897",
+      "hpa_subcellular": [
+        "Primary cilium",
+        "Plasma membrane",
+        "Primary cilium tip"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.34,
+      "gtex_top_tissues": [
+        [
+          "blood vessel",
+          27.2
+        ],
+        [
+          "intestine",
+          17.4
+        ],
+        [
+          "stomach",
+          17.2
+        ],
+        [
+          "endometrium",
+          13.1
+        ],
+        [
+          "lung",
+          11.7
+        ]
+      ],
+      "gnomad_loeuf": 0.509,
+      "gnomad_pli": 0.964,
+      "achilles_essential_lines": 24,
+      "meltome_tm": 48.55,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "FOLR1": {
+      "uniprot": "P15328",
+      "hpa_subcellular": [],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.698,
+      "gtex_top_tissues": [
+        [
+          "lung",
+          100.0
+        ],
+        [
+          "salivary gland",
+          96.9
+        ],
+        [
+          "kidney",
+          91.8
+        ],
+        [
+          "thyroid gland",
+          32.8
+        ],
+        [
+          "fallopian tube",
+          32.5
+        ]
+      ],
+      "gnomad_loeuf": 0.735,
+      "gnomad_pli": 0.138,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": null,
+      "fda_target": true
+    },
+    "FOLR2": {
+      "uniprot": "P14207",
+      "hpa_subcellular": [],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.449,
+      "gtex_top_tissues": [
+        [
+          "adipose tissue",
+          66.5
+        ],
+        [
+          "blood vessel",
+          32.5
+        ],
+        [
+          "lymphoid tissue",
+          26.9
+        ],
+        [
+          "adrenal gland",
+          25.4
+        ],
+        [
+          "breast",
+          24.3
+        ]
+      ],
+      "gnomad_loeuf": 0.954,
+      "gnomad_pli": 0.002,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "BRCA1": {
+      "uniprot": "P38398",
+      "hpa_subcellular": [
+        "Basal body",
+        "Nucleoplasm",
+        "Nuclear bodies"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.487,
+      "gtex_top_tissues": [
+        [
+          "testis",
+          9.0
+        ],
+        [
+          "retina",
+          6.9
+        ],
+        [
+          "thyroid gland",
+          5.4
+        ],
+        [
+          "liver",
+          4.1
+        ],
+        [
+          "brain",
+          3.9
+        ]
+      ],
+      "gnomad_loeuf": 0.885,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 26,
+      "meltome_tm": 46.87,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "BRCA2": {
+      "uniprot": "P51587",
+      "hpa_subcellular": [
+        "Nucleoplasm",
+        "Cytosol"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.911,
+      "gtex_top_tissues": [
+        [
+          "testis",
+          1.2
+        ],
+        [
+          "lymphoid tissue",
+          0.4
+        ],
+        [
+          "intestine",
+          0.3
+        ],
+        [
+          "esophagus",
+          0.3
+        ],
+        [
+          "lung",
+          0.2
+        ]
+      ],
+      "gnomad_loeuf": 0.803,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "ATM": {
+      "uniprot": "Q13315",
+      "hpa_subcellular": [
+        "Golgi apparatus",
+        "Vesicles",
+        "Nucleoplasm"
+      ],
+      "opencell_subcellular": [
+        "nucleoplasm"
+      ],
+      "gtex_tau": 0.698,
+      "gtex_top_tissues": [
+        [
+          "retina",
+          16.4
+        ],
+        [
+          "pancreas",
+          3.3
+        ],
+        [
+          "ovary",
+          2.5
+        ],
+        [
+          "intestine",
+          2.1
+        ],
+        [
+          "pituitary gland",
+          2.1
+        ]
+      ],
+      "gnomad_loeuf": 0.847,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 22,
+      "meltome_tm": 52.0,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "BARD1": {
+      "uniprot": "Q99728",
+      "hpa_subcellular": [
+        "Nucleoplasm",
+        "Nuclear speckles"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.534,
+      "gtex_top_tissues": [
+        [
+          "skin",
+          8.0
+        ],
+        [
+          "esophagus",
+          4.2
+        ],
+        [
+          "skeletal muscle",
+          3.5
+        ],
+        [
+          "blood vessel",
+          3.4
+        ],
+        [
+          "vagina",
+          3.4
+        ]
+      ],
+      "gnomad_loeuf": 1.087,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 44.4,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "PALB2": {
+      "uniprot": "Q86YC2",
+      "hpa_subcellular": [
+        "Nucleoplasm",
+        "Nuclear speckles"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.186,
+      "gtex_top_tissues": [
+        [
+          "esophagus",
+          9.6
+        ],
+        [
+          "liver",
+          9.3
+        ],
+        [
+          "testis",
+          9.3
+        ],
+        [
+          "brain",
+          8.6
+        ],
+        [
+          "skin",
+          8.5
+        ]
+      ],
+      "gnomad_loeuf": 0.9,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": null,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "COL7A1": {
+      "uniprot": "Q02388",
+      "hpa_subcellular": [
+        "Vesicles",
+        "Endoplasmic reticulum"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.568,
+      "gtex_top_tissues": [
+        [
+          "skin",
+          55.9
+        ],
+        [
+          "prostate",
+          33.5
+        ],
+        [
+          "cervix",
+          33.1
+        ],
+        [
+          "vagina",
+          27.3
+        ],
+        [
+          "esophagus",
+          20.7
+        ]
+      ],
+      "gnomad_loeuf": 0.69,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 19,
+      "meltome_tm": 62.93,
+      "clingen_hi_ar": "AR(30)",
+      "fda_target": false
+    },
+    "KMT2D": {
+      "uniprot": "O14686",
+      "hpa_subcellular": [
+        "Plasma membrane",
+        "Cytosol",
+        "Nucleoplasm"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.69,
+      "gtex_top_tissues": [
+        [
+          "retina",
+          31.2
+        ],
+        [
+          "skeletal muscle",
+          4.2
+        ],
+        [
+          "pancreas",
+          3.7
+        ],
+        [
+          "stomach",
+          2.9
+        ],
+        [
+          "endometrium",
+          2.8
+        ]
+      ],
+      "gnomad_loeuf": 0.141,
+      "gnomad_pli": 1.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 47.88,
+      "clingen_hi_ar": "HI(3)",
+      "fda_target": false
+    },
+    "PPP2R5A": {
+      "uniprot": "Q15172",
+      "hpa_subcellular": [
+        "Cytosol"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.156,
+      "gtex_top_tissues": [
+        [
+          "esophagus",
+          47.2
+        ],
+        [
+          "adipose tissue",
+          44.0
+        ],
+        [
+          "heart muscle",
+          40.1
+        ],
+        [
+          "liver",
+          38.9
+        ],
+        [
+          "blood vessel",
+          37.6
+        ]
+      ],
+      "gnomad_loeuf": 0.777,
+      "gnomad_pli": 0.001,
+      "achilles_essential_lines": 24,
+      "meltome_tm": 48.6,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "SGO1": {
+      "uniprot": "Q5FBB7",
+      "hpa_subcellular": [
+        "Nucleoplasm",
+        "Kinetochore",
+        "Cytosol"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.866,
+      "gtex_top_tissues": [
+        [
+          "testis",
+          3.9
+        ],
+        [
+          "esophagus",
+          1.6
+        ],
+        [
+          "lymphoid tissue",
+          1.0
+        ],
+        [
+          "intestine",
+          1.0
+        ],
+        [
+          "vagina",
+          0.6
+        ]
+      ],
+      "gnomad_loeuf": 1.036,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 53.06,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "PDZD8": {
+      "uniprot": "Q8NEN9",
+      "hpa_subcellular": [
+        "Plasma membrane",
+        "Endoplasmic reticulum",
+        "Cytosol"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.295,
+      "gtex_top_tissues": [
+        [
+          "retina",
+          13.0
+        ],
+        [
+          "testis",
+          12.5
+        ],
+        [
+          "pancreas",
+          11.8
+        ],
+        [
+          "brain",
+          11.5
+        ],
+        [
+          "liver",
+          9.9
+        ]
+      ],
+      "gnomad_loeuf": 0.251,
+      "gnomad_pli": 1.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 50.52,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "SRPRB": {
+      "uniprot": "Q9Y5M8",
+      "hpa_subcellular": [
+        "Plasma membrane"
+      ],
+      "opencell_subcellular": [
+        "er"
+      ],
+      "gtex_tau": 0.343,
+      "gtex_top_tissues": [
+        [
+          "pancreas",
+          89.3
+        ],
+        [
+          "liver",
+          55.8
+        ],
+        [
+          "esophagus",
+          32.5
+        ],
+        [
+          "adrenal gland",
+          29.1
+        ],
+        [
+          "pituitary gland",
+          27.3
+        ]
+      ],
+      "gnomad_loeuf": 1.05,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 16,
+      "meltome_tm": 48.01,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "NDUFB3": {
+      "uniprot": "O43676",
+      "hpa_subcellular": [],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.267,
+      "gtex_top_tissues": [
+        [
+          "heart muscle",
+          491.1
+        ],
+        [
+          "skeletal muscle",
+          435.0
+        ],
+        [
+          "kidney",
+          251.2
+        ],
+        [
+          "brain",
+          172.3
+        ],
+        [
+          "esophagus",
+          138.8
+        ]
+      ],
+      "gnomad_loeuf": 1.457,
+      "gnomad_pli": 0.003,
+      "achilles_essential_lines": 22,
+      "meltome_tm": 62.71,
+      "clingen_hi_ar": "AR(30)",
+      "fda_target": false
+    },
+    "NDUFV1": {
+      "uniprot": "P49821",
+      "hpa_subcellular": [
+        "Cytosol",
+        "Mitochondria"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.22,
+      "gtex_top_tissues": [
+        [
+          "skeletal muscle",
+          406.8
+        ],
+        [
+          "heart muscle",
+          389.0
+        ],
+        [
+          "kidney",
+          206.8
+        ],
+        [
+          "liver",
+          182.2
+        ],
+        [
+          "brain",
+          150.9
+        ]
+      ],
+      "gnomad_loeuf": 1.086,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 21,
+      "meltome_tm": 55.73,
+      "clingen_hi_ar": "AR(30)",
+      "fda_target": false
+    },
+    "MRPL53": {
+      "uniprot": "Q96EL3",
+      "hpa_subcellular": [
+        "Mitochondria"
+      ],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.166,
+      "gtex_top_tissues": [
+        [
+          "skeletal muscle",
+          205.1
+        ],
+        [
+          "heart muscle",
+          179.4
+        ],
+        [
+          "adrenal gland",
+          152.8
+        ],
+        [
+          "kidney",
+          144.9
+        ],
+        [
+          "liver",
+          122.8
+        ]
+      ],
+      "gnomad_loeuf": 1.481,
+      "gnomad_pli": 0.006,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 53.68,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    },
+    "MRPS18A": {
+      "uniprot": "Q9NVS2",
+      "hpa_subcellular": [],
+      "opencell_subcellular": [],
+      "gtex_tau": 0.29,
+      "gtex_top_tissues": [
+        [
+          "skeletal muscle",
+          130.2
+        ],
+        [
+          "heart muscle",
+          59.1
+        ],
+        [
+          "liver",
+          56.3
+        ],
+        [
+          "esophagus",
+          52.3
+        ],
+        [
+          "stomach",
+          49.2
+        ]
+      ],
+      "gnomad_loeuf": 1.415,
+      "gnomad_pli": 0.0,
+      "achilles_essential_lines": 0,
+      "meltome_tm": 51.14,
+      "clingen_hi_ar": null,
+      "fda_target": false
+    }
+  },
+  "case_study_pair_evidence": [
+    {
+      "pair": "ABCA1-ABCA4",
+      "kind": "Paralog",
+      "saprot_frozen_cos": 0.9255,
+      "saprot_protgraft_cos": 0.8594,
+      "gtex_37organ_pearson": -0.2421,
+      "achilles_coessential_jaccard": null,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "MYH10-MYH2",
+      "kind": "Paralog",
+      "saprot_frozen_cos": 0.8542,
+      "saprot_protgraft_cos": 0.7596,
+      "gtex_37organ_pearson": -0.1821,
+      "achilles_coessential_jaccard": null,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "ACVR1C-TGFBR1",
+      "kind": "Paralog",
+      "saprot_frozen_cos": 0.9341,
+      "saprot_protgraft_cos": 0.8029,
+      "gtex_37organ_pearson": 0.1041,
+      "achilles_coessential_jaccard": 0.0,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "FOLR1-FOLR2",
+      "kind": "Paralog",
+      "saprot_frozen_cos": 0.94,
+      "saprot_protgraft_cos": 0.8771,
+      "gtex_37organ_pearson": 0.0333,
+      "achilles_coessential_jaccard": null,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "BRCA1-BARD1",
+      "kind": "Complex",
+      "saprot_frozen_cos": 0.682,
+      "saprot_protgraft_cos": 0.7059,
+      "gtex_37organ_pearson": 0.1075,
+      "achilles_coessential_jaccard": 0.0,
+      "shared_corum_complexes": 12
+    },
+    {
+      "pair": "BRCA1-ATM",
+      "kind": "Complex",
+      "saprot_frozen_cos": 0.1672,
+      "saprot_protgraft_cos": 0.2088,
+      "gtex_37organ_pearson": 0.3235,
+      "achilles_coessential_jaccard": 0.0667,
+      "shared_corum_complexes": 2
+    },
+    {
+      "pair": "BRCA2-PALB2",
+      "kind": "Complex",
+      "saprot_frozen_cos": 0.2912,
+      "saprot_protgraft_cos": 0.3273,
+      "gtex_37organ_pearson": 0.5246,
+      "achilles_coessential_jaccard": null,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "PPP2R5A-SGO1",
+      "kind": "Complex",
+      "saprot_frozen_cos": -0.5072,
+      "saprot_protgraft_cos": -0.3976,
+      "gtex_37organ_pearson": -0.051,
+      "achilles_coessential_jaccard": 0.0,
+      "shared_corum_complexes": 0
+    },
+    {
+      "pair": "NDUFB3-NDUFV1",
+      "kind": "Complex",
+      "saprot_frozen_cos": 0.3085,
+      "saprot_protgraft_cos": 0.3547,
+      "gtex_37organ_pearson": 0.8823,
+      "achilles_coessential_jaccard": 0.0,
+      "shared_corum_complexes": 2
+    },
+    {
+      "pair": "MRPL53-MRPS18A",
+      "kind": "Complex",
+      "saprot_frozen_cos": 0.2757,
+      "saprot_protgraft_cos": 0.3476,
+      "gtex_37organ_pearson": 0.772,
+      "achilles_coessential_jaccard": null,
+      "shared_corum_complexes": 1
+    }
+  ]
+}

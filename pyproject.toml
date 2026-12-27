@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "protgraft"
+version = "1.0.0"
+description = "Orthogonal cellular-context grafting for frozen protein language models"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+  { name = "ProtGraft Contributors" },
+]
+keywords = [
+  "protein language models",
+  "orthogonal subspace projection",
+  "biological knowledge graph",
+  "representation geometry",
+  "variant pathogenicity",
+  "protein-protein interactions",
+]
+dependencies = [
+  "torch>=2.1.0",
+  "numpy>=1.24.0",
+  "scipy>=1.11.0",
+  "scikit-learn>=1.3.0",
+  "pandas>=2.0.0",
+  "pyarrow>=14.0.0",
+  "matplotlib>=3.8.0",
+  "seaborn>=0.13.0",
+  "tqdm>=4.66.0",
+]
+
+[project.optional-dependencies]
+plm = [
+  "transformers>=4.40.0",
+  "peft>=0.10.0",
+  "sentencepiece>=0.2.0",
+  "accelerate>=0.28.0",
+  "umap-learn>=0.5.5",
+]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]

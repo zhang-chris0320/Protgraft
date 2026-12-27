@@ -1,0 +1,50 @@
+{
+  "built_at": "2026-12-18T10:17:15.412621Z",
+  "seed": 42,
+  "checks": {
+    "clinvar_temporal_zero_overlap": true,
+    "reactome_subtree_zero_leakage": true,
+    "disease_cross_scale_zero_disease_edges": true,
+    "ppi_temporal_zero_overlap": true,
+    "opentargets_temporal_zero_overlap": true
+  },
+  "n_proteins": 20659,
+  "n_clusters_30": 14750,
+  "split_counts": {
+    "train": 14206,
+    "test": 4345,
+    "val": 2108
+  },
+  "ptm_sites": 556290,
+  "ptm_proteins": 18917,
+  "reactome_edges": 51660,
+  "reactome_pathways": 2295,
+  "go_exp_annotations": 131856,
+  "go_exp_mf_proteins": 15364,
+  "clinvar_2022_2star": 29972,
+  "clinvar_temporal_delta_2star": 22173,
+  "clinvar_temporal_delta_pos": 8447,
+  "reactome_target_pathways": 19,
+  "reactome_removed_subtree_count": 164,
+  "reactome_remaining_kg_edges": 45086,
+  "ppi_2022": 76001,
+  "ppi_2026": 101222,
+  "ppi_temporal_delta": 25311,
+  "ppi_temporal_delta_mv": 25311,
+  "ppi_temporal_delta_regimes": {
+    "one_unseen": 1945,
+    "both_seen": 23216,
+    "neither_seen": 150
+  },
+  "external_huri_total_mapped": 50339,
+  "external_huri_novel_vs_2022": 47203,
+  "ot_22.11_pairs": 292114,
+  "ot_22.11_proteins": 16848,
+  "ot_22.11_diseases": 10939,
+  "ot_26.12_pairs": 825148,
+  "ot_26.12_proteins": 18320,
+  "ot_26.12_diseases": 21408,
+  "ot_temporal_delta_pairs": 704851,
+  "ot_temporal_delta_proteins": 18250,
+  "updated_at": "2026-12-18T11:01:20.294668Z"
+}

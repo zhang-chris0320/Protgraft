@@ -1,0 +1,12 @@
+{
+  "allowed_channels": [
+    "ppi",
+    "reactome",
+    "ptm"
+  ],
+  "excluded_channels": [
+    "disease"
+  ],
+  "disease_edge_count": 0,
+  "note": "Strictly molecular-layer KG predicting clinical-layer Open Targets associations."
+}

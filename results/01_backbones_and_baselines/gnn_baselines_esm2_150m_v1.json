@@ -1,0 +1,458 @@
+{
+  "backbone": "esm2_150m",
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "methods": {
+    "G1_HGT": [
+      {
+        "seed": 42,
+        "compute": {
+          "trainable_params": 1379208,
+          "train_time_sec": 5.0,
+          "peak_vram_gb": 1.1
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.0699,
+          "centered_self_cos_med": -0.0023,
+          "cka_top32_pcs": 0.4338,
+          "cka_all_centered": 0.57
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.1844,
+          "micro_auprc": 0.651
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1321,
+          "micro_auprc": 0.4828
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.115,
+            "hits10": 0.2435,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1253,
+            "hits10": 0.2411,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1552,
+            "hits10": 0.2797,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0598,
+            "hits10": 0.1195,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0664,
+            "hits10": 0.1345,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0706,
+            "hits10": 0.16,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0735,
+          "micro_auprc": 0.0659
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0599,
+          "micro_auprc": 0.0554
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0234,
+          "micro_auprc": 0.0179
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.3785,
+          "micro_auprc": 0.4936
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.2869,
+          "micro_auprc": 0.3839
+        }
+      },
+      {
+        "seed": 3407,
+        "compute": {
+          "trainable_params": 1379208,
+          "train_time_sec": 4.5,
+          "peak_vram_gb": 1.48
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.06,
+          "centered_self_cos_med": -0.0044,
+          "cka_top32_pcs": 0.4634,
+          "cka_all_centered": 0.5825
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.1797,
+          "micro_auprc": 0.6492
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1295,
+          "micro_auprc": 0.4693
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1155,
+            "hits10": 0.2445,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.0963,
+            "hits10": 0.2041,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1116,
+            "hits10": 0.235,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0619,
+            "hits10": 0.119,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0631,
+            "hits10": 0.134,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0754,
+            "hits10": 0.161,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.078,
+          "micro_auprc": 0.0726
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0662,
+          "micro_auprc": 0.0594
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0222,
+          "micro_auprc": 0.0186
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.4092,
+          "micro_auprc": 0.4913
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.2713,
+          "micro_auprc": 0.3614
+        }
+      },
+      {
+        "seed": 2026,
+        "compute": {
+          "trainable_params": 1379208,
+          "train_time_sec": 4.6,
+          "peak_vram_gb": 1.48
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.0659,
+          "centered_self_cos_med": -0.0058,
+          "cka_top32_pcs": 0.5052,
+          "cka_all_centered": 0.5824
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.1771,
+          "micro_auprc": 0.6499
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1271,
+          "micro_auprc": 0.4837
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1125,
+            "hits10": 0.231,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1059,
+            "hits10": 0.2103,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1293,
+            "hits10": 0.2473,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0617,
+            "hits10": 0.12,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0629,
+            "hits10": 0.133,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0701,
+            "hits10": 0.156,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0766,
+          "micro_auprc": 0.0695
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0636,
+          "micro_auprc": 0.0581
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0221,
+          "micro_auprc": 0.019
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.396,
+          "micro_auprc": 0.5264
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.2748,
+          "micro_auprc": 0.3907
+        }
+      }
+    ],
+    "G2_RGAT": [
+      {
+        "seed": 42,
+        "compute": {
+          "trainable_params": 857992,
+          "train_time_sec": 3.8,
+          "peak_vram_gb": 1.43
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.0819,
+          "centered_self_cos_med": -0.0046,
+          "cka_top32_pcs": 0.5231,
+          "cka_all_centered": 0.5453
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.2,
+          "micro_auprc": 0.6622
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1574,
+          "micro_auprc": 0.5271
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1208,
+            "hits10": 0.256,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1812,
+            "hits10": 0.2925,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1821,
+            "hits10": 0.2987,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0652,
+            "hits10": 0.132,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0714,
+            "hits10": 0.151,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0781,
+            "hits10": 0.172,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0714,
+          "micro_auprc": 0.067
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.068,
+          "micro_auprc": 0.0601
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0228,
+          "micro_auprc": 0.0188
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.4276,
+          "micro_auprc": 0.5578
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.3571,
+          "micro_auprc": 0.4866
+        }
+      },
+      {
+        "seed": 3407,
+        "compute": {
+          "trainable_params": 857992,
+          "train_time_sec": 3.9,
+          "peak_vram_gb": 1.42
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.0898,
+          "centered_self_cos_med": -0.002,
+          "cka_top32_pcs": 0.4924,
+          "cka_all_centered": 0.5527
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.1959,
+          "micro_auprc": 0.6559
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1527,
+          "micro_auprc": 0.5177
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.1244,
+            "hits10": 0.2595,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1624,
+            "hits10": 0.2812,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1621,
+            "hits10": 0.2828,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0696,
+            "hits10": 0.1415,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0723,
+            "hits10": 0.145,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0798,
+            "hits10": 0.167,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0763,
+          "micro_auprc": 0.0733
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.071,
+          "micro_auprc": 0.0657
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0223,
+          "micro_auprc": 0.0187
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.4427,
+          "micro_auprc": 0.5598
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.3439,
+          "micro_auprc": 0.4868
+        }
+      },
+      {
+        "seed": 2026,
+        "compute": {
+          "trainable_params": 857992,
+          "train_time_sec": 3.9,
+          "peak_vram_gb": 1.42
+        },
+        "geom_base": {
+          "raw_self_cos_med": 0.0861,
+          "centered_self_cos_med": 0.0052,
+          "cka_top32_pcs": 0.4474,
+          "cka_all_centered": 0.5487
+        },
+        "go_mf_obs": {
+          "macro_auprc": 0.1928,
+          "micro_auprc": 0.6612
+        },
+        "go_mf_cold": {
+          "macro_auprc": 0.1494,
+          "micro_auprc": 0.5264
+        },
+        "ppi": {
+          "biogrid_both_seen": {
+            "mrr": 0.119,
+            "hits10": 0.253,
+            "n": 2000
+          },
+          "biogrid_one_unseen": {
+            "mrr": 0.1542,
+            "hits10": 0.2684,
+            "n": 1945
+          },
+          "biogrid_one_unseen_cold": {
+            "mrr": 0.1558,
+            "hits10": 0.274,
+            "n": 1945
+          },
+          "huri_novel": {
+            "mrr": 0.0692,
+            "hits10": 0.129,
+            "n": 2000
+          },
+          "bioplex_293t_novel": {
+            "mrr": 0.0674,
+            "hits10": 0.139,
+            "n": 2000
+          },
+          "bioplex_hct116_novel": {
+            "mrr": 0.0772,
+            "hits10": 0.1675,
+            "n": 2000
+          }
+        },
+        "ot_cluster30_obs": {
+          "macro_auprc": 0.0802,
+          "micro_auprc": 0.0758
+        },
+        "ot_cluster30_cold": {
+          "macro_auprc": 0.0743,
+          "micro_auprc": 0.068
+        },
+        "ot_temporal_new": {
+          "macro_auprc": 0.0219,
+          "micro_auprc": 0.0187
+        },
+        "reactome_19_obs": {
+          "macro_auprc": 0.411,
+          "micro_auprc": 0.5525
+        },
+        "reactome_19_cold": {
+          "macro_auprc": 0.3367,
+          "micro_auprc": 0.4799
+        }
+      }
+    ]
+  }
+}

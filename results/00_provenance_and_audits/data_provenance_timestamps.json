@@ -1,0 +1,1598 @@
+{
+  "data_raw": [
+    {
+      "path": "data/raw/._opentargets",
+      "size_mb": 0.0,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/auxiliary/GTEx_Analysis_2017-06-05_v8_RNASeQCv1.1.9_gene_median_tpm.gct",
+      "size_mb": 16.96,
+      "mtime_utc": "2026-05-24"
+    },
+    {
+      "path": "data/raw/biogrid/BIOGRID-MV-Physical-4.4.216.tab3.zip",
+      "size_mb": 25.67,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/biogrid/BIOGRID-MV-Physical-5.0.264.tab3.zip",
+      "size_mb": 33.96,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/clinvar/variant_summary_2022-12.txt.gz",
+      "size_mb": 138.58,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/clinvar/variant_summary_2026-06.txt",
+      "size_mb": 1032.25,
+      "mtime_utc": "2026-06-04"
+    },
+    {
+      "path": "data/raw/external_ppi/BioPlex_3.0_293T.tsv",
+      "size_mb": 12.27,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/external_ppi/BioPlex_3.0_HCT116.tsv",
+      "size_mb": 7.36,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/external_ppi/HuRI.tsv",
+      "size_mb": 1.6,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/go_ec/goa_human.gaf.gz",
+      "size_mb": 10.58,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00000-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00001-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00002-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.17,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00003-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00004-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00005-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00006-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00007-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00008-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.17,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00009-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.02,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00010-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00011-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00012-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00013-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00014-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00015-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00016-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00017-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.07,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00018-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00019-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00020-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00021-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.2,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00022-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00023-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00024-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00025-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00026-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00027-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00028-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.19,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00029-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00030-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00031-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00032-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00033-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00034-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00035-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00036-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00037-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00038-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00039-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00040-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00041-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00042-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00043-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00044-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00045-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00046-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00047-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00048-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00049-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00050-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00051-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00052-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00053-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00054-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00055-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00056-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00057-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.2,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00058-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00059-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00060-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00061-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00062-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.17,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00063-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00064-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00065-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00066-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00067-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00068-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00069-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00070-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00071-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00072-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00073-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00074-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00075-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00076-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00077-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00078-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00079-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00080-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00081-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00082-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00083-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00084-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00085-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00086-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00087-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00088-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00089-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00090-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00091-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00092-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00093-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00094-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00095-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00096-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00097-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.06,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00098-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00099-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00100-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00101-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00102-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00103-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00104-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00105-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00106-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00107-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00108-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00109-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00110-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00111-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00112-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00113-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00114-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00115-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00116-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00117-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00118-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00119-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00120-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00121-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00122-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00123-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00124-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00125-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00126-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.19,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00127-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00128-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.27,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00129-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.02,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00130-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00131-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00132-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00133-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00134-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00135-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00136-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00137-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00138-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00139-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00140-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00141-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00142-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00143-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00144-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00145-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00146-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00147-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00148-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00149-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00150-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00151-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00152-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00153-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00154-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00155-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00156-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00157-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00158-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00159-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00160-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00161-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00162-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00163-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00164-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00165-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00166-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00167-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00168-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00169-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00170-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00171-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00172-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00173-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00174-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00175-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00176-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00177-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00178-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00179-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00180-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00181-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00182-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00183-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00184-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00185-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00186-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.09,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00187-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00188-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.17,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00189-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00190-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00191-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00192-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00193-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00194-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00195-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00196-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00197-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.1,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00198-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/22.11/association_by_datatype_direct/part-00199-79602eb6-bfea-43d8-b4c1-112a35950f42-c000.snappy.parquet",
+      "size_mb": 0.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00000.parquet",
+      "size_mb": 4.66,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00001.parquet",
+      "size_mb": 4.4,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00002.parquet",
+      "size_mb": 5.27,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00003.parquet",
+      "size_mb": 4.12,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00004.parquet",
+      "size_mb": 4.5,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00005.parquet",
+      "size_mb": 5.2,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00006.parquet",
+      "size_mb": 5.18,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00007.parquet",
+      "size_mb": 4.78,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00008.parquet",
+      "size_mb": 5.85,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00009.parquet",
+      "size_mb": 4.39,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00010.parquet",
+      "size_mb": 5.02,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00011.parquet",
+      "size_mb": 4.8,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00012.parquet",
+      "size_mb": 4.91,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00013.parquet",
+      "size_mb": 5.14,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00014.parquet",
+      "size_mb": 5.05,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00015.parquet",
+      "size_mb": 4.08,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00016.parquet",
+      "size_mb": 5.34,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00017.parquet",
+      "size_mb": 4.95,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00018.parquet",
+      "size_mb": 5.29,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00019.parquet",
+      "size_mb": 5.01,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00020.parquet",
+      "size_mb": 5.06,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00021.parquet",
+      "size_mb": 4.86,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00022.parquet",
+      "size_mb": 4.48,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00023.parquet",
+      "size_mb": 4.9,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00024.parquet",
+      "size_mb": 4.61,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00025.parquet",
+      "size_mb": 5.25,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00026.parquet",
+      "size_mb": 4.61,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00027.parquet",
+      "size_mb": 4.98,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00028.parquet",
+      "size_mb": 5.3,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00029.parquet",
+      "size_mb": 4.96,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00030.parquet",
+      "size_mb": 4.81,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00031.parquet",
+      "size_mb": 4.49,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00032.parquet",
+      "size_mb": 5.44,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00033.parquet",
+      "size_mb": 4.58,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00034.parquet",
+      "size_mb": 4.61,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00035.parquet",
+      "size_mb": 4.75,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00036.parquet",
+      "size_mb": 5.73,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00037.parquet",
+      "size_mb": 5.3,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00038.parquet",
+      "size_mb": 5.28,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00039.parquet",
+      "size_mb": 5.02,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00040.parquet",
+      "size_mb": 5.35,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00041.parquet",
+      "size_mb": 5.02,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00042.parquet",
+      "size_mb": 5.83,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00043.parquet",
+      "size_mb": 5.15,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00044.parquet",
+      "size_mb": 5.7,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00045.parquet",
+      "size_mb": 5.8,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00046.parquet",
+      "size_mb": 4.53,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00047.parquet",
+      "size_mb": 5.06,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00048.parquet",
+      "size_mb": 6.17,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00049.parquet",
+      "size_mb": 5.5,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00050.parquet",
+      "size_mb": 5.25,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00051.parquet",
+      "size_mb": 5.65,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00052.parquet",
+      "size_mb": 5.05,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00053.parquet",
+      "size_mb": 5.3,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00054.parquet",
+      "size_mb": 4.82,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00055.parquet",
+      "size_mb": 4.36,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00056.parquet",
+      "size_mb": 4.97,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00057.parquet",
+      "size_mb": 5.62,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00058.parquet",
+      "size_mb": 5.67,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00059.parquet",
+      "size_mb": 5.54,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00060.parquet",
+      "size_mb": 5.06,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00061.parquet",
+      "size_mb": 5.46,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00062.parquet",
+      "size_mb": 6.3,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/opentargets/26.12/association_by_datatype_direct/part-00063.parquet",
+      "size_mb": 5.26,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/ptm/dbptm_Phosphorylation_2021-09-11.tsv",
+      "size_mb": 161.7,
+      "mtime_utc": "2021-09-11"
+    },
+    {
+      "path": "data/raw/ptm/dbptm_Ubiquitination_2021-09-11.tsv",
+      "size_mb": 25.79,
+      "mtime_utc": "2021-09-11"
+    },
+    {
+      "path": "data/raw/ptm/mc3_mutations_affecting_ptm_sites.tsv",
+      "size_mb": 19.86,
+      "mtime_utc": "2026-06-18"
+    },
+    {
+      "path": "data/raw/reactome/ReactomePathwaysRelation_current.txt",
+      "size_mb": 0.61,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/reactome/Reactome_UniProt2Reactome_2026-03-23.txt",
+      "size_mb": 40.72,
+      "mtime_utc": "2026-06-18"
+    },
+    {
+      "path": "data/raw/reactome/Reactome_UniProt2Reactome_Homo_sapiens_2026-03-23.txt",
+      "size_mb": 6.68,
+      "mtime_utc": "2026-06-18"
+    },
+    {
+      "path": "data/raw/uniprot/UP000005640_9606.fasta",
+      "size_mb": 13.1,
+      "mtime_utc": "2026-05-24"
+    },
+    {
+      "path": "data/raw/uniprot/ensg_to_uniprot.tsv",
+      "size_mb": 6.71,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/raw/uniprot/idmapping_model_organism_9606_2026_05_24.gff",
+      "size_mb": 1.1,
+      "mtime_utc": "2026-05-24"
+    }
+  ],
+  "bio_external": [
+    {
+      "path": "data/bio_external/clingen_dosage.tsv",
+      "size_mb": 0.24,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/corum_edges.txt",
+      "size_mb": 0.55,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/depmap_achilles_edges.txt",
+      "size_mb": 5.16,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/gnomad_v4.1_constraint.tsv",
+      "size_mb": 91.12,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/meltome_human.csv",
+      "size_mb": 6.4,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/meltome_human_cell.csv",
+      "size_mb": 4.46,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/opencell_interactions.csv",
+      "size_mb": 4.36,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/opencell_localization.csv",
+      "size_mb": 0.06,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/proteinatlas.tsv",
+      "size_mb": 42.97,
+      "mtime_utc": "2026-11-10"
+    },
+    {
+      "path": "data/bio_external/rna_single_cell_type.tsv",
+      "size_mb": 142.67,
+      "mtime_utc": "2026-11-10"
+    },
+    {
+      "path": "data/bio_external/rna_tissue_gtex.tsv",
+      "size_mb": 24.66,
+      "mtime_utc": "2026-11-10"
+    },
+    {
+      "path": "data/bio_external/subcellular_location.tsv",
+      "size_mb": 1.98,
+      "mtime_utc": "2026-11-10"
+    },
+    {
+      "path": "data/bio_external/yeast_esm2_150m_L1024.pt",
+      "size_mb": 14.9,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/bio_external/yeast_swissprot.tsv",
+      "size_mb": 3.92,
+      "mtime_utc": "2026-12-21"
+    }
+  ],
+  "processed": [
+    {
+      "path": "data/processed/channel_disease_ot_22.11.parquet",
+      "size_mb": 3.07,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/channel_disease_ot_26.12.parquet",
+      "size_mb": 9.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/channel_ppi_2022.parquet",
+      "size_mb": 0.34,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/channel_ppi_2026.parquet",
+      "size_mb": 0.43,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/channel_ptm.parquet",
+      "size_mb": 9.7,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/channel_reactome.parquet",
+      "size_mb": 0.3,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/clinvar_wt_marginal_esm2.parquet",
+      "size_mb": 0.22,
+      "mtime_utc": "2026-12-19"
+    },
+    {
+      "path": "data/processed/clinvar_wt_marginal_esm2_v2.parquet",
+      "size_mb": 0.54,
+      "mtime_utc": "2026-12-21"
+    },
+    {
+      "path": "data/processed/human_afdb_3di.tsv",
+      "size_mb": 20.31,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_clinvar_2022_2star.parquet",
+      "size_mb": 0.41,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_clinvar_temporal_delta_2star.parquet",
+      "size_mb": 0.36,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_disease_ot_temporal_delta.parquet",
+      "size_mb": 7.74,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_go_experimental.parquet",
+      "size_mb": 0.55,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_ppi_external_huri_novel.parquet",
+      "size_mb": 0.16,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/labels_ppi_temporal_delta.parquet",
+      "size_mb": 0.13,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/leakage_audit.json",
+      "size_mb": 0.0,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/mmseqs_clusters_30.tsv",
+      "size_mb": 0.28,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/protein_clusters_30.tsv",
+      "size_mb": 0.49,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/proteins.parquet",
+      "size_mb": 11.55,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/proteins_clean.fasta",
+      "size_mb": 11.11,
+      "mtime_utc": "2026-12-18"
+    },
+    {
+      "path": "data/processed/proteins_meta.tsv",
+      "size_mb": 0.69,
+      "mtime_utc": "2026-12-18"
+    }
+  ]
+}

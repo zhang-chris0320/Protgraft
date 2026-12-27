@@ -1,0 +1,2384 @@
+{
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "sanity": {
+    "aa1_valid_frac": 0.9995,
+    "llr_nonzero_frac": 0.995,
+    "zeroshot_esm2_llr_auroc_26": 0.812,
+    "variant_only_mlp_c30_auroc": 0.8421,
+    "variant_only_mlp_26_auroc": 0.8519
+  },
+  "backbones": {
+    "esm2_150m": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8504,
+              "auprc": 0.7968
+            },
+            "cluster30_cold": {
+              "auroc": 0.8504,
+              "auprc": 0.7968
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9019,
+              "auprc": 0.8705
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9019,
+              "auprc": 0.8705
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8326,
+              "auprc": 0.7914
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8326,
+              "auprc": 0.7914
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0643,
+              "hits10": 0.1155,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0635,
+              "hits10": 0.131,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0574,
+              "hits10": 0.11,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8623,
+              "auprc": 0.8067
+            },
+            "cluster30_cold": {
+              "auroc": 0.8623,
+              "auprc": 0.8067
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9081,
+              "auprc": 0.8779
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9081,
+              "auprc": 0.8779
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8432,
+              "auprc": 0.8005
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8432,
+              "auprc": 0.8005
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0649,
+              "hits10": 0.1155,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0659,
+              "hits10": 0.1305,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0572,
+              "hits10": 0.1165,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8399,
+              "auprc": 0.7826
+            },
+            "cluster30_cold": {
+              "auroc": 0.8399,
+              "auprc": 0.7826
+            },
+            "temporal_all_obs": {
+              "auroc": 0.8988,
+              "auprc": 0.8702
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8988,
+              "auprc": 0.8702
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8226,
+              "auprc": 0.7828
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8226,
+              "auprc": 0.7828
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0607,
+              "hits10": 0.118,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0637,
+              "hits10": 0.13,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0555,
+              "hits10": 0.1005,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8652,
+              "auprc": 0.8135
+            },
+            "cluster30_cold": {
+              "auroc": 0.8689,
+              "auprc": 0.8221
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9131,
+              "auprc": 0.8874
+            },
+            "temporal_all_cold": {
+              "auroc": 0.893,
+              "auprc": 0.8622
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8457,
+              "auprc": 0.8039
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8488,
+              "auprc": 0.8119
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0721,
+              "hits10": 0.1435,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0838,
+              "hits10": 0.163,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0644,
+              "hits10": 0.124,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9843,
+            "centered_self_cos_med": 0.8745,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9504
+          },
+          "gamma_base": 0.178,
+          "gamma_dis": 0.1644
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8612,
+              "auprc": 0.807
+            },
+            "cluster30_cold": {
+              "auroc": 0.872,
+              "auprc": 0.8202
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9098,
+              "auprc": 0.8828
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8939,
+              "auprc": 0.8587
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8336,
+              "auprc": 0.7889
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8537,
+              "auprc": 0.8106
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0684,
+              "hits10": 0.1455,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0841,
+              "hits10": 0.162,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0581,
+              "hits10": 0.114,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9835,
+            "centered_self_cos_med": 0.8688,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9465
+          },
+          "gamma_base": 0.183,
+          "gamma_dis": -0.1689
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8569,
+              "auprc": 0.7989
+            },
+            "cluster30_cold": {
+              "auroc": 0.8686,
+              "auprc": 0.813
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9051,
+              "auprc": 0.8776
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8887,
+              "auprc": 0.854
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8357,
+              "auprc": 0.7905
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.851,
+              "auprc": 0.8091
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0705,
+              "hits10": 0.1335,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0805,
+              "hits10": 0.158,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0638,
+              "hits10": 0.1145,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9838,
+            "centered_self_cos_med": 0.8709,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.948
+          },
+          "gamma_base": -0.1812,
+          "gamma_dis": -0.1681
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.0135,
+          "ci95_lo": -0.0065,
+          "ci95_hi": 0.0357,
+          "p_value": 0.206
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.0084,
+          "ci95_lo": 0.0022,
+          "ci95_hi": 0.0149,
+          "p_value": 0.006
+        }
+      }
+    },
+    "esm2_650m": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8605,
+              "auprc": 0.799
+            },
+            "cluster30_cold": {
+              "auroc": 0.8605,
+              "auprc": 0.799
+            },
+            "temporal_all_obs": {
+              "auroc": 0.906,
+              "auprc": 0.8727
+            },
+            "temporal_all_cold": {
+              "auroc": 0.906,
+              "auprc": 0.8727
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8503,
+              "auprc": 0.8002
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8503,
+              "auprc": 0.8002
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0661,
+              "hits10": 0.129,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0728,
+              "hits10": 0.139,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0586,
+              "hits10": 0.116,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8539,
+              "auprc": 0.7891
+            },
+            "cluster30_cold": {
+              "auroc": 0.8539,
+              "auprc": 0.7891
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9044,
+              "auprc": 0.8728
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9044,
+              "auprc": 0.8728
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8483,
+              "auprc": 0.7988
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8483,
+              "auprc": 0.7988
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0639,
+              "hits10": 0.125,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0669,
+              "hits10": 0.1275,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0564,
+              "hits10": 0.1085,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8579,
+              "auprc": 0.7942
+            },
+            "cluster30_cold": {
+              "auroc": 0.8579,
+              "auprc": 0.7942
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9034,
+              "auprc": 0.8703
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9034,
+              "auprc": 0.8703
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8462,
+              "auprc": 0.7938
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8462,
+              "auprc": 0.7938
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0693,
+              "hits10": 0.1315,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0756,
+              "hits10": 0.144,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0616,
+              "hits10": 0.1195,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8657,
+              "auprc": 0.8021
+            },
+            "cluster30_cold": {
+              "auroc": 0.8658,
+              "auprc": 0.8066
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9043,
+              "auprc": 0.8724
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8918,
+              "auprc": 0.8549
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8461,
+              "auprc": 0.7926
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8489,
+              "auprc": 0.7988
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0711,
+              "hits10": 0.142,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0858,
+              "hits10": 0.1615,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0593,
+              "hits10": 0.119,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9821,
+            "centered_self_cos_med": 0.8782,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.97
+          },
+          "gamma_base": 0.1897,
+          "gamma_dis": -0.1763
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8648,
+              "auprc": 0.8062
+            },
+            "cluster30_cold": {
+              "auroc": 0.8684,
+              "auprc": 0.8131
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9097,
+              "auprc": 0.8795
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8981,
+              "auprc": 0.8635
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8507,
+              "auprc": 0.7977
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8623,
+              "auprc": 0.8185
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0713,
+              "hits10": 0.142,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0821,
+              "hits10": 0.161,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0656,
+              "hits10": 0.1265,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9828,
+            "centered_self_cos_med": 0.8821,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9728
+          },
+          "gamma_base": -0.1861,
+          "gamma_dis": -0.1739
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8716,
+              "auprc": 0.8156
+            },
+            "cluster30_cold": {
+              "auroc": 0.8793,
+              "auprc": 0.8267
+            },
+            "temporal_all_obs": {
+              "auroc": 0.912,
+              "auprc": 0.8815
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8998,
+              "auprc": 0.8641
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8531,
+              "auprc": 0.8011
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8645,
+              "auprc": 0.8168
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0743,
+              "hits10": 0.1445,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0814,
+              "hits10": 0.165,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0632,
+              "hits10": 0.127,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9823,
+            "centered_self_cos_med": 0.8792,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.971
+          },
+          "gamma_base": -0.1888,
+          "gamma_dis": -0.1756
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.013,
+          "ci95_lo": -0.0002,
+          "ci95_hi": 0.026,
+          "p_value": 0.054
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.006,
+          "ci95_lo": 0.0015,
+          "ci95_hi": 0.0108,
+          "p_value": 0.004
+        }
+      }
+    },
+    "progen2_small": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8424,
+              "auprc": 0.7809
+            },
+            "cluster30_cold": {
+              "auroc": 0.8424,
+              "auprc": 0.7809
+            },
+            "temporal_all_obs": {
+              "auroc": 0.893,
+              "auprc": 0.8626
+            },
+            "temporal_all_cold": {
+              "auroc": 0.893,
+              "auprc": 0.8626
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8207,
+              "auprc": 0.7794
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8207,
+              "auprc": 0.7794
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0453,
+              "hits10": 0.084,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0519,
+              "hits10": 0.093,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0585,
+              "hits10": 0.107,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8459,
+              "auprc": 0.7783
+            },
+            "cluster30_cold": {
+              "auroc": 0.8459,
+              "auprc": 0.7783
+            },
+            "temporal_all_obs": {
+              "auroc": 0.8941,
+              "auprc": 0.861
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8941,
+              "auprc": 0.861
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8279,
+              "auprc": 0.7857
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8279,
+              "auprc": 0.7857
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0477,
+              "hits10": 0.0925,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0518,
+              "hits10": 0.09,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0528,
+              "hits10": 0.099,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8477,
+              "auprc": 0.7845
+            },
+            "cluster30_cold": {
+              "auroc": 0.8477,
+              "auprc": 0.7845
+            },
+            "temporal_all_obs": {
+              "auroc": 0.8978,
+              "auprc": 0.8676
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8978,
+              "auprc": 0.8676
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8329,
+              "auprc": 0.7921
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8329,
+              "auprc": 0.7921
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0446,
+              "hits10": 0.0845,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0535,
+              "hits10": 0.097,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0583,
+              "hits10": 0.1025,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8557,
+              "auprc": 0.8011
+            },
+            "cluster30_cold": {
+              "auroc": 0.86,
+              "auprc": 0.8027
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9067,
+              "auprc": 0.8792
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8768,
+              "auprc": 0.8409
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8324,
+              "auprc": 0.7816
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8439,
+              "auprc": 0.805
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0638,
+              "hits10": 0.1315,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.077,
+              "hits10": 0.1535,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0454,
+              "hits10": 0.0845,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9779,
+            "centered_self_cos_med": 0.4614,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.691
+          },
+          "gamma_base": -0.214,
+          "gamma_dis": -0.2047
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8477,
+              "auprc": 0.7905
+            },
+            "cluster30_cold": {
+              "auroc": 0.8557,
+              "auprc": 0.8006
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9038,
+              "auprc": 0.8778
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8804,
+              "auprc": 0.8465
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8254,
+              "auprc": 0.7862
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.842,
+              "auprc": 0.8068
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0661,
+              "hits10": 0.133,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0787,
+              "hits10": 0.152,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0452,
+              "hits10": 0.0885,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9779,
+            "centered_self_cos_med": 0.4612,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.727
+          },
+          "gamma_base": -0.2142,
+          "gamma_dis": 0.2045
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8535,
+              "auprc": 0.7914
+            },
+            "cluster30_cold": {
+              "auroc": 0.8615,
+              "auprc": 0.8025
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9045,
+              "auprc": 0.8783
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8798,
+              "auprc": 0.8434
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8254,
+              "auprc": 0.7753
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8426,
+              "auprc": 0.8022
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0626,
+              "hits10": 0.134,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0784,
+              "hits10": 0.157,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0503,
+              "hits10": 0.0905,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.978,
+            "centered_self_cos_med": 0.4605,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.7362
+          },
+          "gamma_base": 0.2146,
+          "gamma_dis": -0.2066
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.014,
+          "ci95_lo": -0.0049,
+          "ci95_hi": 0.0345,
+          "p_value": 0.16
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.0139,
+          "ci95_lo": 0.0075,
+          "ci95_hi": 0.0206,
+          "p_value": 0.001
+        }
+      }
+    },
+    "saprot_650m": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8511,
+              "auprc": 0.8056
+            },
+            "cluster30_cold": {
+              "auroc": 0.8511,
+              "auprc": 0.8056
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9021,
+              "auprc": 0.8715
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9021,
+              "auprc": 0.8715
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8423,
+              "auprc": 0.8032
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8423,
+              "auprc": 0.8032
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0625,
+              "hits10": 0.1265,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0674,
+              "hits10": 0.1305,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0602,
+              "hits10": 0.119,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.858,
+              "auprc": 0.8133
+            },
+            "cluster30_cold": {
+              "auroc": 0.858,
+              "auprc": 0.8133
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9029,
+              "auprc": 0.8765
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9029,
+              "auprc": 0.8765
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8465,
+              "auprc": 0.8134
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8465,
+              "auprc": 0.8134
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0626,
+              "hits10": 0.116,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0648,
+              "hits10": 0.122,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0619,
+              "hits10": 0.1175,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8451,
+              "auprc": 0.7923
+            },
+            "cluster30_cold": {
+              "auroc": 0.8451,
+              "auprc": 0.7923
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9003,
+              "auprc": 0.8714
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9003,
+              "auprc": 0.8714
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8415,
+              "auprc": 0.8015
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8415,
+              "auprc": 0.8015
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0649,
+              "hits10": 0.121,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0705,
+              "hits10": 0.134,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0593,
+              "hits10": 0.116,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.869,
+              "auprc": 0.811
+            },
+            "cluster30_cold": {
+              "auroc": 0.8681,
+              "auprc": 0.8089
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9078,
+              "auprc": 0.8782
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8941,
+              "auprc": 0.8604
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8508,
+              "auprc": 0.8051
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8485,
+              "auprc": 0.8055
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0678,
+              "hits10": 0.1415,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0808,
+              "hits10": 0.162,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0636,
+              "hits10": 0.1225,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9814,
+            "centered_self_cos_med": 0.9546,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9932
+          },
+          "gamma_base": 0.1929,
+          "gamma_dis": -0.1891
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8557,
+              "auprc": 0.805
+            },
+            "cluster30_cold": {
+              "auroc": 0.8499,
+              "auprc": 0.8042
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9082,
+              "auprc": 0.8782
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8915,
+              "auprc": 0.8574
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8433,
+              "auprc": 0.8011
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8334,
+              "auprc": 0.7969
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.067,
+              "hits10": 0.137,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0793,
+              "hits10": 0.1525,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0638,
+              "hits10": 0.1175,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9812,
+            "centered_self_cos_med": 0.9542,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9927
+          },
+          "gamma_base": -0.1941,
+          "gamma_dis": -0.189
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8564,
+              "auprc": 0.8023
+            },
+            "cluster30_cold": {
+              "auroc": 0.8454,
+              "auprc": 0.7913
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9063,
+              "auprc": 0.8773
+            },
+            "temporal_all_cold": {
+              "auroc": 0.889,
+              "auprc": 0.8558
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8468,
+              "auprc": 0.799
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8363,
+              "auprc": 0.7931
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0696,
+              "hits10": 0.139,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0834,
+              "hits10": 0.1605,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0622,
+              "hits10": 0.1265,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9812,
+            "centered_self_cos_med": 0.954,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9926
+          },
+          "gamma_base": -0.1943,
+          "gamma_dis": -0.191
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.0155,
+          "ci95_lo": 0.0007,
+          "ci95_hi": 0.0319,
+          "p_value": 0.044
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.0082,
+          "ci95_lo": 0.0044,
+          "ci95_hi": 0.0123,
+          "p_value": 0.001
+        }
+      }
+    },
+    "protbert": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.848,
+              "auprc": 0.7894
+            },
+            "cluster30_cold": {
+              "auroc": 0.848,
+              "auprc": 0.7894
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9049,
+              "auprc": 0.8755
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9049,
+              "auprc": 0.8755
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8353,
+              "auprc": 0.7947
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8353,
+              "auprc": 0.7947
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0541,
+              "hits10": 0.1115,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.065,
+              "hits10": 0.1205,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0521,
+              "hits10": 0.1025,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8368,
+              "auprc": 0.7745
+            },
+            "cluster30_cold": {
+              "auroc": 0.8368,
+              "auprc": 0.7745
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9022,
+              "auprc": 0.8731
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9022,
+              "auprc": 0.8731
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8319,
+              "auprc": 0.7873
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8319,
+              "auprc": 0.7873
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0551,
+              "hits10": 0.107,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0649,
+              "hits10": 0.117,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.052,
+              "hits10": 0.102,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8384,
+              "auprc": 0.7845
+            },
+            "cluster30_cold": {
+              "auroc": 0.8384,
+              "auprc": 0.7845
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9029,
+              "auprc": 0.8743
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9029,
+              "auprc": 0.8743
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.826,
+              "auprc": 0.7884
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.826,
+              "auprc": 0.7884
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0577,
+              "hits10": 0.111,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0654,
+              "hits10": 0.1255,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0537,
+              "hits10": 0.113,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8308,
+              "auprc": 0.7677
+            },
+            "cluster30_cold": {
+              "auroc": 0.8327,
+              "auprc": 0.773
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9065,
+              "auprc": 0.8788
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8924,
+              "auprc": 0.86
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8346,
+              "auprc": 0.7837
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8374,
+              "auprc": 0.7894
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0713,
+              "hits10": 0.134,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0758,
+              "hits10": 0.1485,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0567,
+              "hits10": 0.109,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9827,
+            "centered_self_cos_med": 0.9239,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.993
+          },
+          "gamma_base": -0.1867,
+          "gamma_dis": -0.176
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8436,
+              "auprc": 0.7777
+            },
+            "cluster30_cold": {
+              "auroc": 0.8517,
+              "auprc": 0.7922
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9053,
+              "auprc": 0.8771
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8964,
+              "auprc": 0.8654
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8309,
+              "auprc": 0.7831
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8447,
+              "auprc": 0.8013
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0763,
+              "hits10": 0.148,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0773,
+              "hits10": 0.155,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0558,
+              "hits10": 0.11,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.983,
+            "centered_self_cos_med": 0.925,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9931
+          },
+          "gamma_base": -0.1852,
+          "gamma_dis": -0.1734
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8446,
+              "auprc": 0.7893
+            },
+            "cluster30_cold": {
+              "auroc": 0.8433,
+              "auprc": 0.7876
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9073,
+              "auprc": 0.8808
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8879,
+              "auprc": 0.8571
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8337,
+              "auprc": 0.7899
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8272,
+              "auprc": 0.7867
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0745,
+              "hits10": 0.147,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0762,
+              "hits10": 0.1475,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0552,
+              "hits10": 0.1165,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.983,
+            "centered_self_cos_med": 0.925,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9931
+          },
+          "gamma_base": 0.1852,
+          "gamma_dis": -0.1756
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.0022,
+          "ci95_lo": -0.0153,
+          "ci95_hi": 0.0189,
+          "p_value": 0.794
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.005,
+          "ci95_lo": 0.0005,
+          "ci95_hi": 0.0094,
+          "p_value": 0.028
+        }
+      }
+    },
+    "keap": {
+      "B0_Frozen": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8446,
+              "auprc": 0.786
+            },
+            "cluster30_cold": {
+              "auroc": 0.8446,
+              "auprc": 0.786
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9052,
+              "auprc": 0.876
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9052,
+              "auprc": 0.876
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8354,
+              "auprc": 0.787
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8354,
+              "auprc": 0.787
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0508,
+              "hits10": 0.1005,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0624,
+              "hits10": 0.1165,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0555,
+              "hits10": 0.1085,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8552,
+              "auprc": 0.7949
+            },
+            "cluster30_cold": {
+              "auroc": 0.8552,
+              "auprc": 0.7949
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9061,
+              "auprc": 0.8778
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9061,
+              "auprc": 0.8778
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8425,
+              "auprc": 0.7984
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8425,
+              "auprc": 0.7984
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0532,
+              "hits10": 0.1055,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0592,
+              "hits10": 0.1095,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0528,
+              "hits10": 0.1035,
+              "n": 2000
+            }
+          }
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8525,
+              "auprc": 0.7907
+            },
+            "cluster30_cold": {
+              "auroc": 0.8525,
+              "auprc": 0.7907
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9016,
+              "auprc": 0.8738
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9016,
+              "auprc": 0.8738
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8336,
+              "auprc": 0.7789
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8336,
+              "auprc": 0.7789
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0498,
+              "hits10": 0.105,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0598,
+              "hits10": 0.1145,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0535,
+              "hits10": 0.1025,
+              "n": 2000
+            }
+          }
+        }
+      ],
+      "M5_GraphResidualV2": [
+        {
+          "seed": 42,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8588,
+              "auprc": 0.7963
+            },
+            "cluster30_cold": {
+              "auroc": 0.8671,
+              "auprc": 0.8093
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9156,
+              "auprc": 0.8889
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9047,
+              "auprc": 0.874
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.854,
+              "auprc": 0.8035
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8612,
+              "auprc": 0.8125
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0706,
+              "hits10": 0.133,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0771,
+              "hits10": 0.154,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0577,
+              "hits10": 0.111,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9824,
+            "centered_self_cos_med": 0.9129,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9917
+          },
+          "gamma_base": -0.1879,
+          "gamma_dis": -0.1769
+        },
+        {
+          "seed": 3407,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.848,
+              "auprc": 0.7799
+            },
+            "cluster30_cold": {
+              "auroc": 0.8584,
+              "auprc": 0.8015
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9071,
+              "auprc": 0.8791
+            },
+            "temporal_all_cold": {
+              "auroc": 0.8988,
+              "auprc": 0.8674
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8432,
+              "auprc": 0.7953
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8567,
+              "auprc": 0.8143
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0694,
+              "hits10": 0.1345,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0774,
+              "hits10": 0.1435,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0563,
+              "hits10": 0.1115,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9829,
+            "centered_self_cos_med": 0.9148,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9919
+          },
+          "gamma_base": -0.1857,
+          "gamma_dis": -0.173
+        },
+        {
+          "seed": 2026,
+          "clinvar": {
+            "cluster30_obs": {
+              "auroc": 0.8772,
+              "auprc": 0.8188
+            },
+            "cluster30_cold": {
+              "auroc": 0.8782,
+              "auprc": 0.8246
+            },
+            "temporal_all_obs": {
+              "auroc": 0.9126,
+              "auprc": 0.8835
+            },
+            "temporal_all_cold": {
+              "auroc": 0.9027,
+              "auprc": 0.872
+            },
+            "temporal_c30_obs": {
+              "auroc": 0.8656,
+              "auprc": 0.8145
+            },
+            "temporal_c30_cold": {
+              "auroc": 0.8609,
+              "auprc": 0.8184
+            }
+          },
+          "external_ppi": {
+            "bioplex_293t_novel": {
+              "mrr": 0.0722,
+              "hits10": 0.1355,
+              "n": 2000
+            },
+            "bioplex_hct116_novel": {
+              "mrr": 0.0764,
+              "hits10": 0.1465,
+              "n": 2000
+            },
+            "huri_novel": {
+              "mrr": 0.0544,
+              "hits10": 0.11,
+              "n": 2000
+            }
+          },
+          "geom_base": {
+            "raw_self_cos_med": 0.9827,
+            "centered_self_cos_med": 0.9138,
+            "cka_top32_pcs": 1.0,
+            "cka_all_centered": 0.9917
+          },
+          "gamma_base": 0.1867,
+          "gamma_dis": -0.1765
+        }
+      ],
+      "bootstrap_M5_vs_B0": {
+        "clinvar_c30": {
+          "delta_auroc": 0.0114,
+          "ci95_lo": -0.0048,
+          "ci95_hi": 0.0266,
+          "p_value": 0.188
+        },
+        "clinvar_temporal_26": {
+          "delta_auroc": 0.0083,
+          "ci95_lo": 0.0033,
+          "ci95_hi": 0.0132,
+          "p_value": 0.001
+        }
+      }
+    }
+  },
+  "esm2_gene_audit": {
+    "n_genes": 53,
+    "n_improved": 21,
+    "median_au_b0": 0.8889,
+    "median_au_gr": 0.8857,
+    "n_exact_sum_to_1": 0,
+    "seen_vs_novel": {
+      "seen_n": 15238,
+      "novel_n": 6935,
+      "seen_b0": 0.9132,
+      "seen_gr": 0.9173,
+      "novel_b0": 0.8657,
+      "novel_gr": 0.8556
+    },
+    "genes": [
+      {
+        "gene": "GRIN2B",
+        "nb": 9,
+        "np": 13,
+        "au_b0": 0.7606837606837606,
+        "au_gr": 0.8547008547008548,
+        "delta": 0.09401709401709413
+      },
+      {
+        "gene": "DYSF",
+        "nb": 15,
+        "np": 33,
+        "au_b0": 0.6565656565656566,
+        "au_gr": 0.7171717171717171,
+        "delta": 0.06060606060606055
+      },
+      {
+        "gene": "ABCA4",
+        "nb": 6,
+        "np": 109,
+        "au_b0": 0.7385321100917431,
+        "au_gr": 0.7889908256880733,
+        "delta": 0.050458715596330195
+      },
+      {
+        "gene": "RPGR",
+        "nb": 7,
+        "np": 13,
+        "au_b0": 0.8901098901098901,
+        "au_gr": 0.923076923076923,
+        "delta": 0.03296703296703296
+      },
+      {
+        "gene": "COL6A2",
+        "nb": 7,
+        "np": 10,
+        "au_b0": 0.9285714285714286,
+        "au_gr": 0.9571428571428571,
+        "delta": 0.02857142857142847
+      },
+      {
+        "gene": "MED12",
+        "nb": 6,
+        "np": 6,
+        "au_b0": 0.8611111111111112,
+        "au_gr": 0.888888888888889,
+        "delta": 0.02777777777777779
+      },
+      {
+        "gene": "ATM",
+        "nb": 7,
+        "np": 28,
+        "au_b0": 0.7806122448979592,
+        "au_gr": 0.806122448979592,
+        "delta": 0.025510204081632737
+      },
+      {
+        "gene": "CACNA1C",
+        "nb": 8,
+        "np": 6,
+        "au_b0": 0.7708333333333334,
+        "au_gr": 0.7916666666666666,
+        "delta": 0.02083333333333326
+      },
+      {
+        "gene": "NF1",
+        "nb": 6,
+        "np": 108,
+        "au_b0": 0.7530864197530864,
+        "au_gr": 0.7716049382716049,
+        "delta": 0.01851851851851849
+      },
+      {
+        "gene": "SELENON",
+        "nb": 8,
+        "np": 8,
+        "au_b0": 0.765625,
+        "au_gr": 0.78125,
+        "delta": 0.015625
+      },
+      {
+        "gene": "KMT2D",
+        "nb": 45,
+        "np": 9,
+        "au_b0": 0.9530864197530864,
+        "au_gr": 0.9679012345679012,
+        "delta": 0.014814814814814836
+      },
+      {
+        "gene": "BMPR2",
+        "nb": 10,
+        "np": 21,
+        "au_b0": 0.8714285714285714,
+        "au_gr": 0.8857142857142857,
+        "delta": 0.014285714285714235
+      },
+      {
+        "gene": "NSD1",
+        "nb": 20,
+        "np": 7,
+        "au_b0": 0.9785714285714285,
+        "au_gr": 0.9928571428571428,
+        "delta": 0.014285714285714235
+      },
+      {
+        "gene": "DNAH5",
+        "nb": 10,
+        "np": 8,
+        "au_b0": 0.8625,
+        "au_gr": 0.875,
+        "delta": 0.012499999999999956
+      },
+      {
+        "gene": "TSC2",
+        "nb": 22,
+        "np": 26,
+        "au_b0": 0.7954545454545454,
+        "au_gr": 0.8059440559440559,
+        "delta": 0.010489510489510523
+      },
+      {
+        "gene": "SLC6A8",
+        "nb": 15,
+        "np": 7,
+        "au_b0": 0.942857142857143,
+        "au_gr": 0.9523809523809524,
+        "delta": 0.00952380952380949
+      },
+      {
+        "gene": "KCNT1",
+        "nb": 16,
+        "np": 7,
+        "au_b0": 0.4375,
+        "au_gr": 0.44642857142857145,
+        "delta": 0.008928571428571452
+      },
+      {
+        "gene": "INF2",
+        "nb": 24,
+        "np": 6,
+        "au_b0": 0.9930555555555556,
+        "au_gr": 1.0,
+        "delta": 0.00694444444444442
+      },
+      {
+        "gene": "CDKL5",
+        "nb": 23,
+        "np": 19,
+        "au_b0": 0.9610983981693363,
+        "au_gr": 0.9633867276887871,
+        "delta": 0.0022883295194507935
+      },
+      {
+        "gene": "F8",
+        "nb": 11,
+        "np": 42,
+        "au_b0": 0.6861471861471862,
+        "au_gr": 0.6883116883116883,
+        "delta": 0.0021645021645021467
+      },
+      {
+        "gene": "BRCA2",
+        "nb": 42,
+        "np": 40,
+        "au_b0": 0.9607142857142857,
+        "au_gr": 0.9625,
+        "delta": 0.0017857142857142794
+      },
+      {
+        "gene": "COL6A1",
+        "nb": 6,
+        "np": 6,
+        "au_b0": 1.0,
+        "au_gr": 1.0,
+        "delta": 0.0
+      },
+      {
+        "gene": "COL7A1",
+        "nb": 13,
+        "np": 32,
+        "au_b0": 0.9711538461538461,
+        "au_gr": 0.9711538461538461,
+        "delta": 0.0
+      },
+      {
+        "gene": "CREBBP",
+        "nb": 7,
+        "np": 12,
+        "au_b0": 0.9404761904761906,
+        "au_gr": 0.9404761904761906,
+        "delta": 0.0
+      },
+      {
+        "gene": "ENG",
+        "nb": 25,
+        "np": 10,
+        "au_b0": 0.808,
+        "au_gr": 0.808,
+        "delta": 0.0
+      },
+      {
+        "gene": "GAMT",
+        "nb": 11,
+        "np": 7,
+        "au_b0": 0.974025974025974,
+        "au_gr": 0.974025974025974,
+        "delta": 0.0
+      },
+      {
+        "gene": "HUWE1",
+        "nb": 7,
+        "np": 6,
+        "au_b0": 1.0,
+        "au_gr": 1.0,
+        "delta": 0.0
+      },
+      {
+        "gene": "MYO15A",
+        "nb": 8,
+        "np": 15,
+        "au_b0": 0.9,
+        "au_gr": 0.9,
+        "delta": 0.0
+      },
+      {
+        "gene": "NOTCH3",
+        "nb": 10,
+        "np": 37,
+        "au_b0": 1.0,
+        "au_gr": 1.0,
+        "delta": 0.0
+      },
+      {
+        "gene": "ABCC6",
+        "nb": 10,
+        "np": 20,
+        "au_b0": 0.8900000000000001,
+        "au_gr": 0.89,
+        "delta": -1.1102230246251565e-16
+      },
+      {
+        "gene": "FBN1",
+        "nb": 10,
+        "np": 205,
+        "au_b0": 0.9975609756097561,
+        "au_gr": 0.9970731707317073,
+        "delta": -0.0004878048780487809
+      },
+      {
+        "gene": "COL4A5",
+        "nb": 9,
+        "np": 91,
+        "au_b0": 0.9768009768009767,
+        "au_gr": 0.9755799755799754,
+        "delta": -0.0012210012210012167
+      },
+      {
+        "gene": "MSH2",
+        "nb": 22,
+        "np": 30,
+        "au_b0": 0.9636363636363636,
+        "au_gr": 0.9621212121212122,
+        "delta": -0.0015151515151514694
+      },
+      {
+        "gene": "TP53",
+        "nb": 9,
+        "np": 71,
+        "au_b0": 0.701095461658842,
+        "au_gr": 0.6995305164319249,
+        "delta": -0.0015649452269170805
+      },
+      {
+        "gene": "GRIN2A",
+        "nb": 14,
+        "np": 15,
+        "au_b0": 0.9809523809523809,
+        "au_gr": 0.9761904761904762,
+        "delta": -0.004761904761904745
+      },
+      {
+        "gene": "MECP2",
+        "nb": 58,
+        "np": 33,
+        "au_b0": 0.594566353187043,
+        "au_gr": 0.5888192267502612,
+        "delta": -0.005747126436781769
+      },
+      {
+        "gene": "IDS",
+        "nb": 6,
+        "np": 43,
+        "au_b0": 0.8372093023255814,
+        "au_gr": 0.8294573643410853,
+        "delta": -0.007751937984496138
+      },
+      {
+        "gene": "RS1",
+        "nb": 6,
+        "np": 21,
+        "au_b0": 0.888888888888889,
+        "au_gr": 0.8809523809523809,
+        "delta": -0.00793650793650802
+      },
+      {
+        "gene": "SERPINC1",
+        "nb": 6,
+        "np": 20,
+        "au_b0": 0.875,
+        "au_gr": 0.8666666666666667,
+        "delta": -0.008333333333333304
+      },
+      {
+        "gene": "MSH6",
+        "nb": 7,
+        "np": 16,
+        "au_b0": 0.9821428571428572,
+        "au_gr": 0.9732142857142856,
+        "delta": -0.008928571428571619
+      },
+      {
+        "gene": "KCNB1",
+        "nb": 8,
+        "np": 12,
+        "au_b0": 0.9479166666666666,
+        "au_gr": 0.9375,
+        "delta": -0.01041666666666663
+      },
+      {
+        "gene": "GUCY2D",
+        "nb": 9,
+        "np": 20,
+        "au_b0": 0.9444444444444444,
+        "au_gr": 0.9333333333333333,
+        "delta": -0.011111111111111072
+      },
+      {
+        "gene": "GCK",
+        "nb": 6,
+        "np": 103,
+        "au_b0": 0.8236245954692556,
+        "au_gr": 0.8122977346278317,
+        "delta": -0.01132686084142387
+      },
+      {
+        "gene": "VWF",
+        "nb": 10,
+        "np": 44,
+        "au_b0": 0.8590909090909092,
+        "au_gr": 0.8477272727272728,
+        "delta": -0.011363636363636465
+      },
+      {
+        "gene": "BRCA1",
+        "nb": 22,
+        "np": 54,
+        "au_b0": 0.9612794612794612,
+        "au_gr": 0.9494949494949495,
+        "delta": -0.011784511784511675
+      },
+      {
+        "gene": "USH2A",
+        "nb": 10,
+        "np": 63,
+        "au_b0": 0.8793650793650793,
+        "au_gr": 0.8634920634920635,
+        "delta": -0.015873015873015817
+      },
+      {
+        "gene": "FOXG1",
+        "nb": 15,
+        "np": 12,
+        "au_b0": 0.9333333333333333,
+        "au_gr": 0.9166666666666667,
+        "delta": -0.016666666666666607
+      },
+      {
+        "gene": "PKD1",
+        "nb": 16,
+        "np": 14,
+        "au_b0": 0.8660714285714285,
+        "au_gr": 0.8482142857142857,
+        "delta": -0.017857142857142794
+      },
+      {
+        "gene": "DYNC1H1",
+        "nb": 25,
+        "np": 15,
+        "au_b0": 0.8400000000000001,
+        "au_gr": 0.8186666666666667,
+        "delta": -0.021333333333333426
+      },
+      {
+        "gene": "APC",
+        "nb": 24,
+        "np": 7,
+        "au_b0": 0.6964285714285714,
+        "au_gr": 0.6666666666666666,
+        "delta": -0.029761904761904767
+      },
+      {
+        "gene": "RUNX1",
+        "nb": 14,
+        "np": 6,
+        "au_b0": 0.47619047619047616,
+        "au_gr": 0.42857142857142855,
+        "delta": -0.047619047619047616
+      },
+      {
+        "gene": "TSC1",
+        "nb": 10,
+        "np": 6,
+        "au_b0": 0.9333333333333333,
+        "au_gr": 0.8333333333333333,
+        "delta": -0.10000000000000009
+      },
+      {
+        "gene": "GNAS",
+        "nb": 9,
+        "np": 8,
+        "au_b0": 0.5277777777777778,
+        "au_gr": 0.4166666666666667,
+        "delta": -0.1111111111111111
+      }
+    ]
+  },
+  "rescue_at_fpr10": {
+    "missed_by_1d": 2060,
+    "kg_only": 244,
+    "3d_only": 257,
+    "both_3d_kg": 171,
+    "synergy_3d_plus_kg": 64
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "human": {
+    "name": "H. sapiens",
+    "short": "Human",
+    "kingdom": "Mammalia",
+    "divergence_mya": 0,
+    "n_proteins": 20659,
+    "n_ppi_obs_nodes": 10882,
+    "ppi_obs_pct": 52.7,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 76001,
+    "n_bg26_delta_edges": 23216,
+    "n_string700_edges": 0,
+    "u32_human_similarity": 1.0,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9506
+    },
+    "max_u32_leak_pg": 2.72e-07,
+    "pc32_leak_pct_no_orth": 44.0,
+    "legacy_gravy_r2": {
+      "frozen": 0.9832,
+      "no_orth": 0.9706,
+      "protgraft": 0.9435
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9878,
+      "no_orth": 0.9858,
+      "protgraft": 0.987
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.0543,
+        "hits10": 0.0804,
+        "hits25": 0.1468,
+        "n_edges": 2500
+      },
+      "no_orth": {
+        "mrr500": 0.0622,
+        "hits10": 0.106,
+        "hits25": 0.1904,
+        "n_edges": 2500
+      },
+      "protgraft": {
+        "mrr500": 0.0664,
+        "hits10": 0.0968,
+        "hits25": 0.1916,
+        "n_edges": 2500
+      }
+    },
+    "string_physical_ppi": {},
+    "primary_ppi_wilcoxon_p": 2.093e-281,
+    "go_cc_auprc": {
+      "frozen": 0.3059,
+      "no_orth": 0.343,
+      "protgraft": 0.3495
+    },
+    "go_mf_auprc": {
+      "frozen": 0.2229,
+      "no_orth": 0.2579,
+      "protgraft": 0.2657
+    },
+    "mean_gate_obs": 0.9906,
+    "mean_gate_unobs": 0.3257
+  },
+  "mouse": {
+    "name": "M. musculus",
+    "short": "Mouse",
+    "kingdom": "Mammalia",
+    "divergence_mya": 90,
+    "n_proteins": 17275,
+    "n_ppi_obs_nodes": 2223,
+    "ppi_obs_pct": 12.9,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 2996,
+    "n_bg26_delta_edges": 986,
+    "n_string700_edges": 56030,
+    "u32_human_similarity": 0.9589,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9815
+    },
+    "max_u32_leak_pg": 3.62e-05,
+    "pc32_leak_pct_no_orth": 49.3,
+    "legacy_gravy_r2": {
+      "frozen": 0.9792,
+      "no_orth": 0.9571,
+      "protgraft": 0.9699
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9849,
+      "no_orth": 0.9813,
+      "protgraft": 0.984
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.1015,
+        "hits10": 0.1694,
+        "hits25": 0.2404,
+        "n_edges": 986
+      },
+      "no_orth": {
+        "mrr500": 0.1083,
+        "hits10": 0.1775,
+        "hits25": 0.2546,
+        "n_edges": 986
+      },
+      "protgraft": {
+        "mrr500": 0.1115,
+        "hits10": 0.1937,
+        "hits25": 0.2911,
+        "n_edges": 986
+      }
+    },
+    "string_physical_ppi": {
+      "frozen": {
+        "mrr500": 0.1471,
+        "hits10": 0.222,
+        "hits25": 0.288,
+        "n_edges": 2500
+      },
+      "no_orth": {
+        "mrr500": 0.1436,
+        "hits10": 0.2188,
+        "hits25": 0.2924,
+        "n_edges": 2500
+      },
+      "protgraft": {
+        "mrr500": 0.1427,
+        "hits10": 0.2188,
+        "hits25": 0.2964,
+        "n_edges": 2500
+      }
+    },
+    "primary_ppi_wilcoxon_p": 6.047e-05,
+    "go_cc_auprc": {
+      "frozen": 0.4468,
+      "no_orth": 0.4549,
+      "protgraft": 0.452
+    },
+    "go_mf_auprc": {
+      "frozen": 0.488,
+      "no_orth": 0.4953,
+      "protgraft": 0.4963
+    },
+    "mean_gate_obs": 0.9909,
+    "mean_gate_unobs": 0.3568
+  },
+  "fly": {
+    "name": "D. melanogaster",
+    "short": "Fly",
+    "kingdom": "Arthropoda",
+    "divergence_mya": 780,
+    "n_proteins": 11909,
+    "n_ppi_obs_nodes": 2204,
+    "ppi_obs_pct": 18.5,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 3681,
+    "n_bg26_delta_edges": 619,
+    "n_string700_edges": 19238,
+    "u32_human_similarity": 0.8568,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9685
+    },
+    "max_u32_leak_pg": 3.91e-05,
+    "pc32_leak_pct_no_orth": 46.7,
+    "legacy_gravy_r2": {
+      "frozen": 0.9769,
+      "no_orth": 0.9562,
+      "protgraft": 0.967
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9857,
+      "no_orth": 0.9828,
+      "protgraft": 0.9845
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.0572,
+        "hits10": 0.0792,
+        "hits25": 0.1099,
+        "n_edges": 619
+      },
+      "no_orth": {
+        "mrr500": 0.0568,
+        "hits10": 0.084,
+        "hits25": 0.1373,
+        "n_edges": 619
+      },
+      "protgraft": {
+        "mrr500": 0.0567,
+        "hits10": 0.0759,
+        "hits25": 0.1502,
+        "n_edges": 619
+      }
+    },
+    "string_physical_ppi": {
+      "frozen": {
+        "mrr500": 0.1468,
+        "hits10": 0.2464,
+        "hits25": 0.3372,
+        "n_edges": 2500
+      },
+      "no_orth": {
+        "mrr500": 0.1433,
+        "hits10": 0.2532,
+        "hits25": 0.3436,
+        "n_edges": 2500
+      },
+      "protgraft": {
+        "mrr500": 0.1392,
+        "hits10": 0.2468,
+        "hits25": 0.3444,
+        "n_edges": 2500
+      }
+    },
+    "primary_ppi_wilcoxon_p": 0.0017,
+    "go_cc_auprc": {
+      "frozen": 0.4571,
+      "no_orth": 0.4669,
+      "protgraft": 0.46
+    },
+    "go_mf_auprc": {
+      "frozen": 0.6258,
+      "no_orth": 0.6375,
+      "protgraft": 0.6394
+    },
+    "mean_gate_obs": 0.9887,
+    "mean_gate_unobs": 0.3602
+  },
+  "worm": {
+    "name": "C. elegans",
+    "short": "Worm",
+    "kingdom": "Nematoda",
+    "divergence_mya": 780,
+    "n_proteins": 11856,
+    "n_ppi_obs_nodes": 1437,
+    "ppi_obs_pct": 12.1,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 1539,
+    "n_bg26_delta_edges": 555,
+    "n_string700_edges": 10000,
+    "u32_human_similarity": 0.821,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9805
+    },
+    "max_u32_leak_pg": 4.5e-05,
+    "pc32_leak_pct_no_orth": 43.9,
+    "legacy_gravy_r2": {
+      "frozen": 0.9872,
+      "no_orth": 0.9721,
+      "protgraft": 0.9784
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9907,
+      "no_orth": 0.9883,
+      "protgraft": 0.99
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.0347,
+        "hits10": 0.0595,
+        "hits25": 0.1423,
+        "n_edges": 555
+      },
+      "no_orth": {
+        "mrr500": 0.0542,
+        "hits10": 0.1117,
+        "hits25": 0.2198,
+        "n_edges": 555
+      },
+      "protgraft": {
+        "mrr500": 0.0531,
+        "hits10": 0.1207,
+        "hits25": 0.2288,
+        "n_edges": 555
+      }
+    },
+    "string_physical_ppi": {
+      "frozen": {
+        "mrr500": 0.1887,
+        "hits10": 0.2991,
+        "hits25": 0.3898,
+        "n_edges": 1906
+      },
+      "no_orth": {
+        "mrr500": 0.187,
+        "hits10": 0.2964,
+        "hits25": 0.4035,
+        "n_edges": 1906
+      },
+      "protgraft": {
+        "mrr500": 0.182,
+        "hits10": 0.2949,
+        "hits25": 0.3993,
+        "n_edges": 1906
+      }
+    },
+    "primary_ppi_wilcoxon_p": 6.006e-08,
+    "go_cc_auprc": {
+      "frozen": 0.4349,
+      "no_orth": 0.4381,
+      "protgraft": 0.4373
+    },
+    "go_mf_auprc": {
+      "frozen": 0.6991,
+      "no_orth": 0.6895,
+      "protgraft": 0.6925
+    },
+    "mean_gate_obs": 0.9871,
+    "mean_gate_unobs": 0.3298
+  },
+  "yeast": {
+    "name": "S. cerevisiae",
+    "short": "Yeast",
+    "kingdom": "Fungi",
+    "divergence_mya": 1100,
+    "n_proteins": 6066,
+    "n_ppi_obs_nodes": 4069,
+    "ppi_obs_pct": 67.1,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 18793,
+    "n_bg26_delta_edges": 10061,
+    "n_string700_edges": 0,
+    "u32_human_similarity": 0.8082,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9329
+    },
+    "max_u32_leak_pg": 3.48e-05,
+    "pc32_leak_pct_no_orth": 38.3,
+    "legacy_gravy_r2": {
+      "frozen": 0.9821,
+      "no_orth": 0.8254,
+      "protgraft": 0.8649
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9888,
+      "no_orth": 0.9845,
+      "protgraft": 0.9872
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.0685,
+        "hits10": 0.136,
+        "hits25": 0.2148,
+        "n_edges": 2500
+      },
+      "no_orth": {
+        "mrr500": 0.1074,
+        "hits10": 0.2176,
+        "hits25": 0.3268,
+        "n_edges": 2500
+      },
+      "protgraft": {
+        "mrr500": 0.0867,
+        "hits10": 0.1644,
+        "hits25": 0.2784,
+        "n_edges": 2500
+      }
+    },
+    "string_physical_ppi": {},
+    "primary_ppi_wilcoxon_p": 5.894e-142,
+    "go_cc_auprc": {
+      "frozen": 0.507,
+      "no_orth": 0.5633,
+      "protgraft": 0.5609
+    },
+    "go_mf_auprc": {
+      "frozen": 0.5738,
+      "no_orth": 0.6,
+      "protgraft": 0.5995
+    },
+    "mean_gate_obs": 0.9875,
+    "mean_gate_unobs": 0.3403
+  },
+  "arabidopsis": {
+    "name": "A. thaliana",
+    "short": "Plant",
+    "kingdom": "Plantae",
+    "divergence_mya": 1500,
+    "n_proteins": 16396,
+    "n_ppi_obs_nodes": 2252,
+    "ppi_obs_pct": 13.7,
+    "ppi_source": "BioGRID_2022_to_2026",
+    "n_bg22_edges": 3710,
+    "n_bg26_delta_edges": 793,
+    "n_string700_edges": 21495,
+    "u32_human_similarity": 0.8326,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9801
+    },
+    "max_u32_leak_pg": 3.68e-05,
+    "pc32_leak_pct_no_orth": 44.5,
+    "legacy_gravy_r2": {
+      "frozen": 0.985,
+      "no_orth": 0.9628,
+      "protgraft": 0.9532
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9899,
+      "no_orth": 0.9871,
+      "protgraft": 0.989
+    },
+    "biogrid_2026_ppi": {
+      "frozen": {
+        "mrr500": 0.283,
+        "hits10": 0.4288,
+        "hits25": 0.5107,
+        "n_edges": 793
+      },
+      "no_orth": {
+        "mrr500": 0.2723,
+        "hits10": 0.4149,
+        "hits25": 0.5069,
+        "n_edges": 793
+      },
+      "protgraft": {
+        "mrr500": 0.2749,
+        "hits10": 0.4199,
+        "hits25": 0.5221,
+        "n_edges": 793
+      }
+    },
+    "string_physical_ppi": {
+      "frozen": {
+        "mrr500": 0.1891,
+        "hits10": 0.3056,
+        "hits25": 0.3988,
+        "n_edges": 2500
+      },
+      "no_orth": {
+        "mrr500": 0.1915,
+        "hits10": 0.3048,
+        "hits25": 0.4004,
+        "n_edges": 2500
+      },
+      "protgraft": {
+        "mrr500": 0.1897,
+        "hits10": 0.3084,
+        "hits25": 0.412,
+        "n_edges": 2500
+      }
+    },
+    "primary_ppi_wilcoxon_p": 0.5325,
+    "go_cc_auprc": {
+      "frozen": 0.5138,
+      "no_orth": 0.5027,
+      "protgraft": 0.5075
+    },
+    "go_mf_auprc": {
+      "frozen": 0.7295,
+      "no_orth": 0.724,
+      "protgraft": 0.7238
+    },
+    "mean_gate_obs": 0.9901,
+    "mean_gate_unobs": 0.3476
+  },
+  "ecoli": {
+    "name": "E. coli K-12",
+    "short": "E. coli",
+    "kingdom": "Bacteria",
+    "divergence_mya": 4200,
+    "n_proteins": 4486,
+    "n_ppi_obs_nodes": 1390,
+    "ppi_obs_pct": 31.0,
+    "ppi_source": "STRING_v12_Physical_80_20",
+    "n_bg22_edges": 84,
+    "n_bg26_delta_edges": 6,
+    "n_string700_edges": 6618,
+    "u32_human_similarity": 0.7162,
+    "cka_top32": {
+      "protgraft": 1.0,
+      "no_orth": 0.9755
+    },
+    "max_u32_leak_pg": 3.99e-05,
+    "pc32_leak_pct_no_orth": 45.0,
+    "legacy_gravy_r2": {
+      "frozen": 0.9828,
+      "no_orth": 0.9409,
+      "protgraft": 0.9691
+    },
+    "retrained_gravy_spearman": {
+      "frozen": 0.9826,
+      "no_orth": 0.9762,
+      "protgraft": 0.9811
+    },
+    "biogrid_2026_ppi": {},
+    "string_physical_ppi": {
+      "frozen": {
+        "mrr500": 0.1145,
+        "hits10": 0.2266,
+        "hits25": 0.3157,
+        "n_edges": 1324
+      },
+      "no_orth": {
+        "mrr500": 0.17,
+        "hits10": 0.327,
+        "hits25": 0.4592,
+        "n_edges": 1324
+      },
+      "protgraft": {
+        "mrr500": 0.1513,
+        "hits10": 0.3006,
+        "hits25": 0.4139,
+        "n_edges": 1324
+      }
+    },
+    "primary_ppi_wilcoxon_p": 1.085e-139,
+    "go_cc_auprc": {
+      "frozen": 0.5675,
+      "no_orth": 0.6411,
+      "protgraft": 0.6235
+    },
+    "go_mf_auprc": {
+      "frozen": 0.4927,
+      "no_orth": 0.4999,
+      "protgraft": 0.4979
+    },
+    "mean_gate_obs": 0.9891,
+    "mean_gate_unobs": 0.407
+  }
+}

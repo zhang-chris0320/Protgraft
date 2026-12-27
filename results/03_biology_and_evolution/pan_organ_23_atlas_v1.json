@@ -1,0 +1,604 @@
+{
+  "n_train": 13423,
+  "n_test": 4099,
+  "n_organs_total": 28,
+  "n_organs_23": 23,
+  "organ_systems": [
+    {
+      "system": "Neural / Sensory",
+      "organs": [
+        {
+          "name": "brain",
+          "abbr": "BRN"
+        },
+        {
+          "name": "retina",
+          "abbr": "RET"
+        },
+        {
+          "name": "pituitary gland",
+          "abbr": "PIT"
+        }
+      ]
+    },
+    {
+      "system": "Cardio / Muscle",
+      "organs": [
+        {
+          "name": "heart muscle",
+          "abbr": "HRT"
+        },
+        {
+          "name": "skeletal muscle",
+          "abbr": "SKM"
+        },
+        {
+          "name": "blood vessel",
+          "abbr": "BVS"
+        }
+      ]
+    },
+    {
+      "system": "GI / Metabolic",
+      "organs": [
+        {
+          "name": "liver",
+          "abbr": "LIV"
+        },
+        {
+          "name": "pancreas",
+          "abbr": "PAN"
+        },
+        {
+          "name": "stomach",
+          "abbr": "STM"
+        },
+        {
+          "name": "intestine",
+          "abbr": "INT"
+        },
+        {
+          "name": "esophagus",
+          "abbr": "ESO"
+        }
+      ]
+    },
+    {
+      "system": "Immune / Resp.",
+      "organs": [
+        {
+          "name": "lymphoid tissue",
+          "abbr": "LYM"
+        },
+        {
+          "name": "lung",
+          "abbr": "LNG"
+        },
+        {
+          "name": "salivary gland",
+          "abbr": "SAL"
+        }
+      ]
+    },
+    {
+      "system": "Renal / Urinary",
+      "organs": [
+        {
+          "name": "kidney",
+          "abbr": "KID"
+        },
+        {
+          "name": "urinary bladder",
+          "abbr": "BLD"
+        }
+      ]
+    },
+    {
+      "system": "Endocrine / Skin",
+      "organs": [
+        {
+          "name": "thyroid gland",
+          "abbr": "THY"
+        },
+        {
+          "name": "adrenal gland",
+          "abbr": "ADR"
+        },
+        {
+          "name": "adipose tissue",
+          "abbr": "ADP"
+        },
+        {
+          "name": "skin",
+          "abbr": "SKN"
+        }
+      ]
+    },
+    {
+      "system": "Reproductive",
+      "organs": [
+        {
+          "name": "testis",
+          "abbr": "TST"
+        },
+        {
+          "name": "ovary",
+          "abbr": "OVR"
+        },
+        {
+          "name": "breast",
+          "abbr": "BRS"
+        }
+      ]
+    }
+  ],
+  "core6_organs": [
+    "brain",
+    "liver",
+    "heart muscle",
+    "skeletal muscle",
+    "lymphoid tissue",
+    "retina"
+  ],
+  "centroid7_organs": [
+    "BRN",
+    "LIV",
+    "HRT",
+    "SKM",
+    "KID",
+    "LYM",
+    "RET"
+  ],
+  "mean_23_frz_sp": 0.5887,
+  "mean_23_pg_sp": 0.6791,
+  "mean_23_delta_sp": 0.0903,
+  "mean_23_delta_mae": -0.1459,
+  "wins_23_sp": 23,
+  "wins_28_sp": 28,
+  "organs": {
+    "adipose tissue": {
+      "abbr": "ADP",
+      "system": "Endocrine / Skin",
+      "in_23": true,
+      "n_enriched": 427,
+      "frz_spearman": 0.569,
+      "pg_spearman": 0.6708,
+      "delta_spearman": 0.1018,
+      "frz_pearson": 0.5681,
+      "pg_pearson": 0.6646,
+      "frz_mae": 1.458,
+      "pg_mae": 1.2916,
+      "delta_mae": -0.1664,
+      "win_pct": 58.23
+    },
+    "adrenal gland": {
+      "abbr": "ADR",
+      "system": "Endocrine / Skin",
+      "in_23": true,
+      "n_enriched": 357,
+      "frz_spearman": 0.6014,
+      "pg_spearman": 0.6842,
+      "delta_spearman": 0.0828,
+      "frz_pearson": 0.6047,
+      "pg_pearson": 0.685,
+      "frz_mae": 1.3731,
+      "pg_mae": 1.2368,
+      "delta_mae": -0.1363,
+      "win_pct": 56.62
+    },
+    "blood vessel": {
+      "abbr": "BVS",
+      "system": "Cardio / Muscle",
+      "in_23": true,
+      "n_enriched": 636,
+      "frz_spearman": 0.5677,
+      "pg_spearman": 0.6616,
+      "delta_spearman": 0.0939,
+      "frz_pearson": 0.564,
+      "pg_pearson": 0.6561,
+      "frz_mae": 1.5004,
+      "pg_mae": 1.3458,
+      "delta_mae": -0.1546,
+      "win_pct": 56.72
+    },
+    "brain": {
+      "abbr": "BRN",
+      "system": "Neural / Sensory",
+      "in_23": true,
+      "n_enriched": 2649,
+      "frz_spearman": 0.5901,
+      "pg_spearman": 0.6523,
+      "delta_spearman": 0.0622,
+      "frz_pearson": 0.5913,
+      "pg_pearson": 0.6497,
+      "frz_mae": 1.4765,
+      "pg_mae": 1.3839,
+      "delta_mae": -0.0926,
+      "win_pct": 54.14,
+      "blindspot_r": 0.3401,
+      "blindspot_rho": 0.3143
+    },
+    "breast": {
+      "abbr": "BRS",
+      "system": "Reproductive",
+      "in_23": true,
+      "n_enriched": 159,
+      "frz_spearman": 0.5822,
+      "pg_spearman": 0.6787,
+      "delta_spearman": 0.0965,
+      "frz_pearson": 0.5811,
+      "pg_pearson": 0.6733,
+      "frz_mae": 1.3839,
+      "pg_mae": 1.2267,
+      "delta_mae": -0.1571,
+      "win_pct": 58.26
+    },
+    "cervix": {
+      "abbr": "CRV",
+      "system": "Reproductive",
+      "in_23": false,
+      "n_enriched": 293,
+      "frz_spearman": 0.5672,
+      "pg_spearman": 0.6666,
+      "delta_spearman": 0.0994,
+      "frz_pearson": 0.57,
+      "pg_pearson": 0.6639,
+      "frz_mae": 1.3921,
+      "pg_mae": 1.2415,
+      "delta_mae": -0.1507,
+      "win_pct": 58.43
+    },
+    "endometrium": {
+      "abbr": "END",
+      "system": "Reproductive",
+      "in_23": false,
+      "n_enriched": 163,
+      "frz_spearman": 0.5844,
+      "pg_spearman": 0.6788,
+      "delta_spearman": 0.0944,
+      "frz_pearson": 0.5768,
+      "pg_pearson": 0.6687,
+      "frz_mae": 1.374,
+      "pg_mae": 1.2213,
+      "delta_mae": -0.1527,
+      "win_pct": 57.26
+    },
+    "esophagus": {
+      "abbr": "ESO",
+      "system": "GI / Metabolic",
+      "in_23": true,
+      "n_enriched": 710,
+      "frz_spearman": 0.5951,
+      "pg_spearman": 0.7004,
+      "delta_spearman": 0.1053,
+      "frz_pearson": 0.5935,
+      "pg_pearson": 0.6932,
+      "frz_mae": 1.4237,
+      "pg_mae": 1.2472,
+      "delta_mae": -0.1765,
+      "win_pct": 59.31
+    },
+    "fallopian tube": {
+      "abbr": "FLP",
+      "system": "Reproductive",
+      "in_23": false,
+      "n_enriched": 133,
+      "frz_spearman": 0.5712,
+      "pg_spearman": 0.6593,
+      "delta_spearman": 0.0881,
+      "frz_pearson": 0.5698,
+      "pg_pearson": 0.6558,
+      "frz_mae": 1.3443,
+      "pg_mae": 1.2146,
+      "delta_mae": -0.1297,
+      "win_pct": 56.62
+    },
+    "heart muscle": {
+      "abbr": "HRT",
+      "system": "Cardio / Muscle",
+      "in_23": true,
+      "n_enriched": 784,
+      "frz_spearman": 0.5921,
+      "pg_spearman": 0.6797,
+      "delta_spearman": 0.0876,
+      "frz_pearson": 0.5972,
+      "pg_pearson": 0.6802,
+      "frz_mae": 1.4645,
+      "pg_mae": 1.3123,
+      "delta_mae": -0.1522,
+      "win_pct": 57.45,
+      "blindspot_r": 0.4097,
+      "blindspot_rho": 0.3971
+    },
+    "intestine": {
+      "abbr": "INT",
+      "system": "GI / Metabolic",
+      "in_23": true,
+      "n_enriched": 885,
+      "frz_spearman": 0.5684,
+      "pg_spearman": 0.6673,
+      "delta_spearman": 0.099,
+      "frz_pearson": 0.5757,
+      "pg_pearson": 0.6672,
+      "frz_mae": 1.4515,
+      "pg_mae": 1.2989,
+      "delta_mae": -0.1526,
+      "win_pct": 57.6
+    },
+    "kidney": {
+      "abbr": "KID",
+      "system": "Renal / Urinary",
+      "in_23": true,
+      "n_enriched": 530,
+      "frz_spearman": 0.5836,
+      "pg_spearman": 0.6689,
+      "delta_spearman": 0.0854,
+      "frz_pearson": 0.5923,
+      "pg_pearson": 0.6705,
+      "frz_mae": 1.4017,
+      "pg_mae": 1.2678,
+      "delta_mae": -0.1339,
+      "win_pct": 57.04
+    },
+    "liver": {
+      "abbr": "LIV",
+      "system": "GI / Metabolic",
+      "in_23": true,
+      "n_enriched": 1243,
+      "frz_spearman": 0.5943,
+      "pg_spearman": 0.6937,
+      "delta_spearman": 0.0994,
+      "frz_pearson": 0.5854,
+      "pg_pearson": 0.6832,
+      "frz_mae": 1.5124,
+      "pg_mae": 1.3373,
+      "delta_mae": -0.1751,
+      "win_pct": 57.79,
+      "blindspot_r": 0.436,
+      "blindspot_rho": 0.4224
+    },
+    "lung": {
+      "abbr": "LNG",
+      "system": "Immune / Resp.",
+      "in_23": true,
+      "n_enriched": 428,
+      "frz_spearman": 0.5562,
+      "pg_spearman": 0.6712,
+      "delta_spearman": 0.115,
+      "frz_pearson": 0.5539,
+      "pg_pearson": 0.6619,
+      "frz_mae": 1.4329,
+      "pg_mae": 1.2632,
+      "delta_mae": -0.1697,
+      "win_pct": 58.26
+    },
+    "lymphoid tissue": {
+      "abbr": "LYM",
+      "system": "Immune / Resp.",
+      "in_23": true,
+      "n_enriched": 881,
+      "frz_spearman": 0.5688,
+      "pg_spearman": 0.6853,
+      "delta_spearman": 0.1165,
+      "frz_pearson": 0.5655,
+      "pg_pearson": 0.6784,
+      "frz_mae": 1.4672,
+      "pg_mae": 1.2823,
+      "delta_mae": -0.1849,
+      "win_pct": 58.99,
+      "blindspot_r": 0.4557,
+      "blindspot_rho": 0.4458
+    },
+    "ovary": {
+      "abbr": "OVR",
+      "system": "Reproductive",
+      "in_23": true,
+      "n_enriched": 236,
+      "frz_spearman": 0.5903,
+      "pg_spearman": 0.6729,
+      "delta_spearman": 0.0827,
+      "frz_pearson": 0.582,
+      "pg_pearson": 0.663,
+      "frz_mae": 1.3778,
+      "pg_mae": 1.2418,
+      "delta_mae": -0.136,
+      "win_pct": 57.09
+    },
+    "pancreas": {
+      "abbr": "PAN",
+      "system": "GI / Metabolic",
+      "in_23": true,
+      "n_enriched": 442,
+      "frz_spearman": 0.5986,
+      "pg_spearman": 0.6897,
+      "delta_spearman": 0.0911,
+      "frz_pearson": 0.5924,
+      "pg_pearson": 0.6723,
+      "frz_mae": 1.3723,
+      "pg_mae": 1.2238,
+      "delta_mae": -0.1485,
+      "win_pct": 58.16
+    },
+    "pituitary gland": {
+      "abbr": "PIT",
+      "system": "Neural / Sensory",
+      "in_23": true,
+      "n_enriched": 376,
+      "frz_spearman": 0.5996,
+      "pg_spearman": 0.6704,
+      "delta_spearman": 0.0708,
+      "frz_pearson": 0.6036,
+      "pg_pearson": 0.6708,
+      "frz_mae": 1.2804,
+      "pg_mae": 1.1765,
+      "delta_mae": -0.1039,
+      "win_pct": 55.87
+    },
+    "prostate": {
+      "abbr": "PRS",
+      "system": "Reproductive",
+      "in_23": false,
+      "n_enriched": 115,
+      "frz_spearman": 0.585,
+      "pg_spearman": 0.676,
+      "delta_spearman": 0.091,
+      "frz_pearson": 0.591,
+      "pg_pearson": 0.677,
+      "frz_mae": 1.3176,
+      "pg_mae": 1.1836,
+      "delta_mae": -0.134,
+      "win_pct": 57.36
+    },
+    "retina": {
+      "abbr": "RET",
+      "system": "Neural / Sensory",
+      "in_23": true,
+      "n_enriched": 1173,
+      "frz_spearman": 0.6273,
+      "pg_spearman": 0.6833,
+      "delta_spearman": 0.0559,
+      "frz_pearson": 0.611,
+      "pg_pearson": 0.6652,
+      "frz_mae": 1.2341,
+      "pg_mae": 1.1576,
+      "delta_mae": -0.0766,
+      "win_pct": 55.18,
+      "blindspot_r": 0.3384,
+      "blindspot_rho": 0.333
+    },
+    "salivary gland": {
+      "abbr": "SAL",
+      "system": "Immune / Resp.",
+      "in_23": true,
+      "n_enriched": 371,
+      "frz_spearman": 0.5896,
+      "pg_spearman": 0.6862,
+      "delta_spearman": 0.0966,
+      "frz_pearson": 0.5922,
+      "pg_pearson": 0.68,
+      "frz_mae": 1.366,
+      "pg_mae": 1.214,
+      "delta_mae": -0.152,
+      "win_pct": 58.55
+    },
+    "skeletal muscle": {
+      "abbr": "SKM",
+      "system": "Cardio / Muscle",
+      "in_23": true,
+      "n_enriched": 1480,
+      "frz_spearman": 0.6144,
+      "pg_spearman": 0.693,
+      "delta_spearman": 0.0786,
+      "frz_pearson": 0.6159,
+      "pg_pearson": 0.696,
+      "frz_mae": 1.5044,
+      "pg_mae": 1.3399,
+      "delta_mae": -0.1646,
+      "win_pct": 57.77,
+      "blindspot_r": 0.4152,
+      "blindspot_rho": 0.4011
+    },
+    "skin": {
+      "abbr": "SKN",
+      "system": "Endocrine / Skin",
+      "in_23": true,
+      "n_enriched": 675,
+      "frz_spearman": 0.5804,
+      "pg_spearman": 0.6841,
+      "delta_spearman": 0.1037,
+      "frz_pearson": 0.5789,
+      "pg_pearson": 0.6778,
+      "frz_mae": 1.4151,
+      "pg_mae": 1.248,
+      "delta_mae": -0.1671,
+      "win_pct": 59.04
+    },
+    "stomach": {
+      "abbr": "STM",
+      "system": "GI / Metabolic",
+      "in_23": true,
+      "n_enriched": 224,
+      "frz_spearman": 0.5877,
+      "pg_spearman": 0.6883,
+      "delta_spearman": 0.1006,
+      "frz_pearson": 0.593,
+      "pg_pearson": 0.6887,
+      "frz_mae": 1.3669,
+      "pg_mae": 1.1995,
+      "delta_mae": -0.1674,
+      "win_pct": 58.94
+    },
+    "testis": {
+      "abbr": "TST",
+      "system": "Reproductive",
+      "in_23": true,
+      "n_enriched": 1565,
+      "frz_spearman": 0.6198,
+      "pg_spearman": 0.6845,
+      "delta_spearman": 0.0647,
+      "frz_pearson": 0.6204,
+      "pg_pearson": 0.6801,
+      "frz_mae": 1.2161,
+      "pg_mae": 1.1251,
+      "delta_mae": -0.091,
+      "win_pct": 55.65
+    },
+    "thyroid gland": {
+      "abbr": "THY",
+      "system": "Endocrine / Skin",
+      "in_23": true,
+      "n_enriched": 173,
+      "frz_spearman": 0.579,
+      "pg_spearman": 0.6699,
+      "delta_spearman": 0.091,
+      "frz_pearson": 0.5788,
+      "pg_pearson": 0.6645,
+      "frz_mae": 1.356,
+      "pg_mae": 1.2163,
+      "delta_mae": -0.1397,
+      "win_pct": 57.26
+    },
+    "urinary bladder": {
+      "abbr": "BLD",
+      "system": "Renal / Urinary",
+      "in_23": true,
+      "n_enriched": 120,
+      "frz_spearman": 0.5856,
+      "pg_spearman": 0.6825,
+      "delta_spearman": 0.0969,
+      "frz_pearson": 0.5865,
+      "pg_pearson": 0.6786,
+      "frz_mae": 1.3691,
+      "pg_mae": 1.2118,
+      "delta_mae": -0.1573,
+      "win_pct": 57.82
+    },
+    "vagina": {
+      "abbr": "VAG",
+      "system": "Reproductive",
+      "in_23": false,
+      "n_enriched": 264,
+      "frz_spearman": 0.5804,
+      "pg_spearman": 0.6836,
+      "delta_spearman": 0.1032,
+      "frz_pearson": 0.5793,
+      "pg_pearson": 0.6765,
+      "frz_mae": 1.3729,
+      "pg_mae": 1.2117,
+      "delta_mae": -0.1612,
+      "win_pct": 59.21
+    }
+  },
+  "centroid_7x7_diag_mean": 0.4413,
+  "centroid_7x7_offdiag_mean": -0.07,
+  "deg_tert_means": [
+    0.0439,
+    0.093,
+    0.1155
+  ],
+  "len_tert_means": [
+    0.0559,
+    0.1078,
+    0.1341
+  ]
+}

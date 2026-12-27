@@ -1,0 +1,1199 @@
+{
+  "n_llps_tasks": 5,
+  "n_turnover_tasks": 5,
+  "n_genetic_tasks": 2,
+  "backbones": {
+    "esm2_150m": {
+      "llps": {
+        "LLPS_MLO_Atlas": {
+          "n_pos_total": 251,
+          "n_pos_test": 49,
+          "Frozen": {
+            "auroc": 0.813,
+            "auprc": 0.067
+          },
+          "U32_Only": {
+            "auroc": 0.8046,
+            "auprc": 0.0386
+          },
+          "Delta_Orth": {
+            "auroc": 0.7834,
+            "auprc": 0.1123
+          },
+          "ProtGraft": {
+            "auroc": 0.8197,
+            "auprc": 0.0928
+          },
+          "No_Orth": {
+            "auroc": 0.8332,
+            "auprc": 0.0984
+          }
+        },
+        "Condensate_StressGranule": {
+          "n_pos_total": 70,
+          "n_pos_test": 14,
+          "Frozen": {
+            "auroc": 0.85,
+            "auprc": 0.0442
+          },
+          "U32_Only": {
+            "auroc": 0.8661,
+            "auprc": 0.0352
+          },
+          "Delta_Orth": {
+            "auroc": 0.7238,
+            "auprc": 0.0625
+          },
+          "ProtGraft": {
+            "auroc": 0.8189,
+            "auprc": 0.05
+          },
+          "No_Orth": {
+            "auroc": 0.8034,
+            "auprc": 0.0449
+          }
+        },
+        "Condensate_PMLBody": {
+          "n_pos_total": 81,
+          "n_pos_test": 20,
+          "Frozen": {
+            "auroc": 0.7269,
+            "auprc": 0.1173
+          },
+          "U32_Only": {
+            "auroc": 0.8277,
+            "auprc": 0.0211
+          },
+          "Delta_Orth": {
+            "auroc": 0.6913,
+            "auprc": 0.0652
+          },
+          "ProtGraft": {
+            "auroc": 0.7407,
+            "auprc": 0.1045
+          },
+          "No_Orth": {
+            "auroc": 0.786,
+            "auprc": 0.0826
+          }
+        },
+        "Condensate_PBody": {
+          "n_pos_total": 69,
+          "n_pos_test": 11,
+          "Frozen": {
+            "auroc": 0.931,
+            "auprc": 0.1083
+          },
+          "U32_Only": {
+            "auroc": 0.9055,
+            "auprc": 0.0374
+          },
+          "Delta_Orth": {
+            "auroc": 0.8325,
+            "auprc": 0.1902
+          },
+          "ProtGraft": {
+            "auroc": 0.9349,
+            "auprc": 0.3081
+          },
+          "No_Orth": {
+            "auroc": 0.934,
+            "auprc": 0.3038
+          }
+        },
+        "Condensate_CajalParaspeckle": {
+          "n_pos_total": 41,
+          "n_pos_test": 8,
+          "Frozen": {
+            "auroc": 0.6493,
+            "auprc": 0.006
+          },
+          "U32_Only": {
+            "auroc": 0.8932,
+            "auprc": 0.0096
+          },
+          "Delta_Orth": {
+            "auroc": 0.4667,
+            "auprc": 0.0035
+          },
+          "ProtGraft": {
+            "auroc": 0.4712,
+            "auprc": 0.0036
+          },
+          "No_Orth": {
+            "auroc": 0.5016,
+            "auprc": 0.0078
+          }
+        }
+      },
+      "turnover": {
+        "Turnover_Bcells": {
+          "n_train": 3108,
+          "n_test": 834,
+          "Frozen": {
+            "spearman": 0.4766,
+            "r2": 0.2398
+          },
+          "U32_Only": {
+            "spearman": 0.4389,
+            "r2": 0.2045
+          },
+          "Delta_Orth": {
+            "spearman": 0.4119,
+            "r2": 0.1781
+          },
+          "ProtGraft": {
+            "spearman": 0.5032,
+            "r2": 0.2822
+          },
+          "No_Orth": {
+            "spearman": 0.5001,
+            "r2": 0.2772
+          }
+        },
+        "Turnover_NKcells": {
+          "n_train": 2385,
+          "n_test": 646,
+          "Frozen": {
+            "spearman": 0.6181,
+            "r2": 0.3638
+          },
+          "U32_Only": {
+            "spearman": 0.5799,
+            "r2": 0.3279
+          },
+          "Delta_Orth": {
+            "spearman": 0.4913,
+            "r2": 0.2239
+          },
+          "ProtGraft": {
+            "spearman": 0.6257,
+            "r2": 0.378
+          },
+          "No_Orth": {
+            "spearman": 0.6151,
+            "r2": 0.3636
+          }
+        },
+        "Turnover_Hepatocytes": {
+          "n_train": 2853,
+          "n_test": 753,
+          "Frozen": {
+            "spearman": 0.6097,
+            "r2": 0.3249
+          },
+          "U32_Only": {
+            "spearman": 0.5559,
+            "r2": 0.2947
+          },
+          "Delta_Orth": {
+            "spearman": 0.4748,
+            "r2": 0.202
+          },
+          "ProtGraft": {
+            "spearman": 0.6271,
+            "r2": 0.3541
+          },
+          "No_Orth": {
+            "spearman": 0.6224,
+            "r2": 0.3489
+          }
+        },
+        "Turnover_Monocytes": {
+          "n_train": 3134,
+          "n_test": 829,
+          "Frozen": {
+            "spearman": 0.4259,
+            "r2": 0.1801
+          },
+          "U32_Only": {
+            "spearman": 0.4107,
+            "r2": 0.164
+          },
+          "Delta_Orth": {
+            "spearman": 0.4034,
+            "r2": 0.1466
+          },
+          "ProtGraft": {
+            "spearman": 0.4732,
+            "r2": 0.2232
+          },
+          "No_Orth": {
+            "spearman": 0.4694,
+            "r2": 0.2185
+          }
+        },
+        "Turnover_PanCell_Median": {
+          "n_train": 4580,
+          "n_test": 1228,
+          "Frozen": {
+            "spearman": 0.5013,
+            "r2": 0.2511
+          },
+          "U32_Only": {
+            "spearman": 0.4681,
+            "r2": 0.2155
+          },
+          "Delta_Orth": {
+            "spearman": 0.3976,
+            "r2": 0.1511
+          },
+          "ProtGraft": {
+            "spearman": 0.5319,
+            "r2": 0.2823
+          },
+          "No_Orth": {
+            "spearman": 0.525,
+            "r2": 0.2744
+          }
+        }
+      },
+      "genetic": {
+        "Synthetic_Lethality_DegMatched": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.6114,
+            "auprc": 0.5953
+          },
+          "U32_Only": {
+            "auroc": 0.6025,
+            "auprc": 0.5912
+          },
+          "Delta_Orth": {
+            "auroc": 0.635,
+            "auprc": 0.6145
+          },
+          "ProtGraft": {
+            "auroc": 0.6358,
+            "auprc": 0.6151
+          },
+          "No_Orth": {
+            "auroc": 0.649,
+            "auprc": 0.6275
+          }
+        },
+        "Synthetic_Lethality_Uniform": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.7722,
+            "auprc": 0.7966
+          },
+          "U32_Only": {
+            "auroc": 0.7455,
+            "auprc": 0.7685
+          },
+          "Delta_Orth": {
+            "auroc": 0.8044,
+            "auprc": 0.8254
+          },
+          "ProtGraft": {
+            "auroc": 0.8098,
+            "auprc": 0.8267
+          },
+          "No_Orth": {
+            "auroc": 0.8266,
+            "auprc": 0.8417
+          }
+        }
+      }
+    },
+    "progen2_small": {
+      "llps": {
+        "LLPS_MLO_Atlas": {
+          "n_pos_total": 251,
+          "n_pos_test": 49,
+          "Frozen": {
+            "auroc": 0.7938,
+            "auprc": 0.0613
+          },
+          "U32_Only": {
+            "auroc": 0.674,
+            "auprc": 0.0262
+          },
+          "Delta_Orth": {
+            "auroc": 0.7696,
+            "auprc": 0.0764
+          },
+          "ProtGraft": {
+            "auroc": 0.8,
+            "auprc": 0.0852
+          },
+          "No_Orth": {
+            "auroc": 0.8059,
+            "auprc": 0.0754
+          }
+        },
+        "Condensate_StressGranule": {
+          "n_pos_total": 70,
+          "n_pos_test": 14,
+          "Frozen": {
+            "auroc": 0.736,
+            "auprc": 0.0194
+          },
+          "U32_Only": {
+            "auroc": 0.7591,
+            "auprc": 0.0178
+          },
+          "Delta_Orth": {
+            "auroc": 0.7198,
+            "auprc": 0.068
+          },
+          "ProtGraft": {
+            "auroc": 0.7292,
+            "auprc": 0.0215
+          },
+          "No_Orth": {
+            "auroc": 0.7419,
+            "auprc": 0.0233
+          }
+        },
+        "Condensate_PMLBody": {
+          "n_pos_total": 81,
+          "n_pos_test": 20,
+          "Frozen": {
+            "auroc": 0.7889,
+            "auprc": 0.0436
+          },
+          "U32_Only": {
+            "auroc": 0.7273,
+            "auprc": 0.0118
+          },
+          "Delta_Orth": {
+            "auroc": 0.7287,
+            "auprc": 0.08
+          },
+          "ProtGraft": {
+            "auroc": 0.7828,
+            "auprc": 0.1891
+          },
+          "No_Orth": {
+            "auroc": 0.7673,
+            "auprc": 0.1239
+          }
+        },
+        "Condensate_PBody": {
+          "n_pos_total": 69,
+          "n_pos_test": 11,
+          "Frozen": {
+            "auroc": 0.8762,
+            "auprc": 0.0486
+          },
+          "U32_Only": {
+            "auroc": 0.8645,
+            "auprc": 0.0251
+          },
+          "Delta_Orth": {
+            "auroc": 0.7834,
+            "auprc": 0.1731
+          },
+          "ProtGraft": {
+            "auroc": 0.8656,
+            "auprc": 0.1109
+          },
+          "No_Orth": {
+            "auroc": 0.8737,
+            "auprc": 0.1494
+          }
+        },
+        "Condensate_CajalParaspeckle": {
+          "n_pos_total": 41,
+          "n_pos_test": 8,
+          "Frozen": {
+            "auroc": 0.815,
+            "auprc": 0.0147
+          },
+          "U32_Only": {
+            "auroc": 0.8472,
+            "auprc": 0.0083
+          },
+          "Delta_Orth": {
+            "auroc": 0.4661,
+            "auprc": 0.0084
+          },
+          "ProtGraft": {
+            "auroc": 0.6054,
+            "auprc": 0.0059
+          },
+          "No_Orth": {
+            "auroc": 0.6581,
+            "auprc": 0.0108
+          }
+        }
+      },
+      "turnover": {
+        "Turnover_Bcells": {
+          "n_train": 3108,
+          "n_test": 834,
+          "Frozen": {
+            "spearman": 0.4189,
+            "r2": 0.1662
+          },
+          "U32_Only": {
+            "spearman": 0.4051,
+            "r2": 0.1646
+          },
+          "Delta_Orth": {
+            "spearman": 0.358,
+            "r2": 0.1473
+          },
+          "ProtGraft": {
+            "spearman": 0.4508,
+            "r2": 0.2166
+          },
+          "No_Orth": {
+            "spearman": 0.4697,
+            "r2": 0.2243
+          }
+        },
+        "Turnover_NKcells": {
+          "n_train": 2385,
+          "n_test": 646,
+          "Frozen": {
+            "spearman": 0.5603,
+            "r2": 0.3103
+          },
+          "U32_Only": {
+            "spearman": 0.5456,
+            "r2": 0.2912
+          },
+          "Delta_Orth": {
+            "spearman": 0.472,
+            "r2": 0.1908
+          },
+          "ProtGraft": {
+            "spearman": 0.5588,
+            "r2": 0.3006
+          },
+          "No_Orth": {
+            "spearman": 0.5724,
+            "r2": 0.3232
+          }
+        },
+        "Turnover_Hepatocytes": {
+          "n_train": 2853,
+          "n_test": 753,
+          "Frozen": {
+            "spearman": 0.5452,
+            "r2": 0.2747
+          },
+          "U32_Only": {
+            "spearman": 0.5124,
+            "r2": 0.2602
+          },
+          "Delta_Orth": {
+            "spearman": 0.4862,
+            "r2": 0.2087
+          },
+          "ProtGraft": {
+            "spearman": 0.5816,
+            "r2": 0.311
+          },
+          "No_Orth": {
+            "spearman": 0.5664,
+            "r2": 0.2876
+          }
+        },
+        "Turnover_Monocytes": {
+          "n_train": 3134,
+          "n_test": 829,
+          "Frozen": {
+            "spearman": 0.3792,
+            "r2": 0.1271
+          },
+          "U32_Only": {
+            "spearman": 0.3437,
+            "r2": 0.1186
+          },
+          "Delta_Orth": {
+            "spearman": 0.3795,
+            "r2": 0.1233
+          },
+          "ProtGraft": {
+            "spearman": 0.4385,
+            "r2": 0.1703
+          },
+          "No_Orth": {
+            "spearman": 0.4488,
+            "r2": 0.1824
+          }
+        },
+        "Turnover_PanCell_Median": {
+          "n_train": 4580,
+          "n_test": 1228,
+          "Frozen": {
+            "spearman": 0.4266,
+            "r2": 0.1728
+          },
+          "U32_Only": {
+            "spearman": 0.4133,
+            "r2": 0.1749
+          },
+          "Delta_Orth": {
+            "spearman": 0.3737,
+            "r2": 0.1302
+          },
+          "ProtGraft": {
+            "spearman": 0.4764,
+            "r2": 0.2222
+          },
+          "No_Orth": {
+            "spearman": 0.4767,
+            "r2": 0.2185
+          }
+        }
+      },
+      "genetic": {
+        "Synthetic_Lethality_DegMatched": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.6016,
+            "auprc": 0.5897
+          },
+          "U32_Only": {
+            "auroc": 0.5803,
+            "auprc": 0.5683
+          },
+          "Delta_Orth": {
+            "auroc": 0.6262,
+            "auprc": 0.607
+          },
+          "ProtGraft": {
+            "auroc": 0.6455,
+            "auprc": 0.622
+          },
+          "No_Orth": {
+            "auroc": 0.63,
+            "auprc": 0.6123
+          }
+        },
+        "Synthetic_Lethality_Uniform": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.7508,
+            "auprc": 0.7756
+          },
+          "U32_Only": {
+            "auroc": 0.7348,
+            "auprc": 0.7571
+          },
+          "Delta_Orth": {
+            "auroc": 0.7875,
+            "auprc": 0.803
+          },
+          "ProtGraft": {
+            "auroc": 0.7923,
+            "auprc": 0.8144
+          },
+          "No_Orth": {
+            "auroc": 0.8017,
+            "auprc": 0.8218
+          }
+        }
+      }
+    },
+    "saprot_650m": {
+      "llps": {
+        "LLPS_MLO_Atlas": {
+          "n_pos_total": 251,
+          "n_pos_test": 49,
+          "Frozen": {
+            "auroc": 0.8061,
+            "auprc": 0.082
+          },
+          "U32_Only": {
+            "auroc": 0.7546,
+            "auprc": 0.0331
+          },
+          "Delta_Orth": {
+            "auroc": 0.8036,
+            "auprc": 0.0607
+          },
+          "ProtGraft": {
+            "auroc": 0.7941,
+            "auprc": 0.1021
+          },
+          "No_Orth": {
+            "auroc": 0.8292,
+            "auprc": 0.1341
+          }
+        },
+        "Condensate_StressGranule": {
+          "n_pos_total": 70,
+          "n_pos_test": 14,
+          "Frozen": {
+            "auroc": 0.8685,
+            "auprc": 0.0719
+          },
+          "U32_Only": {
+            "auroc": 0.7482,
+            "auprc": 0.0121
+          },
+          "Delta_Orth": {
+            "auroc": 0.7539,
+            "auprc": 0.0427
+          },
+          "ProtGraft": {
+            "auroc": 0.8392,
+            "auprc": 0.046
+          },
+          "No_Orth": {
+            "auroc": 0.848,
+            "auprc": 0.0436
+          }
+        },
+        "Condensate_PMLBody": {
+          "n_pos_total": 81,
+          "n_pos_test": 20,
+          "Frozen": {
+            "auroc": 0.7383,
+            "auprc": 0.1307
+          },
+          "U32_Only": {
+            "auroc": 0.8126,
+            "auprc": 0.0215
+          },
+          "Delta_Orth": {
+            "auroc": 0.7535,
+            "auprc": 0.0619
+          },
+          "ProtGraft": {
+            "auroc": 0.7632,
+            "auprc": 0.0834
+          },
+          "No_Orth": {
+            "auroc": 0.7724,
+            "auprc": 0.1374
+          }
+        },
+        "Condensate_PBody": {
+          "n_pos_total": 69,
+          "n_pos_test": 11,
+          "Frozen": {
+            "auroc": 0.85,
+            "auprc": 0.1715
+          },
+          "U32_Only": {
+            "auroc": 0.7677,
+            "auprc": 0.0219
+          },
+          "Delta_Orth": {
+            "auroc": 0.6645,
+            "auprc": 0.0911
+          },
+          "ProtGraft": {
+            "auroc": 0.9041,
+            "auprc": 0.2004
+          },
+          "No_Orth": {
+            "auroc": 0.9175,
+            "auprc": 0.1821
+          }
+        },
+        "Condensate_CajalParaspeckle": {
+          "n_pos_total": 41,
+          "n_pos_test": 8,
+          "Frozen": {
+            "auroc": 0.73,
+            "auprc": 0.0131
+          },
+          "U32_Only": {
+            "auroc": 0.8636,
+            "auprc": 0.0215
+          },
+          "Delta_Orth": {
+            "auroc": 0.5,
+            "auprc": 0.0025
+          },
+          "ProtGraft": {
+            "auroc": 0.7081,
+            "auprc": 0.0083
+          },
+          "No_Orth": {
+            "auroc": 0.7376,
+            "auprc": 0.0107
+          }
+        }
+      },
+      "turnover": {
+        "Turnover_Bcells": {
+          "n_train": 3108,
+          "n_test": 834,
+          "Frozen": {
+            "spearman": 0.5197,
+            "r2": 0.281
+          },
+          "U32_Only": {
+            "spearman": 0.4369,
+            "r2": 0.192
+          },
+          "Delta_Orth": {
+            "spearman": 0.4304,
+            "r2": 0.2007
+          },
+          "ProtGraft": {
+            "spearman": 0.5481,
+            "r2": 0.3044
+          },
+          "No_Orth": {
+            "spearman": 0.5327,
+            "r2": 0.2909
+          }
+        },
+        "Turnover_NKcells": {
+          "n_train": 2385,
+          "n_test": 646,
+          "Frozen": {
+            "spearman": 0.6174,
+            "r2": 0.3748
+          },
+          "U32_Only": {
+            "spearman": 0.5804,
+            "r2": 0.3159
+          },
+          "Delta_Orth": {
+            "spearman": 0.5232,
+            "r2": 0.2528
+          },
+          "ProtGraft": {
+            "spearman": 0.6289,
+            "r2": 0.3918
+          },
+          "No_Orth": {
+            "spearman": 0.6247,
+            "r2": 0.3862
+          }
+        },
+        "Turnover_Hepatocytes": {
+          "n_train": 2853,
+          "n_test": 753,
+          "Frozen": {
+            "spearman": 0.5931,
+            "r2": 0.3278
+          },
+          "U32_Only": {
+            "spearman": 0.5514,
+            "r2": 0.2854
+          },
+          "Delta_Orth": {
+            "spearman": 0.493,
+            "r2": 0.2135
+          },
+          "ProtGraft": {
+            "spearman": 0.6117,
+            "r2": 0.3509
+          },
+          "No_Orth": {
+            "spearman": 0.6041,
+            "r2": 0.3395
+          }
+        },
+        "Turnover_Monocytes": {
+          "n_train": 3134,
+          "n_test": 829,
+          "Frozen": {
+            "spearman": 0.4279,
+            "r2": 0.1496
+          },
+          "U32_Only": {
+            "spearman": 0.3858,
+            "r2": 0.1415
+          },
+          "Delta_Orth": {
+            "spearman": 0.4214,
+            "r2": 0.1698
+          },
+          "ProtGraft": {
+            "spearman": 0.476,
+            "r2": 0.1922
+          },
+          "No_Orth": {
+            "spearman": 0.4775,
+            "r2": 0.1892
+          }
+        },
+        "Turnover_PanCell_Median": {
+          "n_train": 4580,
+          "n_test": 1228,
+          "Frozen": {
+            "spearman": 0.4828,
+            "r2": 0.2187
+          },
+          "U32_Only": {
+            "spearman": 0.4449,
+            "r2": 0.1872
+          },
+          "Delta_Orth": {
+            "spearman": 0.4108,
+            "r2": 0.1547
+          },
+          "ProtGraft": {
+            "spearman": 0.5166,
+            "r2": 0.2494
+          },
+          "No_Orth": {
+            "spearman": 0.5007,
+            "r2": 0.2338
+          }
+        }
+      },
+      "genetic": {
+        "Synthetic_Lethality_DegMatched": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.6232,
+            "auprc": 0.6078
+          },
+          "U32_Only": {
+            "auroc": 0.5864,
+            "auprc": 0.577
+          },
+          "Delta_Orth": {
+            "auroc": 0.6293,
+            "auprc": 0.6131
+          },
+          "ProtGraft": {
+            "auroc": 0.6352,
+            "auprc": 0.6182
+          },
+          "No_Orth": {
+            "auroc": 0.6495,
+            "auprc": 0.6316
+          }
+        },
+        "Synthetic_Lethality_Uniform": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.7758,
+            "auprc": 0.8014
+          },
+          "U32_Only": {
+            "auroc": 0.736,
+            "auprc": 0.7683
+          },
+          "Delta_Orth": {
+            "auroc": 0.7962,
+            "auprc": 0.8183
+          },
+          "ProtGraft": {
+            "auroc": 0.7904,
+            "auprc": 0.813
+          },
+          "No_Orth": {
+            "auroc": 0.7935,
+            "auprc": 0.8131
+          }
+        }
+      }
+    },
+    "keap": {
+      "llps": {
+        "LLPS_MLO_Atlas": {
+          "n_pos_total": 251,
+          "n_pos_test": 49,
+          "Frozen": {
+            "auroc": 0.7395,
+            "auprc": 0.0279
+          },
+          "U32_Only": {
+            "auroc": 0.7575,
+            "auprc": 0.0342
+          },
+          "Delta_Orth": {
+            "auroc": 0.7715,
+            "auprc": 0.0711
+          },
+          "ProtGraft": {
+            "auroc": 0.7768,
+            "auprc": 0.0665
+          },
+          "No_Orth": {
+            "auroc": 0.7867,
+            "auprc": 0.0586
+          }
+        },
+        "Condensate_StressGranule": {
+          "n_pos_total": 70,
+          "n_pos_test": 14,
+          "Frozen": {
+            "auroc": 0.6419,
+            "auprc": 0.0248
+          },
+          "U32_Only": {
+            "auroc": 0.7842,
+            "auprc": 0.035
+          },
+          "Delta_Orth": {
+            "auroc": 0.6979,
+            "auprc": 0.0497
+          },
+          "ProtGraft": {
+            "auroc": 0.7017,
+            "auprc": 0.0529
+          },
+          "No_Orth": {
+            "auroc": 0.7258,
+            "auprc": 0.0393
+          }
+        },
+        "Condensate_PMLBody": {
+          "n_pos_total": 81,
+          "n_pos_test": 20,
+          "Frozen": {
+            "auroc": 0.7587,
+            "auprc": 0.0156
+          },
+          "U32_Only": {
+            "auroc": 0.7461,
+            "auprc": 0.013
+          },
+          "Delta_Orth": {
+            "auroc": 0.7083,
+            "auprc": 0.0547
+          },
+          "ProtGraft": {
+            "auroc": 0.8117,
+            "auprc": 0.0435
+          },
+          "No_Orth": {
+            "auroc": 0.7466,
+            "auprc": 0.0753
+          }
+        },
+        "Condensate_PBody": {
+          "n_pos_total": 69,
+          "n_pos_test": 11,
+          "Frozen": {
+            "auroc": 0.8603,
+            "auprc": 0.0685
+          },
+          "U32_Only": {
+            "auroc": 0.7983,
+            "auprc": 0.0126
+          },
+          "Delta_Orth": {
+            "auroc": 0.7923,
+            "auprc": 0.1538
+          },
+          "ProtGraft": {
+            "auroc": 0.8658,
+            "auprc": 0.2314
+          },
+          "No_Orth": {
+            "auroc": 0.9184,
+            "auprc": 0.1599
+          }
+        },
+        "Condensate_CajalParaspeckle": {
+          "n_pos_total": 41,
+          "n_pos_test": 8,
+          "Frozen": {
+            "auroc": 0.5653,
+            "auprc": 0.0043
+          },
+          "U32_Only": {
+            "auroc": 0.7663,
+            "auprc": 0.0089
+          },
+          "Delta_Orth": {
+            "auroc": 0.5893,
+            "auprc": 0.0035
+          },
+          "ProtGraft": {
+            "auroc": 0.5633,
+            "auprc": 0.0035
+          },
+          "No_Orth": {
+            "auroc": 0.5759,
+            "auprc": 0.0068
+          }
+        }
+      },
+      "turnover": {
+        "Turnover_Bcells": {
+          "n_train": 3108,
+          "n_test": 834,
+          "Frozen": {
+            "spearman": 0.4184,
+            "r2": 0.175
+          },
+          "U32_Only": {
+            "spearman": 0.4099,
+            "r2": 0.1697
+          },
+          "Delta_Orth": {
+            "spearman": 0.3682,
+            "r2": 0.1217
+          },
+          "ProtGraft": {
+            "spearman": 0.4646,
+            "r2": 0.2205
+          },
+          "No_Orth": {
+            "spearman": 0.4704,
+            "r2": 0.2219
+          }
+        },
+        "Turnover_NKcells": {
+          "n_train": 2385,
+          "n_test": 646,
+          "Frozen": {
+            "spearman": 0.5551,
+            "r2": 0.2973
+          },
+          "U32_Only": {
+            "spearman": 0.5454,
+            "r2": 0.2918
+          },
+          "Delta_Orth": {
+            "spearman": 0.4853,
+            "r2": 0.1989
+          },
+          "ProtGraft": {
+            "spearman": 0.5861,
+            "r2": 0.3325
+          },
+          "No_Orth": {
+            "spearman": 0.5891,
+            "r2": 0.3311
+          }
+        },
+        "Turnover_Hepatocytes": {
+          "n_train": 2853,
+          "n_test": 753,
+          "Frozen": {
+            "spearman": 0.5287,
+            "r2": 0.2357
+          },
+          "U32_Only": {
+            "spearman": 0.5082,
+            "r2": 0.2414
+          },
+          "Delta_Orth": {
+            "spearman": 0.4874,
+            "r2": 0.2022
+          },
+          "ProtGraft": {
+            "spearman": 0.5649,
+            "r2": 0.2698
+          },
+          "No_Orth": {
+            "spearman": 0.561,
+            "r2": 0.2679
+          }
+        },
+        "Turnover_Monocytes": {
+          "n_train": 3134,
+          "n_test": 829,
+          "Frozen": {
+            "spearman": 0.3872,
+            "r2": 0.1219
+          },
+          "U32_Only": {
+            "spearman": 0.38,
+            "r2": 0.1499
+          },
+          "Delta_Orth": {
+            "spearman": 0.3994,
+            "r2": 0.1137
+          },
+          "ProtGraft": {
+            "spearman": 0.4709,
+            "r2": 0.2141
+          },
+          "No_Orth": {
+            "spearman": 0.4615,
+            "r2": 0.191
+          }
+        },
+        "Turnover_PanCell_Median": {
+          "n_train": 4580,
+          "n_test": 1228,
+          "Frozen": {
+            "spearman": 0.4432,
+            "r2": 0.1884
+          },
+          "U32_Only": {
+            "spearman": 0.4238,
+            "r2": 0.1755
+          },
+          "Delta_Orth": {
+            "spearman": 0.3828,
+            "r2": 0.1255
+          },
+          "ProtGraft": {
+            "spearman": 0.4901,
+            "r2": 0.2323
+          },
+          "No_Orth": {
+            "spearman": 0.4838,
+            "r2": 0.2254
+          }
+        }
+      },
+      "genetic": {
+        "Synthetic_Lethality_DegMatched": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.6182,
+            "auprc": 0.6073
+          },
+          "U32_Only": {
+            "auroc": 0.592,
+            "auprc": 0.5815
+          },
+          "Delta_Orth": {
+            "auroc": 0.6274,
+            "auprc": 0.6143
+          },
+          "ProtGraft": {
+            "auroc": 0.6452,
+            "auprc": 0.6255
+          },
+          "No_Orth": {
+            "auroc": 0.6469,
+            "auprc": 0.626
+          }
+        },
+        "Synthetic_Lethality_Uniform": {
+          "n_pos_train": 12000,
+          "n_pos_test": 4000,
+          "total_zero_ppi_pairs": 33635,
+          "Frozen": {
+            "auroc": 0.7608,
+            "auprc": 0.7902
+          },
+          "U32_Only": {
+            "auroc": 0.737,
+            "auprc": 0.7569
+          },
+          "Delta_Orth": {
+            "auroc": 0.797,
+            "auprc": 0.8138
+          },
+          "ProtGraft": {
+            "auroc": 0.8116,
+            "auprc": 0.8269
+          },
+          "No_Orth": {
+            "auroc": 0.7992,
+            "auprc": 0.8157
+          }
+        }
+      }
+    }
+  }
+}

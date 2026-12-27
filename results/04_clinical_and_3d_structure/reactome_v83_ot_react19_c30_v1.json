@@ -1,0 +1,64 @@
+{
+  "seeds": [
+    42,
+    3407,
+    2026
+  ],
+  "backbones": {
+    "saprot_35m": {
+      "ot26_c30_frozen": 0.0195,
+      "ot26_c30_v83": 0.0219,
+      "react19_frozen": 0.3913,
+      "react19_v83": 0.5314
+    },
+    "esm2_150m": {
+      "ot26_c30_frozen": 0.0203,
+      "ot26_c30_v83": 0.0249,
+      "react19_frozen": 0.4191,
+      "react19_v83": 0.5384
+    },
+    "progen2_small": {
+      "ot26_c30_frozen": 0.02,
+      "ot26_c30_v83": 0.023,
+      "react19_frozen": 0.3707,
+      "react19_v83": 0.5304
+    },
+    "protbert": {
+      "ot26_c30_frozen": 0.0194,
+      "ot26_c30_v83": 0.0207,
+      "react19_frozen": 0.4028,
+      "react19_v83": 0.533
+    },
+    "keap": {
+      "ot26_c30_frozen": 0.019,
+      "ot26_c30_v83": 0.02,
+      "react19_frozen": 0.3988,
+      "react19_v83": 0.5267
+    },
+    "esm2_650m": {
+      "ot26_c30_frozen": 0.0194,
+      "ot26_c30_v83": 0.0218,
+      "react19_frozen": 0.4595,
+      "react19_v83": 0.5486
+    },
+    "saprot_650m": {
+      "ot26_c30_frozen": 0.0234,
+      "ot26_c30_v83": 0.0248,
+      "react19_frozen": 0.4512,
+      "react19_v83": 0.5535
+    },
+    "prott5_xl": {
+      "ot26_c30_frozen": 0.0205,
+      "ot26_c30_v83": 0.0213,
+      "react19_frozen": 0.4728,
+      "react19_v83": 0.5546
+    },
+    "esm2_3b": {
+      "ot26_c30_frozen": 0.0189,
+      "ot26_c30_v83": 0.0215,
+      "react19_frozen": 0.4902,
+      "react19_v83": 0.569
+    }
+  },
+  "elapsed_s": 1540.5
+}

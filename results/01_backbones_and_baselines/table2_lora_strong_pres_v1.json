@@ -1,0 +1,86 @@
+{
+  "backbone": "esm2_150m",
+  "configs": {
+    "KG_LoRA_r16_lam2.0": {
+      "lam_pres": 2.0,
+      "trainable_params": 5550080,
+      "per_seed": [
+        {
+          "seed": 42,
+          "train_time_s": 1271.9,
+          "inf_time_s": 228.6,
+          "peak_vram_gb": 5.61,
+          "gomf_obs": 0.2026,
+          "gomf_cold": 0.2026,
+          "ppi26_both": 0.1029,
+          "ppi26_1un": 0.1868,
+          "cka_top32": 0.8045,
+          "cka_full": 0.7895,
+          "centered_self_cos": 0.7732,
+          "pc1_32_energy_pct": 55.6189,
+          "legacy_tm_r2": -2.9946,
+          "legacy_gravy_r2": 0.6213
+        }
+      ],
+      "summary": {
+        "seed": {
+          "mean": 42.0,
+          "sd": 0.0
+        },
+        "train_time_s": {
+          "mean": 1271.9,
+          "sd": 0.0
+        },
+        "inf_time_s": {
+          "mean": 228.6,
+          "sd": 0.0
+        },
+        "peak_vram_gb": {
+          "mean": 5.61,
+          "sd": 0.0
+        },
+        "gomf_obs": {
+          "mean": 0.2026,
+          "sd": 0.0
+        },
+        "gomf_cold": {
+          "mean": 0.2026,
+          "sd": 0.0
+        },
+        "ppi26_both": {
+          "mean": 0.1029,
+          "sd": 0.0
+        },
+        "ppi26_1un": {
+          "mean": 0.1868,
+          "sd": 0.0
+        },
+        "cka_top32": {
+          "mean": 0.8045,
+          "sd": 0.0
+        },
+        "cka_full": {
+          "mean": 0.7895,
+          "sd": 0.0
+        },
+        "centered_self_cos": {
+          "mean": 0.7732,
+          "sd": 0.0
+        },
+        "pc1_32_energy_pct": {
+          "mean": 55.6189,
+          "sd": 0.0
+        },
+        "legacy_tm_r2": {
+          "mean": -2.9946,
+          "sd": 0.0
+        },
+        "legacy_gravy_r2": {
+          "mean": 0.6213,
+          "sd": 0.0
+        }
+      }
+    }
+  },
+  "elapsed_s": 1619.3
+}
