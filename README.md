@@ -100,11 +100,27 @@ Protgraft/
 
 ---
 
-## Data Package & Provenance
+## Pretrained Weights & Data Package (`v1.0.0` Release)
 
-Due to GitHub file size limits and third-party database licensing:
-1. **Included directly in this repository (`results/`)**: All **48 verified JSON summaries** and automated leakage-audit logs organized into five domain subfolders covering **Main Figs. 1–8**, **Appendix Tables A1–A3**, and **Appendix Figs. A1–A12**.
-2. **Public raw databases** (UniProtKB, BioGRID `v4.4.216`/`v5.0.264`, Reactome `v83`, dbPTM `2021`, Open Targets `22.11`/`26.12`, ClinVar `2022-12`/`2026-06`, AlphaMissense, AlphaFoldDB v6, RCSB PDB `3FGA`/`9I4I`, BioPlex 3.0, HuRI, HPA, OpenCell, GTEx v8, gnomAD v4.1, ClinGen, CORUM, Meltome, DepMap, Mathieson 2018, SynLethDB, ProteinGym v1.3, STRING v12.0): Fetched via `scripts/00_data/`. See [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md) and [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
+All pretrained ProtGraft plug-in checkpoints, pre-2022 synchronized KG snapshots, harmonized splits/labels, and cached frozen backbone embeddings are hosted as modular archives on **[GitHub Releases (`v1.0.0`)](https://github.com/zhang-chris0320/Protgraft/releases/tag/v1.0.0)**:
+
+| Release Asset (`v1.0.0`) | Size | Contents |
+| :--- | ---: | :--- |
+| `protgraft_checkpoints_v1.0.0.tar.gz` | 179.0 MB | **22 verified ProtGraft `.pt` checkpoints** across all 10 pLM backbones (`35M–3.0B`, pre-2022 Reactome `v83` full 4-ch & 0-Disease clinical + $\gamma_{\max}=0.20$ Pareto checkpoints, every checkpoint verified at $\mathrm{CKA}_{\mathrm{top32}}=1.000000$) |
+| `protgraft_processed_data_v1.0.0.tar.gz` | 51.7 MB | Harmonized canonical human proteome (`UP000005640`), AFDB v6 3Di tokens, MMseqs2 `<30%` Cluster30 splits, BioGRID/Reactome `v83`/dbPTM/Open Targets/ClinVar parquets, `leakage_audit.json`, and Source Data CSVs |
+| `protgraft_kg_snapshots_v83_v1.0.0.tar.gz` | 35.4 MB | Ready-to-use 64-dim PPMI–SVD channel tensors (`base_2022_v83`, `disease_cross_scale_v83`, `pathway_subtree_masked_v83`) |
+| `protgraft_human_embeddings_10bb_v1.0.0.tar.gz` | 451.9 MB | Cached frozen human proteome embeddings ($N=20{,}659$) across all 10 pLM backbones |
+| `protgraft_species_embeddings_6sp_v1.0.0.tar.gz` | 83.7 MB | Cached ESM-2 150M embeddings for 6 non-human species (mouse, fly, worm, yeast, *Arabidopsis*, *E. coli* K-12) |
+| `SHA256SUMS.txt` / `MANIFEST.json` | 2 KB | SHA-256 verification checksums and manifest |
+
+```bash
+# Download all release assets via GitHub CLI and verify integrity
+gh release download v1.0.0 --repo zhang-chris0320/Protgraft -D release_v1.0.0
+(cd release_v1.0.0 && shasum -a 256 -c SHA256SUMS.txt)
+```
+
+- **Included directly in this repository (`results/`)**: All **48 verified JSON summaries** and automated leakage-audit logs organized into five domain subfolders covering **Main Figs. 1–8**, **Appendix Tables A1–A3**, and **Appendix Figs. A1–A12**.
+- **Public raw databases** (UniProtKB, BioGRID `v4.4.216`/`v5.0.264`, Reactome `v83`, dbPTM `2021`, Open Targets `22.11`/`26.12`, ClinVar `2022-12`/`2026-06`, AlphaMissense, AlphaFoldDB v6, RCSB PDB `3FGA`/`9I4I`, BioPlex 3.0, HuRI, HPA, OpenCell, GTEx v8, gnomAD v4.1, ClinGen, CORUM, Meltome, DepMap, Mathieson 2018, SynLethDB, ProteinGym v1.3, STRING v12.0): Fetched via `scripts/00_data/`. See [`docs/DATA_SOURCES.md`](docs/DATA_SOURCES.md) and [`docs/REPRODUCIBILITY.md`](docs/REPRODUCIBILITY.md).
 
 ---
 
