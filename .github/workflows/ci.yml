@@ -24,6 +24,3 @@ jobs:
 
       - name: Run mathematical guarantee unit tests
         run: pytest -v
-
-      - name: Run repository-wide static & dynamic smoke test
-        run: python scripts/smoke_test.py

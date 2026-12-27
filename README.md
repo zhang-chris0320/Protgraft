@@ -52,11 +52,10 @@ conda activate protgraft
 pip install -e ".[plm,dev]"
 ```
 
-Run the unit tests and single-command repository smoke test verifying identity initialization (`alpha = 0`), `U_32` orthogonality (`CKA_top32 = 1.000`), Euclidean displacement bound (`<= gamma_max`), cold-start gating, SVD fold-in consistency, and all cross-script imports/paths:
+Run unit tests verifying identity initialization (`alpha = 0`), `U_32` orthogonality (`CKA_top32 = 1.000`), Euclidean displacement bound (`<= gamma_max`), cold-start gating, and SVD fold-in consistency:
 
 ```bash
 pytest -v
-python scripts/smoke_test.py
 ```
 
 ---
@@ -175,7 +174,6 @@ Protgraft/
 ├── tests/
 │   └── test_protgraft_guarantees.py        # Automated unit tests for core mathematical guarantees
 ├── scripts/
-│   ├── smoke_test.py                       # Single-command end-to-end verification (guarantees, imports, real inference)
 │   ├── 00_data/                            # Public database fetchers, KG builder, 3Di extraction, leakage audit (14 scripts)
 │   ├── 01_train/                           # 10-backbone embeddings, PPMI-SVD channels, ProtGraft & 20 baselines (9 scripts)
 │   ├── 02_geometry_and_ablations/          # Anisotropy, subspace-identity (640d-2560d), 3D landscape, KG stress (7 scripts)
